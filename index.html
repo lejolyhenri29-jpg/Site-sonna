@@ -1,0 +1,1586 @@
+<!doctype html>
+<html lang="fr-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>[NOM DE L'AGENCE] — Sonna, la réceptionniste IA des restaurants à Liège</title>
+<meta name="description" content="[NOM DE L'AGENCE] aide les restaurants, friteries et bars de Liège à passer à l'IA : Sonna, réceptionniste téléphonique IA 24 h/24 en français, néerlandais, allemand et anglais, sites internet et fiche Google optimisée.">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_BE">
+<meta property="og:title" content="[NOM DE L'AGENCE] — Ne ratez plus jamais un appel pendant le coup de feu.">
+<meta property="og:description" content="Sonna décroche à votre place, 24 h/24, en FR, NL, DE et EN. Réservations, commandes, horaires, allergènes.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23000'/%3E%3Cpath d='M16 5 27.5 26h-23z' fill='none' stroke='%238052ff' stroke-width='2.4' stroke-linejoin='round'/%3E%3Cpath d='M16 15.5l4.2 7.3h-8.4z' fill='%2315846e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,200;14..32,400;14..32,600&display=swap">
+<script>document.documentElement.classList.add('js');</script>
+<style>
+/* =========================================================
+   Jetons de design
+   ========================================================= */
+:root{
+  --bg:#000000;
+  --fg:#ffffff;
+  --fg-2:#9a9a9a;
+  --fg-3:#bdbdbd;
+  --violet:#8052ff;   /* accent action : boutons pleins uniquement */
+  --amber:#ffb829;    /* accent emphase : petits labels, liens */
+  --teal:#15846e;     /* teinte : logo et particules uniquement */
+  --line:#232323;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --ease-io:cubic-bezier(.65,0,.35,1);
+  --maxw:1280px;
+  --gutter:40px;
+  --sec:120px;
+  --font:"Inter","Helvetica Neue",Helvetica,Arial,system-ui,sans-serif;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--bg);color:var(--fg);-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;overflow-x:hidden}
+body{
+  margin:0;background:var(--bg);color:var(--fg-2);
+  font-family:var(--font);font-feature-settings:"ss01";
+  font-size:18px;font-weight:200;line-height:1.5;
+  -webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  overflow-x:hidden;
+}
+img,svg{display:block;max-width:100%}
+p{margin:0}
+a{color:inherit}
+button{font:inherit;color:inherit}
+::selection{background:var(--violet);color:#fff}
+[id]{scroll-margin-top:96px}
+html.no-scroll{overflow:hidden}
+
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+
+:focus{outline:none}
+:focus-visible{outline:2px solid var(--amber);outline-offset:4px;border-radius:2px}
+
+.skip{position:fixed;left:16px;top:-80px;z-index:200;background:var(--violet);color:#fff;padding:14px 16px;border-radius:24px;font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.025em;text-decoration:none;transition:top .4s var(--ease)}
+.skip:focus{top:16px}
+
+/* Canvas de la constellation : fixé derrière tout le contenu */
+#constellation{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.nav,main,footer{position:relative;z-index:1}
+
+/* =========================================================
+   Typographie
+   ========================================================= */
+.h1,.h2{font-weight:400;letter-spacing:-.04em;line-height:1.1;color:var(--fg);margin:0;text-wrap:balance}
+.h1{font-size:clamp(48px,6.6vw,113px)}
+.h2{font-size:clamp(46px,6.1vw,96px)}
+.h3{font-size:clamp(26px,2.4vw,34px);font-weight:400;letter-spacing:-.03em;line-height:1.15;color:var(--fg);margin:0}
+.label{font-size:14px;font-weight:600;line-height:1.4;text-transform:uppercase;letter-spacing:.025em;color:var(--amber);margin:0}
+.label--muted{color:var(--fg-2)}
+.lead{max-width:34em}
+.statement{font-size:clamp(22px,2.1vw,28px);line-height:1.4;font-weight:200;letter-spacing:-.01em;color:var(--fg-3)}
+.statement strong{font-weight:400;color:var(--fg)}
+.text-white{color:var(--fg)}
+
+/* =========================================================
+   Layout
+   ========================================================= */
+.container{width:100%;max-width:var(--maxw);margin-inline:auto;padding-inline:var(--gutter)}
+.section{padding-block:var(--sec)}
+.cols{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:48px 96px;align-items:start}
+.cols--5-7{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.stack>*+*{margin-top:28px}
+.sticky{position:sticky;top:120px}
+
+/* =========================================================
+   Boutons & liens
+   ========================================================= */
+.btn{
+  position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:14px 16px;border:0;border-radius:24px;background-color:var(--violet);color:#fff;
+  font-family:var(--font);font-size:14px;font-weight:600;line-height:1;text-transform:uppercase;letter-spacing:.025em;
+  text-decoration:none;white-space:nowrap;cursor:pointer;
+  transition:transform .6s var(--ease),background-color .5s var(--ease),color .5s var(--ease),padding .5s var(--ease);
+}
+.btn::before{
+  content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:var(--violet);
+  filter:blur(18px);opacity:0;transform:scale(.7);transition:opacity .6s var(--ease),transform .6s var(--ease);
+}
+.btn:hover{transform:scale(1.06)}
+.btn:hover::before,.btn:focus-visible::before{opacity:.75;transform:scale(1.2)}
+.btn:active{transform:scale(.98)}
+.btn svg{width:14px;height:14px;flex:none}
+.btn[disabled]{opacity:.6;cursor:progress}
+
+.link{
+  position:relative;display:inline-flex;align-items:center;gap:10px;padding:6px 0;
+  color:var(--amber);text-decoration:none;font-size:14px;font-weight:600;line-height:1.3;text-transform:uppercase;letter-spacing:.025em;
+  background:none;border:0;cursor:pointer;
+}
+.link::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;
+  transform:scaleX(0);transform-origin:right;transition:transform .7s var(--ease);
+}
+.link:hover::after,.link:focus-visible::after{transform:scaleX(1);transform-origin:left}
+.link .arrow{display:inline-block;transition:transform .6s var(--ease)}
+.link:hover .arrow{transform:translateX(5px)}
+.link--muted{color:var(--fg-3)}
+.link svg{width:16px;height:16px;flex:none}
+
+.ulink{color:var(--amber);text-decoration:none;background-image:none;position:relative;display:inline}
+.ulink::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:currentColor;transform:scaleX(.35);transform-origin:left;opacity:.6;transition:transform .6s var(--ease),opacity .6s var(--ease)}
+.ulink:hover::after{transform:scaleX(1);opacity:1}
+
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:16px 40px}
+
+/* =========================================================
+   Navigation
+   ========================================================= */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;transition:transform .7s var(--ease),background-color .5s var(--ease)}
+.nav.is-scrolled{background-color:var(--bg)}
+.nav.is-hidden{transform:translateY(-100%)}
+.nav__inner{max-width:var(--maxw);margin:0 auto;padding:28px var(--gutter);display:flex;align-items:center;gap:40px;transition:padding .5s var(--ease)}
+.nav.is-scrolled .nav__inner{padding-block:16px}
+.brand{display:inline-flex;align-items:center;gap:12px;color:var(--fg);text-decoration:none;font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.025em;white-space:nowrap}
+.brand__logo{width:26px;height:26px;transition:transform 1s var(--ease)}
+.brand:hover .brand__logo{transform:rotate(120deg)}
+.nav__links{display:flex;gap:36px;margin-left:auto}
+.nav__links a{position:relative;color:var(--fg-2);text-decoration:none;font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.025em;padding:6px 0;transition:color .4s var(--ease)}
+.nav__links a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--amber);transform:scaleX(0);transform-origin:right;transition:transform .7s var(--ease)}
+.nav__links a:hover,.nav__links a.is-current{color:var(--fg)}
+.nav__links a:hover::after,.nav__links a.is-current::after{transform:scaleX(1);transform-origin:left}
+.nav__cta{flex:none}
+/* Une fois la page défilée, le bouton de la nav devient un lien texte : un seul bouton plein par écran */
+.nav.is-scrolled .nav__cta{background-color:transparent;color:var(--amber);padding-inline:0}
+.nav.is-scrolled .nav__cta::before{opacity:0!important}
+.nav.is-scrolled .nav__cta:hover{transform:none}
+.nav__cta::after{content:"";position:absolute;left:0;right:0;bottom:8px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .7s var(--ease)}
+.nav.is-scrolled .nav__cta:hover::after{transform:scaleX(1);transform-origin:left}
+.nav__menu{display:none;margin-left:auto;background:none;border:0;padding:8px 0;cursor:pointer;color:var(--fg);font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.025em}
+
+.menu{position:fixed;inset:0;z-index:45;background:var(--bg);padding:120px 20px 40px;display:flex;flex-direction:column;justify-content:space-between;gap:40px;opacity:0;transition:opacity .5s var(--ease);overflow-y:auto}
+.menu[hidden]{display:none}
+.menu.is-open{opacity:1}
+.menu__links{display:flex;flex-direction:column;gap:8px}
+.menu__links a{font-size:44px;font-weight:400;letter-spacing:-.04em;line-height:1.15;color:var(--fg);text-decoration:none;opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .9s var(--ease);transition-delay:calc(var(--i,0) * 60ms + 80ms)}
+.menu.is-open .menu__links a{opacity:1;transform:none}
+
+/* =========================================================
+   Hero
+   ========================================================= */
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-top:140px;padding-bottom:40px}
+.hero__grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:center}
+.hero__text{position:relative;z-index:1}
+.hero .label{margin-bottom:32px}
+.hero .h1{margin-bottom:40px}
+.hero .lead{margin-bottom:40px}
+.hero__visual{width:100%;aspect-ratio:1/1;max-height:72vh}
+.hero__meta{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:56px}
+.scroll-cue{display:inline-flex;align-items:center;gap:14px;color:var(--fg-2);text-decoration:none}
+.scroll-cue__line{position:relative;width:1px;height:36px;overflow:hidden;background:var(--line)}
+.scroll-cue__line::after{content:"";position:absolute;left:0;top:0;width:1px;height:100%;background:var(--amber);animation:cue 2.4s var(--ease-io) infinite}
+@keyframes cue{0%{transform:translateY(-100%)}60%,100%{transform:translateY(100%)}}
+
+/* =========================================================
+   Problème & calculateur
+   ========================================================= */
+.problem .cols{align-items:end}
+.calc{margin-top:56px}
+.calc__sentence{font-size:clamp(22px,2.1vw,28px);line-height:1.7;font-weight:200;letter-spacing:-.01em;color:var(--fg-3);margin-top:16px}
+.calc__field{position:relative;display:inline-block;white-space:nowrap}
+.calc__field input{
+  font:inherit;font-weight:400;color:var(--amber);background:transparent;border:0;border-radius:0;margin:0;padding:0 2px;
+  width:3ch;text-align:center;font-variant-numeric:tabular-nums;-moz-appearance:textfield;appearance:textfield;outline:none;
+}
+.calc__field input::-webkit-outer-spin-button,.calc__field input::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.calc__field::after{content:"";position:absolute;left:0;right:0;bottom:.15em;height:1px;background:var(--amber);opacity:.45;transition:opacity .4s var(--ease),transform .4s var(--ease);transform-origin:bottom}
+.calc__field:focus-within::after{opacity:1;transform:scaleY(2)}
+.calc__result{color:var(--fg);font-weight:400;white-space:nowrap;font-variant-numeric:tabular-nums}
+.nowrap{white-space:nowrap}
+.calc__note{font-size:14px;color:var(--fg-2);margin-top:16px}
+
+/* =========================================================
+   Offres (zigzag)
+   ========================================================= */
+.offer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px 96px;align-items:center;padding-block:var(--sec)}
+.offer--rev .offer__visual{order:-1}
+.offer__visual{width:100%;max-width:560px;aspect-ratio:1/1;justify-self:center}
+.offer .h2{margin:24px 0 32px}
+.offer .lead{color:var(--fg-2)}
+.offer .actions{margin-top:48px}
+.langs{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:28px}
+.langs span{font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.025em;color:var(--fg-3)}
+.feat{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 32px;color:var(--fg-3)}
+.feat li{display:flex;align-items:center;gap:14px}
+.feat li::before{
+  content:"";flex:none;width:10px;height:9px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 9'%3E%3Cpath d='M5 1 9 8H1z' fill='none' stroke='%2315846e' stroke-width='1.2' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+.facts{list-style:none;margin:48px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:32px 56px}
+.fact__num{display:block;font-size:clamp(44px,4.4vw,64px);font-weight:400;letter-spacing:-.04em;line-height:1;color:var(--fg);font-variant-numeric:tabular-nums}
+.fact__unit{font-size:.42em;letter-spacing:-.01em;color:var(--fg-3);margin-left:.12em}
+.fact__label{display:block;margin-top:12px;font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.025em;color:var(--fg-2)}
+
+/* =========================================================
+   Démo audio
+   ========================================================= */
+.demo__visual{position:relative;height:clamp(240px,28vw,340px);margin-top:64px;display:flex;align-items:center;justify-content:center}
+.demo__meta{display:flex;flex-direction:column;align-items:center;gap:8px;margin-top:8px;text-align:center}
+.btn-play{padding-inline:20px 22px}
+.btn-play .i-pause{display:none}
+.btn-play[aria-pressed="true"] .i-play{display:none}
+.btn-play[aria-pressed="true"] .i-pause{display:block}
+.demo__time{font-size:14px;font-weight:600;letter-spacing:.025em;color:var(--fg-2);font-variant-numeric:tabular-nums;min-height:1.4em}
+.demo__note{font-size:14px;color:var(--fg-2);text-align:center}
+.demo__note[hidden]{display:none}
+.transcript{list-style:none;margin:56px 0 0;padding:0;display:grid;gap:28px}
+.line{display:grid;grid-template-columns:96px minmax(0,1fr);gap:24px;align-items:baseline;transition:opacity .7s var(--ease)}
+.line__who{font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.025em;color:var(--fg-2)}
+.line--sonna .line__who{color:var(--amber)}
+.line__text{font-size:clamp(20px,1.8vw,24px);line-height:1.45;color:var(--fg-3);transition:color .6s var(--ease)}
+.transcript.is-playing .line{opacity:.32}
+.transcript.is-playing .line.is-past{opacity:.7}
+.transcript.is-playing .line.is-current{opacity:1}
+.line.is-current .line__text{color:var(--fg)}
+.transcript__note{font-size:14px;color:var(--fg-2);margin-top:40px}
+
+/* =========================================================
+   Étapes
+   ========================================================= */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:80px}
+.step{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px 24px;transition:opacity .7s var(--ease)}
+.step__num{font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.025em;color:var(--amber);padding-top:.6em}
+.step .h3{margin-bottom:16px}
+.steps__visual,.faq__visual,.contact__visual{width:100%;aspect-ratio:4/3;max-height:380px;margin-top:56px}
+
+/* =========================================================
+   FAQ
+   ========================================================= */
+.faq{display:grid;gap:4px}
+.faq__q{
+  display:flex;width:100%;justify-content:space-between;align-items:flex-start;gap:32px;padding:20px 0;margin:0;
+  background:none;border:0;text-align:left;cursor:pointer;color:var(--fg);
+  font-size:clamp(22px,2vw,28px);font-weight:400;letter-spacing:-.02em;line-height:1.25;
+}
+.faq__q span:first-child{transition:color .4s var(--ease)}
+.faq__q:hover span:first-child{color:var(--fg-3)}
+.faq__icon{position:relative;flex:none;width:18px;height:18px;margin-top:.3em}
+.faq__icon::before,.faq__icon::after{content:"";position:absolute;left:0;top:50%;width:100%;height:1px;background:var(--amber);transition:transform .7s var(--ease)}
+.faq__icon::after{transform:rotate(90deg)}
+.faq__item.is-open .faq__icon::after{transform:rotate(0deg)}
+.faq__item.is-open .faq__icon::before{transform:rotate(180deg)}
+.faq__panel>div{overflow:hidden}
+.faq__a{padding:0 56px 28px 0;max-width:40em}
+.js .faq__panel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .7s var(--ease),visibility 0s linear .7s}
+.js .faq__item.is-open .faq__panel{grid-template-rows:1fr;visibility:visible;transition:grid-template-rows .7s var(--ease),visibility 0s}
+
+/* =========================================================
+   Contact & formulaire
+   ========================================================= */
+.contact__list{list-style:none;margin:40px 0 0;padding:0;display:grid;gap:14px;justify-items:start}
+.contact__list .plain{color:var(--fg-3);font-size:18px;text-decoration:none}
+.form{display:grid;gap:36px}
+.form__row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px}
+.field{position:relative;display:flex;flex-direction:column;gap:6px;margin:0;padding:0;border:0;min-width:0}
+.field>label,.field>legend{font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.025em;color:var(--fg-2);padding:0;transition:color .4s var(--ease)}
+.field:focus-within>label{color:var(--amber)}
+.field input,.field textarea{
+  width:100%;font-family:var(--font);font-feature-settings:"ss01";font-size:22px;font-weight:200;line-height:1.4;color:var(--fg);
+  background:transparent;border:0;border-radius:0;padding:8px 0 12px;margin:0;outline:none;-webkit-appearance:none;appearance:none;
+}
+.field textarea{resize:vertical;min-height:96px}
+.field ::placeholder{color:#626262;opacity:1}
+.field__line{position:relative;height:1px;background:var(--line);margin-top:-1px}
+.field__line::after{content:"";position:absolute;inset:0;background:var(--amber);transform:scaleX(0);transform-origin:left;transition:transform .8s var(--ease)}
+.field:focus-within .field__line::after,.field.is-invalid .field__line::after{transform:scaleX(1)}
+.field__err{font-size:14px;color:var(--amber);min-height:0;margin:4px 0 0}
+.field__err:empty{display:none}
+.choices{display:flex;flex-wrap:wrap;gap:12px 32px;margin-top:14px}
+.choice,.consent{position:relative;display:inline-flex;align-items:center;gap:12px;cursor:pointer;color:var(--fg-2);transition:color .4s var(--ease)}
+.choice input,.consent input{position:absolute;opacity:0;width:1px;height:1px;margin:0;pointer-events:none}
+.tri{flex:none;width:14px;height:13px}
+.tri path{fill:transparent;stroke:var(--fg-2);stroke-width:1.2;transition:fill .4s var(--ease),stroke .4s var(--ease)}
+.choice:hover,.consent:hover{color:var(--fg-3)}
+.choice input:checked~span,.consent input:checked~span{color:var(--fg)}
+.choice input:checked~.tri path,.consent input:checked~.tri path{fill:var(--amber);stroke:var(--amber)}
+.choice input:focus-visible~span,.consent input:focus-visible~span{outline:2px solid var(--amber);outline-offset:4px}
+.field>.consent{align-items:flex-start;font-size:16px;font-weight:200;line-height:1.5;text-transform:none;letter-spacing:0;color:var(--fg-2)}
+.field:focus-within>.consent{color:var(--fg-3)}
+.consent .tri{margin-top:.3em}
+.hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form__foot{display:flex;flex-wrap:wrap;align-items:center;gap:20px 32px}
+.form__status{font-size:16px;color:var(--fg-3);margin:0}
+
+/* =========================================================
+   Footer
+   ========================================================= */
+.footer{padding-block:96px 48px}
+.footer__claim{font-size:clamp(36px,4.4vw,64px);font-weight:400;letter-spacing:-.04em;line-height:1.1;color:var(--fg);max-width:14em}
+.footer__top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:32px;padding-bottom:96px}
+.footer__grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+.footer__grid ul{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px;justify-items:start}
+.footer__grid a.f{position:relative;color:var(--fg-3);text-decoration:none;font-size:16px}
+.footer__grid a.f::after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:1px;background:var(--amber);transform:scaleX(0);transform-origin:right;transition:transform .7s var(--ease)}
+.footer__grid a.f:hover::after,.footer__grid a.f:focus-visible::after{transform:scaleX(1);transform-origin:left}
+.footer__grid p:not(.label){font-size:16px}
+.footer__bottom{margin-top:72px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px;font-size:14px;color:var(--fg-2)}
+
+/* =========================================================
+   Pages légales (dialog plein écran)
+   ========================================================= */
+dialog.legal{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:var(--bg);color:var(--fg-2);overflow-y:auto;overscroll-behavior:contain}
+dialog.legal::backdrop{background:var(--bg)}
+dialog.legal[open]{animation:fadeIn .6s var(--ease)}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+html:has(dialog[open]){overflow:hidden}
+.legal__bar{position:sticky;top:0;background:var(--bg);display:flex;justify-content:flex-end;max-width:840px;margin:0 auto;padding:24px var(--gutter)}
+.legal__inner{max-width:840px;margin:0 auto;padding:24px var(--gutter) 120px}
+.legal .h2{font-size:clamp(44px,5.4vw,78px);margin:16px 0 56px}
+.legal h3{font-size:14px;font-weight:600;text-transform:uppercase;letter-spacing:.025em;color:var(--fg);margin:48px 0 12px}
+.legal p:not(.label),.legal li{font-size:17px}
+.legal p:not(.label)+p{margin-top:12px}
+.legal ul{margin:8px 0 0;padding-left:1.2em}
+html:not(.js) dialog.legal{display:block;position:static;height:auto;overflow:visible}
+
+/* =========================================================
+   Curseur personnalisé (pointeurs précis uniquement)
+   ========================================================= */
+.cursor{position:fixed;left:0;top:0;z-index:100;pointer-events:none;width:0;height:0;opacity:0;transition:opacity .3s var(--ease)}
+.cursor.is-visible{opacity:1}
+.cursor__dot{position:absolute;left:-4px;top:-4px;width:8px;height:8px;border-radius:50%;background:#fff;transition:transform .5s var(--ease),background-color .5s var(--ease),opacity .4s var(--ease)}
+.cursor.is-hover .cursor__dot{transform:scale(5);background-color:rgba(255,255,255,.14)}
+.cursor.is-text .cursor__dot{opacity:0}
+.cursor.is-down .cursor__dot{transform:scale(.7)}
+.cursor.is-hover.is-down .cursor__dot{transform:scale(4)}
+html.has-cursor,html.has-cursor *{cursor:none!important}
+html.has-cursor input:not([type=radio]):not([type=checkbox]),html.has-cursor textarea{cursor:text!important}
+
+/* =========================================================
+   Révélations au scroll (activées seulement avec JS)
+   ========================================================= */
+.js .js-words .w{display:inline-block;opacity:0;transform:translate3d(0,.45em,0);transition:opacity 1s var(--ease),transform 1.2s var(--ease);transition-delay:calc(var(--i) * 70ms + var(--d,0ms))}
+.js .js-words.is-in .w{opacity:1;transform:none}
+.js .reveal{opacity:0;transform:translate3d(0,28px,0);transition:opacity 1.1s var(--ease),transform 1.2s var(--ease);transition-delay:var(--d,0ms)}
+.js .reveal.is-in{opacity:1;transform:none}
+@media (hover:hover) and (min-width:821px){
+  .js .steps .step{opacity:.5}
+  .js .steps .step.is-active{opacity:1}
+}
+
+/* =========================================================
+   Responsive
+   ========================================================= */
+@media (max-width:1100px){
+  :root{--gutter:32px}
+  .nav__links{gap:24px}
+  .cols,.offer{column-gap:56px}
+}
+@media (max-width:960px){
+  .nav__links{display:none}
+  .nav__menu{display:block}
+  .nav__cta{margin-left:auto}
+  .nav__menu{margin-left:24px}
+}
+@media (max-width:820px){
+  :root{--gutter:20px;--sec:88px}
+  .h1{font-size:clamp(40px,12.4vw,52px)}
+  .h2{font-size:clamp(38px,11.6vw,48px)}
+  .nav__inner{padding-block:20px}
+  .nav__cta{display:none}
+  .hero{padding-top:112px;min-height:0}
+  .hero__grid,.cols,.cols--5-7,.offer{grid-template-columns:minmax(0,1fr)}
+  .hero .label{margin-bottom:24px}
+  .hero .h1{margin-bottom:28px}
+  .hero__visual{height:min(88vw,380px);max-height:none;aspect-ratio:auto}
+  .hero__meta{margin-top:24px}
+  .offer{gap:24px;padding-block:72px}
+  .offer .offer__visual{order:-1;aspect-ratio:auto;height:min(78vw,340px)}
+  .offer .h2{margin:20px 0 24px}
+  .feat{grid-template-columns:minmax(0,1fr)}
+  .facts{gap:28px 40px}
+  .sticky{position:static}
+  .steps__visual{height:220px;aspect-ratio:auto;margin-top:32px}
+  .faq__visual,.contact__visual{display:none}
+  .steps{gap:56px}
+  .step{grid-template-columns:minmax(0,1fr)}
+  .step__num{padding-top:0}
+  .line{grid-template-columns:minmax(0,1fr);gap:6px}
+  .demo__visual{margin-top:40px;height:260px}
+  .form__row{grid-template-columns:minmax(0,1fr)}
+  .faq__a{padding-right:0}
+  .footer__top{padding-bottom:64px}
+  .footer__grid{grid-template-columns:minmax(0,1fr)}
+  .footer__bottom{margin-top:56px}
+}
+@media (max-width:380px){
+  .brand__name{font-size:13px}
+}
+
+/* =========================================================
+   Mouvement réduit
+   ========================================================= */
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;transition-delay:0ms!important}
+  .js .js-words .w,.js .reveal,.menu__links a{opacity:1!important;transform:none!important}
+  .js .steps .step{opacity:1!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<canvas id="constellation" aria-hidden="true"></canvas>
+
+<!-- ======================= NAVIGATION ======================= -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="brand" href="#top" aria-label="[NOM DE L'AGENCE], retour en haut de page">
+      <svg class="brand__logo" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M16 3.5 29 27H3z" fill="none" stroke="#8052ff" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M16 15l4.4 7.6h-8.8z" fill="#15846e"/>
+      </svg>
+      <span class="brand__name">[NOM DE L'AGENCE]</span>
+    </a>
+    <nav class="nav__links" aria-label="Navigation principale">
+      <a href="#offres">Offres</a>
+      <a href="#demo">Démo</a>
+      <a href="#methode">Méthode</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn nav__cta" href="#contact">Demander une démo</a>
+    <button class="nav__menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav class="menu__links" aria-label="Navigation mobile">
+    <a href="#offres" style="--i:0">Offres</a>
+    <a href="#demo" style="--i:1">Démo</a>
+    <a href="#methode" style="--i:2">Méthode</a>
+    <a href="#faq" style="--i:3">FAQ</a>
+    <a href="#contact" style="--i:4">Contact</a>
+  </nav>
+  <div><a class="btn" href="#contact">Demander une démo</a></div>
+</div>
+
+<main id="main">
+
+  <!-- ======================= HERO ======================= -->
+  <section class="hero" id="top" data-shape="call" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero__grid">
+        <div class="hero__text">
+          <p class="label reveal">Agence IA · Liège</p>
+          <h1 class="h1 js-words" id="hero-title" data-instant>Ne ratez plus jamais un appel pendant le coup de feu.</h1>
+          <p class="lead reveal" style="--d:500ms">Sonna, notre réceptionniste IA, décroche à votre place 24&nbsp;h/24, en français, néerlandais, allemand et anglais. Réservations, commandes, horaires, allergènes&nbsp;: elle gère, vous servez.</p>
+          <div class="actions reveal" style="--d:650ms">
+            <a class="link" href="#demo">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4.5 2.8 13 8l-8.5 5.2z" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg>
+              Écouter Sonna
+            </a>
+            <a class="link link--muted" href="#offres">Voir les offres <span class="arrow" aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="hero__visual" data-anchor aria-hidden="true"></div>
+      </div>
+      <div class="hero__meta reveal" style="--d:800ms">
+        <p class="label label--muted">Restaurants · Friteries · Bars</p>
+        <a class="scroll-cue label label--muted" href="#probleme"><span class="scroll-cue__line" aria-hidden="true"></span>Défiler</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= PROBLÈME ======================= -->
+  <section class="section problem" id="probleme" data-shape="scatter" aria-labelledby="pb-title">
+    <div class="container cols">
+      <div>
+        <p class="label reveal">Le problème</p>
+        <h2 class="h2 js-words" id="pb-title" style="margin-top:24px">Un appel manqué, c'est un client perdu.</h2>
+      </div>
+      <div class="stack">
+        <p class="statement reveal">Vendredi, 20&nbsp;h. La salle est pleine, la friteuse crépite, le téléphone sonne. <strong>Personne n'a les mains libres.</strong></p>
+        <p class="reveal" style="--d:120ms">Le client ne laisse pas de message. Il appelle l'établissement d'à côté, et y prend ses habitudes.</p>
+
+        <form class="calc reveal" id="calc" style="--d:200ms" onsubmit="return false" aria-labelledby="calc-title">
+          <p class="label" id="calc-title">Faites le calcul</p>
+          <p class="calc__sentence">
+            Si vous manquez
+            <span class="calc__field"><label class="sr-only" for="calc-calls">Appels manqués par service</label><input id="calc-calls" type="number" inputmode="numeric" min="0" max="99" value="3"></span>
+            appels par service, avec un panier moyen de
+            <span class="nowrap"><span class="calc__field"><label class="sr-only" for="calc-ticket">Panier moyen en euros</label><input id="calc-ticket" type="number" inputmode="numeric" min="0" max="9999" value="40"></span>&nbsp;€,</span>
+            sur
+            <span class="calc__field"><label class="sr-only" for="calc-services">Services par semaine</label><input id="calc-services" type="number" inputmode="numeric" min="0" max="99" value="10"></span>
+            services par semaine, c'est jusqu'à
+            <span class="calc__result"><span id="calc-out" data-count="5200" data-dur="1600">5&nbsp;200</span>&nbsp;€</span>
+            par mois qui partent ailleurs.
+          </p>
+          <p class="calc__note">Simulation indicative&nbsp;: remplacez les chiffres par les vôtres.</p>
+          <p class="sr-only" id="calc-live" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= OFFRES (zigzag) ======================= -->
+  <section id="offres" aria-label="Nos offres">
+
+    <!-- Offre 1 : Sonna -->
+    <article class="offer container" id="sonna" data-shape="voice" aria-labelledby="o1-title">
+      <div class="offer__text">
+        <p class="label reveal">Offre 01 — Sonna</p>
+        <h2 class="h2 js-words" id="o1-title">Sonna décroche. Vous, vous servez.</h2>
+        <p class="lead reveal">Votre réceptionniste téléphonique IA répond à chaque appel, de jour comme de nuit. Elle prend les réservations et les commandes, et répond aux questions de vos clients&nbsp;: horaires, menu, allergènes.</p>
+        <div class="langs reveal" style="--d:100ms" aria-label="Langues parlées par Sonna">
+          <span lang="fr">Français</span><span lang="nl">Nederlands</span><span lang="de">Deutsch</span><span lang="en">English</span>
+        </div>
+        <ul class="facts reveal" style="--d:150ms">
+          <li><span class="fact__num"><span data-count="24">24</span><span class="fact__unit">h/24</span></span><span class="fact__label">Toujours joignable</span></li>
+          <li><span class="fact__num"><span data-count="4">4</span><span class="fact__unit">langues</span></span><span class="fact__label">FR · NL · DE · EN</span></li>
+          <li><span class="fact__num"><span data-count="7">7</span><span class="fact__unit">j/7</span></span><span class="fact__label">Même les jours de fermeture</span></li>
+        </ul>
+        <ul class="feat reveal" style="--d:200ms">
+          <li>Réservations de tables</li>
+          <li>Commandes à emporter</li>
+          <li>Horaires et accès</li>
+          <li>Menu et allergènes</li>
+        </ul>
+        <div class="actions reveal" style="--d:250ms"><a class="link" href="#demo">Écouter Sonna <span class="arrow" aria-hidden="true">→</span></a></div>
+      </div>
+      <div class="offer__visual" data-anchor aria-hidden="true"></div>
+    </article>
+
+    <!-- Offre 2 : Sites internet -->
+    <article class="offer offer--rev container" id="sites" data-shape="phone" aria-labelledby="o2-title">
+      <div class="offer__text">
+        <p class="label reveal">Offre 02 — Site internet</p>
+        <h2 class="h2 js-words" id="o2-title">Un site qui donne faim, même sur mobile.</h2>
+        <p class="lead reveal">Votre menu, vos horaires et la réservation en ligne, sur un site rapide pensé d'abord pour le téléphone. Chaque mois, on le met à jour pour vous&nbsp;: nouveaux plats, fermetures, soirées spéciales.</p>
+        <ul class="facts reveal" style="--d:150ms">
+          <li><span class="fact__num"><span data-count="12">12</span><span class="fact__unit">mises à jour</span></span><span class="fact__label">Par an, une chaque mois</span></li>
+        </ul>
+        <ul class="feat reveal" style="--d:200ms">
+          <li>Menu</li>
+          <li>Horaires</li>
+          <li>Réservation</li>
+          <li>Adapté au mobile</li>
+        </ul>
+        <div class="actions reveal" style="--d:250ms"><a class="link" href="#contact">Demander un devis <span class="arrow" aria-hidden="true">→</span></a></div>
+      </div>
+      <div class="offer__visual" data-anchor aria-hidden="true"></div>
+    </article>
+
+    <!-- Offre 3 : Pack complet -->
+    <article class="offer container" id="pack" data-shape="tri" aria-labelledby="o3-title">
+      <div class="offer__text">
+        <p class="label reveal">Offre 03 — Pack complet</p>
+        <h2 class="h2 js-words" id="o3-title">Site, Sonna et Google. Tout est relié.</h2>
+        <p class="lead reveal">Le pack réunit votre site, Sonna et une fiche Google optimisée&nbsp;: vos clients vous trouvent, découvrent votre carte et réservent, en ligne ou par téléphone. Un seul interlocuteur, à Liège, pour tout.</p>
+        <ul class="facts reveal" style="--d:150ms">
+          <li><span class="fact__num"><span data-count="3">3</span><span class="fact__unit">en 1</span></span><span class="fact__label">Un seul interlocuteur</span></li>
+        </ul>
+        <ul class="feat reveal" style="--d:200ms">
+          <li>Site internet</li>
+          <li>Sonna</li>
+          <li>Fiche Google optimisée</li>
+          <li>[Option ou service inclus]</li>
+        </ul>
+        <div class="actions reveal" style="--d:250ms"><a class="btn" href="#contact">Demander le pack</a></div>
+      </div>
+      <div class="offer__visual" data-anchor aria-hidden="true"></div>
+    </article>
+  </section>
+
+  <!-- ======================= DÉMO AUDIO ======================= -->
+  <section class="section" id="demo" data-shape="wave" aria-labelledby="demo-title">
+    <div class="container">
+      <div class="cols">
+        <div>
+          <p class="label reveal">Démo</p>
+          <h2 class="h2 js-words" id="demo-title" style="margin-top:24px">Écoutez Sonna prendre une réservation.</h2>
+        </div>
+        <p class="lead reveal" style="align-self:end">Un vendredi soir, un client appelle pour réserver et pose une question sur les allergènes. Voici comment Sonna lui répond.</p>
+      </div>
+
+      <div class="demo__visual" data-anchor>
+        <button class="btn btn-play" id="play" type="button" aria-pressed="false" aria-describedby="demo-time">
+          <svg class="i-play" viewBox="0 0 14 14" aria-hidden="true"><path d="M3.5 1.8 12 7l-8.5 5.2z" fill="currentColor"/></svg>
+          <svg class="i-pause" viewBox="0 0 14 14" aria-hidden="true"><path d="M3 2h2.6v10H3zM8.4 2H11v10H8.4z" fill="currentColor"/></svg>
+          <span id="play-label">Écouter la démo</span>
+        </button>
+      </div>
+      <div class="demo__meta">
+        <p class="demo__time" id="demo-time">[Durée de l'enregistrement]</p>
+        <p class="demo__note" id="demo-note" hidden>Aperçu animé sans son — [ajoutez l'enregistrement de Sonna&nbsp;: fichier sonna-demo.mp3]</p>
+      </div>
+
+      <div class="cols">
+        <div></div>
+        <div>
+          <!-- data-start = seconde à laquelle la réplique commence dans l'enregistrement [à ajuster] -->
+          <ol class="transcript" id="transcript" aria-label="Transcription de la démo">
+            <li class="line line--sonna" data-start="0"><span class="line__who">Sonna</span><span class="line__text">«&nbsp;[Nom du restaurant], bonsoir&nbsp;! Ici Sonna, l'assistante virtuelle. Je vous écoute.&nbsp;»</span></li>
+            <li class="line" data-start="5"><span class="line__who">Client</span><span class="line__text">«&nbsp;Bonsoir, je voudrais réserver une table pour quatre, samedi à 20&nbsp;h.&nbsp;»</span></li>
+            <li class="line line--sonna" data-start="10"><span class="line__who">Sonna</span><span class="line__text">«&nbsp;Avec plaisir. Samedi à 20&nbsp;h, pour quatre personnes. À quel nom, s'il vous plaît&nbsp;?&nbsp;»</span></li>
+            <li class="line" data-start="16"><span class="line__who">Client</span><span class="line__text">«&nbsp;Lambert. Et vous avez des plats sans gluten&nbsp;?&nbsp;»</span></li>
+            <li class="line line--sonna" data-start="20"><span class="line__who">Sonna</span><span class="line__text">«&nbsp;Oui&nbsp;: [plats sans gluten de votre carte]. Votre table est réservée, à samedi&nbsp;!&nbsp;»</span></li>
+          </ol>
+          <p class="transcript__note">Conversation d'exemple. [Remplacez-la par un enregistrement réel de Sonna.]</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= COMMENT ÇA MARCHE ======================= -->
+  <section class="section" id="methode" data-shape="steps" aria-labelledby="steps-title">
+    <div class="container cols cols--5-7">
+      <div class="sticky">
+        <p class="label reveal">Comment ça marche</p>
+        <h2 class="h2 js-words" id="steps-title" style="margin-top:24px">Trois étapes, et Sonna est en service.</h2>
+        <div class="steps__visual" data-anchor aria-hidden="true"></div>
+      </div>
+      <ol class="steps">
+        <li class="step is-active reveal">
+          <span class="step__num">Étape 01</span>
+          <div>
+            <h3 class="h3">On fait connaissance</h3>
+            <p>Un premier échange pour comprendre votre établissement&nbsp;: votre carte, vos horaires, vos allergènes et votre façon de prendre les réservations.</p>
+          </div>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">Étape 02</span>
+          <div>
+            <h3 class="h3">On configure tout</h3>
+            <p>On apprend à Sonna tout ce qu'elle doit savoir, on construit votre site et on optimise votre fiche Google, selon l'offre choisie.</p>
+          </div>
+        </li>
+        <li class="step reveal">
+          <span class="step__num">Étape 03</span>
+          <div>
+            <h3 class="h3">Vous servez, Sonna décroche</h3>
+            <p>Vous activez le renvoi d'appel et Sonna prend le relais. Chaque mois, on met à jour vos informations et on ajuste ce qui doit l'être.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ======================= FAQ ======================= -->
+  <section class="section" id="faq" data-shape="bubble" aria-labelledby="faq-title">
+    <div class="container cols cols--5-7">
+      <div class="sticky">
+        <p class="label reveal">FAQ</p>
+        <h2 class="h2 js-words" id="faq-title" style="margin-top:24px">Vos questions, nos réponses.</h2>
+        <div class="faq__visual" data-anchor aria-hidden="true"></div>
+      </div>
+      <div class="faq reveal">
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-1" id="faq-q1"><span>Mes clients sauront-ils qu'ils parlent à une IA&nbsp;?</span><span class="faq__icon" aria-hidden="true"></span></button>
+          <div class="faq__panel" id="faq-1" role="region" aria-labelledby="faq-q1"><div><p class="faq__a">Oui. Sonna se présente comme l'assistante virtuelle de votre établissement. Elle parle naturellement, en toute transparence.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-2" id="faq-q2"><span>Dans quelles langues Sonna répond-elle&nbsp;?</span><span class="faq__icon" aria-hidden="true"></span></button>
+          <div class="faq__panel" id="faq-2" role="region" aria-labelledby="faq-q2"><div><p class="faq__a">En français, en néerlandais, en allemand et en anglais&nbsp;: elle répond à vos clients dans leur langue.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-3" id="faq-q3"><span>Dois-je changer de numéro de téléphone&nbsp;?</span><span class="faq__icon" aria-hidden="true"></span></button>
+          <div class="faq__panel" id="faq-3" role="region" aria-labelledby="faq-q3"><div><p class="faq__a">Non. Vous gardez votre numéro et activez un renvoi d'appel vers Sonna&nbsp;: en permanence, pendant le service ou en dehors des heures d'ouverture. [À adapter selon votre opérateur.]</p></div></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-4" id="faq-q4"><span>Comment est-ce que je reçois les réservations et les commandes&nbsp;?</span><span class="faq__icon" aria-hidden="true"></span></button>
+          <div class="faq__panel" id="faq-4" role="region" aria-labelledby="faq-q4"><div><p class="faq__a">[À préciser&nbsp;: par SMS, par e-mail ou directement dans votre outil de réservation.]</p></div></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-5" id="faq-q5"><span>Et si Sonna ne connaît pas la réponse&nbsp;?</span><span class="faq__icon" aria-hidden="true"></span></button>
+          <div class="faq__panel" id="faq-5" role="region" aria-labelledby="faq-q5"><div><p class="faq__a">Elle répond à partir des informations que vous lui avez confiées. Pour le reste, elle prend un message et vous le transmet [ou transfère l'appel vers votre numéro — à préciser].</p></div></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-6" id="faq-q6"><span>Combien ça coûte&nbsp;?</span><span class="faq__icon" aria-hidden="true"></span></button>
+          <div class="faq__panel" id="faq-6" role="region" aria-labelledby="faq-q6"><div><p class="faq__a">[Vos tarifs ou «&nbsp;à partir de…&nbsp;».] Chaque établissement est différent&nbsp;: après un premier échange, on vous fait une proposition claire.</p></div></div>
+        </div>
+        <div class="faq__item">
+          <button class="faq__q" type="button" aria-expanded="false" aria-controls="faq-7" id="faq-q7"><span>Et les données de mes clients&nbsp;?</span><span class="faq__icon" aria-hidden="true"></span></button>
+          <div class="faq__panel" id="faq-7" role="region" aria-labelledby="faq-q7"><div><p class="faq__a">Elles sont traitées dans le respect du RGPD. [Précisez où les données sont hébergées et combien de temps elles sont conservées.]</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= CONTACT ======================= -->
+  <section class="section" id="contact" data-shape="pin" aria-labelledby="contact-title">
+    <div class="container cols">
+      <div>
+        <p class="label reveal">Contact</p>
+        <h2 class="h2 js-words" id="contact-title" style="margin-top:24px">Parlons de votre établissement.</h2>
+        <p class="lead reveal" style="margin-top:32px">Dites-nous en quelques mots comment vous travaillez. On vous recontacte pour une démo [délai de réponse].</p>
+        <ul class="contact__list reveal" style="--d:120ms">
+          <li>
+            <a class="link" id="whatsapp" href="https://wa.me/32XXXXXXXXX" target="_blank" rel="noopener">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.8a6.2 6.2 0 0 0-5.4 9.3L1.8 14.2l3.2-.8A6.2 6.2 0 1 0 8 1.8z" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
+              Écrire sur WhatsApp <span class="arrow" aria-hidden="true">→</span>
+            </a>
+          </li>
+          <li><a class="plain ulink" href="mailto:[contact@agence.be]">[contact@agence.be]</a></li>
+          <li><a class="plain ulink" href="tel:[+32XXXXXXXXX]">[+32 4XX XX XX XX]</a></li>
+          <li><span class="plain">Liège, Belgique</span></li>
+        </ul>
+        <div class="contact__visual" data-anchor aria-hidden="true"></div>
+      </div>
+
+      <form class="form reveal" id="contact-form" novalidate style="--d:150ms" aria-label="Formulaire de demande de démo">
+        <div class="form__row">
+          <div class="field">
+            <label for="f-nom">Nom et prénom</label>
+            <input id="f-nom" name="nom" type="text" autocomplete="name" placeholder="Votre nom" required aria-describedby="e-nom">
+            <span class="field__line" aria-hidden="true"></span>
+            <p class="field__err" id="e-nom" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-etab">Établissement</label>
+            <input id="f-etab" name="etablissement" type="text" autocomplete="organization" placeholder="Nom de l'établissement" required aria-describedby="e-etab">
+            <span class="field__line" aria-hidden="true"></span>
+            <p class="field__err" id="e-etab" aria-live="polite"></p>
+          </div>
+        </div>
+        <div class="form__row">
+          <div class="field">
+            <label for="f-tel">Téléphone</label>
+            <input id="f-tel" name="telephone" type="tel" autocomplete="tel" inputmode="tel" placeholder="04XX XX XX XX" aria-describedby="e-tel">
+            <span class="field__line" aria-hidden="true"></span>
+            <p class="field__err" id="e-tel" aria-live="polite"></p>
+          </div>
+          <div class="field">
+            <label for="f-mail">E-mail</label>
+            <input id="f-mail" name="email" type="email" autocomplete="email" placeholder="vous@exemple.be" aria-describedby="e-mail">
+            <span class="field__line" aria-hidden="true"></span>
+            <p class="field__err" id="e-mail" aria-live="polite"></p>
+          </div>
+        </div>
+        <fieldset class="field">
+          <legend>Ce qui vous intéresse</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="offre" value="Sonna" checked><svg class="tri" viewBox="0 0 14 13" aria-hidden="true"><path d="M7 1.2 13 11.8H1z" stroke-linejoin="round"/></svg><span>Sonna</span></label>
+            <label class="choice"><input type="radio" name="offre" value="Site internet"><svg class="tri" viewBox="0 0 14 13" aria-hidden="true"><path d="M7 1.2 13 11.8H1z" stroke-linejoin="round"/></svg><span>Site internet</span></label>
+            <label class="choice"><input type="radio" name="offre" value="Pack complet"><svg class="tri" viewBox="0 0 14 13" aria-hidden="true"><path d="M7 1.2 13 11.8H1z" stroke-linejoin="round"/></svg><span>Pack complet</span></label>
+            <label class="choice"><input type="radio" name="offre" value="Je ne sais pas encore"><svg class="tri" viewBox="0 0 14 13" aria-hidden="true"><path d="M7 1.2 13 11.8H1z" stroke-linejoin="round"/></svg><span>Je ne sais pas encore</span></label>
+          </div>
+        </fieldset>
+        <div class="field">
+          <label for="f-msg">Message <span style="text-transform:none;font-weight:200">(facultatif)</span></label>
+          <textarea id="f-msg" name="message" rows="3" placeholder="Vos horaires, le nombre de couverts, vos questions…"></textarea>
+          <span class="field__line" aria-hidden="true"></span>
+        </div>
+        <div class="hp" aria-hidden="true"><label for="f-site">Ne pas remplir</label><input id="f-site" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <div class="field">
+          <label class="consent">
+            <input type="checkbox" name="consentement" id="f-consent" required aria-describedby="e-consent">
+            <svg class="tri" viewBox="0 0 14 13" aria-hidden="true"><path d="M7 1.2 13 11.8H1z" stroke-linejoin="round"/></svg>
+            <span>J'accepte que [NOM DE L'AGENCE] utilise ces informations pour me recontacter. Voir la <a class="ulink" href="#politique-de-confidentialite" data-dialog="privacy">politique de confidentialité</a>.</span>
+          </label>
+          <p class="field__err" id="e-consent" aria-live="polite"></p>
+        </div>
+        <div class="form__foot">
+          <button class="btn" type="submit" id="f-submit">Envoyer ma demande</button>
+          <p class="form__status" id="f-status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <p class="footer__claim">Ne ratez plus jamais un appel.</p>
+      <a class="link" href="#contact">Demander une démo <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+    <div class="footer__grid">
+      <div>
+        <a class="brand" href="#top" aria-label="[NOM DE L'AGENCE], retour en haut de page">
+          <svg class="brand__logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3.5 29 27H3z" fill="none" stroke="#8052ff" stroke-width="2" stroke-linejoin="round"/><path d="M16 15l4.4 7.6h-8.8z" fill="#15846e"/></svg>
+          <span>[NOM DE L'AGENCE]</span>
+        </a>
+        <p style="margin-top:16px;max-width:22em">L'agence liégeoise qui aide les restaurants, friteries et bars à passer à l'IA.</p>
+      </div>
+      <div>
+        <p class="label label--muted">Contact</p>
+        <ul>
+          <li><a class="f" href="mailto:[contact@agence.be]">[contact@agence.be]</a></li>
+          <li><a class="f" href="tel:[+32XXXXXXXXX]">[+32 4XX XX XX XX]</a></li>
+          <li><a class="f" id="whatsapp-footer" href="https://wa.me/32XXXXXXXXX" target="_blank" rel="noopener">WhatsApp</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="label label--muted">Informations</p>
+        <ul>
+          <li><a class="f" href="#mentions-legales" data-dialog="legal">Mentions légales</a></li>
+          <li><a class="f" href="#politique-de-confidentialite" data-dialog="privacy">Politique de confidentialité</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© <span id="year">2026</span> [NOM DE L'AGENCE] · [Adresse], Liège</p>
+      <p>[Numéro d'entreprise BCE&nbsp;: BE&nbsp;0XXX.XXX.XXX]</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ======================= MENTIONS LÉGALES ======================= -->
+<dialog class="legal" id="legal" aria-labelledby="legal-title">
+  <div class="legal__bar"><button class="link legal__close" type="button">Fermer <span aria-hidden="true">×</span></button></div>
+  <div class="legal__inner" id="mentions-legales">
+    <p class="label">Informations</p>
+    <h2 class="h2" id="legal-title">Mentions légales</h2>
+    <h3>Éditeur du site</h3>
+    <p>[NOM DE L'AGENCE] — [forme juridique, ex. SRL ou entreprise en personne physique]<br>[Rue et numéro], [code postal] Liège, Belgique<br>Numéro d'entreprise (BCE)&nbsp;: [BE&nbsp;0XXX.XXX.XXX]<br>TVA&nbsp;: [BE&nbsp;0XXX.XXX.XXX]</p>
+    <h3>Contact</h3>
+    <p>E-mail&nbsp;: [contact@agence.be]<br>Téléphone&nbsp;: [+32 4XX XX XX XX]</p>
+    <h3>Responsable de la publication</h3>
+    <p>[Prénom Nom], [fonction]</p>
+    <h3>Hébergement</h3>
+    <p>[Nom de l'hébergeur], [adresse de l'hébergeur], [site web de l'hébergeur]</p>
+    <h3>Propriété intellectuelle</h3>
+    <p>L'ensemble des contenus de ce site (textes, visuels, animations, logo) est la propriété de [NOM DE L'AGENCE], sauf mention contraire. Toute reproduction sans autorisation écrite préalable est interdite.</p>
+    <h3>Responsabilité</h3>
+    <p>[NOM DE L'AGENCE] veille à l'exactitude des informations publiées sur ce site, sans pouvoir garantir leur exhaustivité. Les liens vers des sites tiers sont fournis à titre informatif.</p>
+    <h3>Droit applicable</h3>
+    <p>Le présent site est soumis au droit belge. [Tribunaux compétents&nbsp;: arrondissement judiciaire de Liège — à confirmer.]</p>
+    <p style="margin-top:40px"><a class="ulink" href="#politique-de-confidentialite" data-dialog="privacy">Lire la politique de confidentialité</a></p>
+  </div>
+</dialog>
+
+<!-- ======================= POLITIQUE DE CONFIDENTIALITÉ ======================= -->
+<dialog class="legal" id="privacy" aria-labelledby="privacy-title">
+  <div class="legal__bar"><button class="link legal__close" type="button">Fermer <span aria-hidden="true">×</span></button></div>
+  <div class="legal__inner" id="politique-de-confidentialite">
+    <p class="label">Informations</p>
+    <h2 class="h2" id="privacy-title">Politique de confidentialité</h2>
+    <p>Dernière mise à jour&nbsp;: [date].</p>
+    <h3>Responsable du traitement</h3>
+    <p>[NOM DE L'AGENCE], [adresse], Liège, Belgique — [contact@agence.be].</p>
+    <h3>Données collectées</h3>
+    <p>Via le formulaire de contact&nbsp;: nom, nom de l'établissement, téléphone, e-mail, offre qui vous intéresse et message. Si vous nous écrivez sur WhatsApp, vos échanges sont également soumis aux conditions de ce service.</p>
+    <h3>Finalités et base légale</h3>
+    <p>Ces données servent uniquement à répondre à votre demande, à vous recontacter et, le cas échéant, à vous adresser une proposition. Base légale&nbsp;: votre consentement et l'exécution de mesures précontractuelles (article&nbsp;6.1.a et 6.1.b du RGPD).</p>
+    <h3>Destinataires</h3>
+    <p>Vos données ne sont jamais vendues. Elles sont accessibles à [NOM DE L'AGENCE] et à ses prestataires techniques&nbsp;: [hébergeur, service d'envoi du formulaire, messagerie].</p>
+    <h3>Durée de conservation</h3>
+    <p>[Durée, ex. 3 ans] à compter de notre dernier échange, sauf obligation légale contraire.</p>
+    <h3>Vos droits</h3>
+    <p>Vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité de vos données, ainsi que du droit de retirer votre consentement à tout moment. Écrivez-nous à [contact@agence.be].</p>
+    <p>Vous pouvez aussi introduire une réclamation auprès de l'Autorité de protection des données, rue de la Presse 35, 1000 Bruxelles (autoriteprotectiondonnees.be).</p>
+    <h3>Cookies et services tiers</h3>
+    <p>Ce site ne dépose aucun cookie publicitaire ni de mesure d'audience. [À adapter si vous ajoutez un outil de statistiques.] La police de caractères Inter est chargée depuis Google Fonts&nbsp;: votre adresse IP est transmise à Google à cette occasion. [Pour l'éviter, hébergez la police sur votre propre serveur.]</p>
+    <h3>Appels traités par Sonna</h3>
+    <p>[Les données des appels traités par Sonna pour le compte d'un établissement font l'objet d'un contrat de sous-traitance distinct avec cet établissement — à préciser.]</p>
+    <p style="margin-top:40px"><a class="ulink" href="#mentions-legales" data-dialog="legal">Lire les mentions légales</a></p>
+  </div>
+</dialog>
+
+<script>
+(() => {
+  'use strict';
+
+  /* ======================================================================
+     CONFIGURATION — à compléter
+     ====================================================================== */
+  const CONFIG = {
+    // [URL de votre service de formulaire, ex. https://formspree.io/f/xxxxxx]
+    // Laissez vide : le formulaire ouvre alors le logiciel e-mail du visiteur.
+    formEndpoint: '',
+    email: '[contact@agence.be]',          // [VOTRE ADRESSE E-MAIL]
+    whatsapp: '32XXXXXXXXX',               // [VOTRE NUMÉRO WHATSAPP, format international sans + ni espaces]
+    whatsappMessage: 'Bonjour, je souhaite en savoir plus sur Sonna pour mon établissement.',
+    demoAudio: 'sonna-demo.mp3'            // [ENREGISTREMENT DE LA DÉMO, à placer à côté de index.html]
+  };
+
+  /* ======================================================================
+     Utilitaires
+     ====================================================================== */
+  const $ = (s, c = document) => c.querySelector(s);
+  const $$ = (s, c = document) => Array.from(c.querySelectorAll(s));
+  const root = document.documentElement;
+  const mqReduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let reduced = mqReduce.matches;
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const nf = new Intl.NumberFormat('fr-BE');
+  const rafThrottle = fn => { let q = false; return () => { if (q) return; q = true; requestAnimationFrame(() => { q = false; fn(); }); }; };
+
+  $('#year').textContent = new Date().getFullYear();
+  const wa = `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(CONFIG.whatsappMessage)}`;
+  $$('#whatsapp, #whatsapp-footer').forEach(a => { a.href = wa; });
+
+  /* ======================================================================
+     CONSTELLATION — moteur de particules (canvas 2D)
+     Des milliers de triangles en contour qui se regroupent en formes
+     différentes selon la section visible, respirent, fuient la souris
+     (formes) ou sont attirés par elle (particules d'ambiance).
+     ====================================================================== */
+  const Engine = (() => {
+    const canvas = $('#constellation');
+    const ctx = canvas && canvas.getContext ? canvas.getContext('2d') : null;
+    const api = {
+      pointer: { x: -9999, y: -9999, active: false, magnet: false },
+      level: 0, step: 0, playing: false,
+      measure() {}, start() {}, stop() {}, render() {}, onFrame: null
+    };
+    if (!ctx) return api;
+
+    const PALETTE = ['#8052ff', '#ffb829', '#15846e', '#ff4fa3', '#3d8bff'];
+    const CUM = [0.3, 0.48, 0.66, 0.83, 1];
+    const LV = [0.14, 0.34, 0.62, 0.92];
+
+    let W = window.innerWidth, H = window.innerHeight, DPR = 1;
+    const small = Math.min(window.innerWidth, screen.width || 9999) < 760;
+    let N = Math.round(Math.min(3000, Math.max(900, (W * H) / 470)));
+    if (small) N = 1100;
+    else if ((navigator.hardwareConcurrency || 8) <= 4) N = Math.round(N * 0.75);
+    const SN = Math.floor(N * 0.84); // particules pouvant rejoindre une forme ; le reste = ambiance
+
+    const F = () => new Float32Array(N);
+    const px = F(), py = F(), vx = F(), vy = F(), hx = F(), hy = F(), hvx = F(), hvy = F();
+    const rot = F(), rs = F(), sz = F(), al = F(), a0 = F(), aa = F(), kk = F(), ph = F(), dep = F(), pu = F(), pv = F();
+    const col = new Uint8Array(N), strand = new Uint8Array(N), bk = new Uint8Array(N);
+
+    for (let i = 0; i < N; i++) {
+      px[i] = Math.random() * W; py[i] = Math.random() * H;
+      hx[i] = Math.random() * W; hy[i] = Math.random() * H;
+      hvx[i] = (Math.random() - 0.5) * 0.22; hvy[i] = (Math.random() - 0.5) * 0.22 - 0.04;
+      rot[i] = Math.random() * Math.PI * 2; rs[i] = (Math.random() - 0.5) * 0.028;
+      sz[i] = i < SN ? 2.1 + Math.random() * 2.5 : 1.5 + Math.random() * 2.1;
+      const r = Math.random(); let c = 0; while (r > CUM[c]) c++; col[i] = c;
+      a0[i] = 0.55 + Math.random() * 0.45; aa[i] = 0.1 + Math.random() * 0.22; al[i] = 0;
+      kk[i] = 0.02 + Math.random() * 0.032; ph[i] = Math.random() * Math.PI * 2; dep[i] = 0.08 + Math.random() * 0.4;
+      pu[i] = Math.random() * 2 - 1; pv[i] = (Math.random() + Math.random() + Math.random() - 1.5) * 1.2; strand[i] = i % 3;
+    }
+    const groups = PALETTE.map((_, c) => { const a = []; for (let i = 0; i < N; i++) if (col[i] === c) a.push(i); return Int32Array.from(a); });
+
+    /* ---------- Échantillonnage des formes (dessinées sur 400×400) ---------- */
+    const rr = (g, x, y, w, h, r) => { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); };
+    const ln = (g, x1, y1, x2, y2) => { g.beginPath(); g.moveTo(x1, y1); g.lineTo(x2, y2); g.stroke(); };
+
+    function samplePart(draw, count) {
+      const S = 400, c = document.createElement('canvas'); c.width = c.height = S;
+      const g = c.getContext('2d', { willReadFrequently: true });
+      g.fillStyle = g.strokeStyle = '#fff'; g.lineCap = 'round'; g.lineJoin = 'round';
+      draw(g);
+      const d = g.getImageData(0, 0, S, S).data, cand = [];
+      for (let y = 0; y < S; y += 2) for (let x = 0; x < S; x += 2) if (d[(y * S + x) * 4 + 3] > 120) cand.push(x, y);
+      const m = cand.length / 2, out = new Float32Array(count * 2);
+      for (let i = 0; i < count; i++) {
+        const j = (Math.random() * m) | 0;
+        out[i * 2] = (cand[j * 2] + Math.random() * 2 - 200) / 200;
+        out[i * 2 + 1] = (cand[j * 2 + 1] + Math.random() * 2 - 200) / 200;
+      }
+      return out;
+    }
+    function makeShape(parts, extra) {
+      const pts = new Float32Array(SN * 2), tag = new Uint8Array(SN);
+      let off = 0;
+      parts.forEach((p, k) => {
+        const cnt = k === parts.length - 1 ? SN - off : Math.round(SN * p.f);
+        pts.set(samplePart(p.d, cnt), off * 2); tag.fill(p.t !== undefined ? p.t : k, off, off + cnt); off += cnt;
+      });
+      // recentrage sur la boîte englobante
+      let x0 = 9, x1 = -9, y0 = 9, y1 = -9;
+      for (let i = 0; i < SN; i++) { const x = pts[i * 2], y = pts[i * 2 + 1]; if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+      const ox = (x0 + x1) / 2, oy = (y0 + y1) / 2;
+      for (let i = 0; i < SN; i++) { pts[i * 2] -= ox; pts[i * 2 + 1] -= oy; }
+      // mélange : chaque forme répartit les particules différemment → morphing en essaim
+      for (let i = SN - 1; i > 0; i--) {
+        const j = (Math.random() * (i + 1)) | 0;
+        let t = pts[i * 2]; pts[i * 2] = pts[j * 2]; pts[j * 2] = t;
+        t = pts[i * 2 + 1]; pts[i * 2 + 1] = pts[j * 2 + 1]; pts[j * 2 + 1] = t;
+        t = tag[i]; tag[i] = tag[j]; tag[j] = t;
+      }
+      // centroïdes par tag (utilisés par les animations propres à chaque forme)
+      const cx = [], cy = [], cn = [];
+      for (let i = 0; i < SN; i++) { const k = tag[i]; cx[k] = (cx[k] || 0) + pts[i * 2]; cy[k] = (cy[k] || 0) + pts[i * 2 + 1]; cn[k] = (cn[k] || 0) + 1; }
+      const cent = cn.map((n, k) => [cx[k] / n, cy[k] / n]);
+      const norm = (x, y) => [(x - 200) / 200 - ox, (y - 200) / 200 - oy];
+      return Object.assign({ pts, tag, cent, norm }, extra ? extra(norm) : {});
+    }
+
+    const SH = {};
+    // Héros : combiné de téléphone + ondes
+    SH.call = makeShape([
+      { f: 0.58, d: g => {
+        g.lineWidth = 44; g.beginPath(); g.arc(300, 100, 200, Math.PI * 0.5, Math.PI); g.stroke();
+        rr(g, 64, 70, 108, 58, 24); g.fill();
+        rr(g, 272, 228, 58, 108, 24); g.fill();
+      } },
+      { f: 0.42, d: g => { g.lineWidth = 13; [74, 120, 166].forEach(r => { g.beginPath(); g.arc(186, 214, r, -Math.PI * 0.44, -Math.PI * 0.06); g.stroke(); }); } }
+    ], norm => ({ c0: norm(186, 214) }));
+    // Offre Sonna : forme d'onde vocale
+    SH.voice = makeShape([{ f: 1, d: g => {
+      const hs = [0.14, 0.3, 0.5, 0.34, 0.68, 0.94, 0.6, 1, 0.72, 0.88, 0.48, 0.64, 0.34, 0.22, 0.12];
+      g.lineWidth = 11;
+      hs.forEach((h, i) => { const x = 40 + 320 * i / (hs.length - 1), hh = 18 + h * 280; ln(g, x, 200 - hh / 2, x, 200 + hh / 2); });
+    } }]);
+    // Offre site : smartphone avec menu
+    SH.phone = makeShape([{ f: 1, d: g => {
+      g.lineWidth = 7; rr(g, 118, 22, 164, 356, 30); g.stroke();
+      g.lineWidth = 5; ln(g, 182, 46, 218, 46);
+      g.lineWidth = 9; ln(g, 146, 86, 210, 86);
+      g.lineWidth = 4; ln(g, 146, 112, 254, 112); ln(g, 146, 128, 226, 128);
+      g.lineWidth = 5; rr(g, 146, 152, 108, 76, 12); g.stroke();
+      g.lineWidth = 4; [252, 272, 292].forEach((y, k) => { ln(g, 146, y, 214 - k * 12, y); ln(g, 240, y, 254, y); });
+      rr(g, 156, 322, 88, 28, 14); g.fill();
+    } }]);
+    // Pack : trois triangles imbriqués (site, Sonna, Google), écho du logo
+    const triPath = (g, cx, cy, R) => { g.beginPath(); for (let k = 0; k < 3; k++) { const a = -Math.PI / 2 + k * 2 * Math.PI / 3, x = cx + R * Math.cos(a), y = cy + R * Math.sin(a); if (k) g.lineTo(x, y); else g.moveTo(x, y); } g.closePath(); };
+    SH.tri = makeShape([
+      { f: 0.46, d: g => { g.lineWidth = 9; triPath(g, 200, 226, 192); g.stroke(); } },
+      { f: 0.32, d: g => { g.lineWidth = 8; triPath(g, 200, 226, 112); g.stroke(); } },
+      { f: 0.22, d: g => { triPath(g, 200, 226, 46); g.fill(); } }
+    ]);
+    // Étapes : trois nœuds reliés
+    const NODES = [[84, 304], [200, 200], [316, 96]];
+    const node = (n) => g => { g.lineWidth = 7; g.beginPath(); g.arc(n[0], n[1], 44, 0, Math.PI * 2); g.stroke(); g.beginPath(); g.moveTo(n[0], n[1] - 13); g.lineTo(n[0] + 12, n[1] + 9); g.lineTo(n[0] - 12, n[1] + 9); g.closePath(); g.fill(); };
+    SH.steps = makeShape([
+      { f: 0.29, d: node(NODES[0]) }, { f: 0.29, d: node(NODES[1]) }, { f: 0.29, d: node(NODES[2]) },
+      { f: 0.13, d: g => { g.lineWidth = 3.5; g.setLineDash([2, 12]); for (let k = 0; k < 2; k++) { const p = NODES[k], q = NODES[k + 1], dx = q[0] - p[0], dy = q[1] - p[1], L = Math.hypot(dx, dy), ux = dx / L, uy = dy / L; ln(g, p[0] + ux * 60, p[1] + uy * 60, q[0] - ux * 60, q[1] - uy * 60); } } }
+    ]);
+    // FAQ : bulle de discussion avec points de saisie
+    SH.bubble = makeShape([
+      { f: 0.79, d: g => {
+        g.lineWidth = 8; rr(g, 46, 70, 308, 208, 66); g.stroke();
+        g.globalCompositeOperation = 'destination-out'; g.fillRect(118, 266, 58, 24); g.globalCompositeOperation = 'source-over';
+        g.beginPath(); g.moveTo(120, 276); g.lineTo(96, 338); g.lineTo(174, 276); g.stroke();
+      } },
+      { f: 0.07, d: g => { g.beginPath(); g.arc(140, 176, 15, 0, Math.PI * 2); g.fill(); } },
+      { f: 0.07, d: g => { g.beginPath(); g.arc(200, 176, 15, 0, Math.PI * 2); g.fill(); } },
+      { f: 0.07, d: g => { g.beginPath(); g.arc(260, 176, 15, 0, Math.PI * 2); g.fill(); } }
+    ]);
+    // Contact : repère de localisation (Liège)
+    SH.pin = makeShape([
+      { f: 0.84, d: g => {
+        const cx = 200, cy = 150, r = 110, py = 340, a = Math.acos(r / (py - cy));
+        g.lineWidth = 8; g.beginPath(); g.arc(cx, cy, r, Math.PI / 2 + a, Math.PI / 2 - a); g.lineTo(cx, py); g.closePath(); g.stroke();
+        g.lineWidth = 7; g.beginPath(); g.arc(cx, cy, 40, 0, Math.PI * 2); g.stroke();
+      } },
+      { f: 0.16, d: g => { g.lineWidth = 4; g.beginPath(); g.ellipse(200, 366, 74, 14, 0, 0, Math.PI * 2); g.stroke(); } }
+    ]);
+
+    /* ---------- Zones (sections) et ancrages ---------- */
+    let zones = [];
+    api.measure = () => {
+      const y = window.scrollY;
+      zones = $$('[data-shape]').map(el => {
+        const r = el.getBoundingClientRect();
+        return { name: el.dataset.shape, top: r.top + y, bottom: r.bottom + y, anchor: el.querySelector('[data-anchor]') };
+      });
+    };
+    function activeZone() {
+      const p = window.scrollY + H * 0.5; let best = null, bd = Infinity;
+      for (const z of zones) {
+        if (p >= z.top && p < z.bottom) return z;
+        const d = Math.min(Math.abs(p - z.top), Math.abs(p - z.bottom)); if (d < bd) { bd = d; best = z; }
+      }
+      return best;
+    }
+
+    /* ---------- Simulation ---------- */
+    let T = 0, lastName = '', lastCx = 0, lastCy = 0, lastSY = window.scrollY, lvS = 0, curOn = false, curSF = 1;
+    const NS = [1, 1, 1];
+    let MX = 0, MY = 0;
+
+    function step(dt, snap) {
+      const sy = window.scrollY, sd = snap ? 0 : sy - lastSY; lastSY = sy;
+      const z = activeZone();
+      let name = z ? z.name : 'scatter', rect = null;
+      if (name !== 'scatter' && z.anchor) {
+        const r = z.anchor.getBoundingClientRect();
+        if (r.width > 40 && r.height > 40) rect = r; else name = 'scatter';
+      } else name = 'scatter';
+      const S = SH[name];
+      const on = !!rect && (!!S || name === 'wave');
+      let cx = 0, cy = 0, sxs = 1, sys = 1;
+      if (on) {
+        cx = rect.left + rect.width / 2;
+        cy = H / 2 + (rect.top + rect.height / 2 - H / 2) * 0.9; // parallaxe légère
+        if (name === 'wave') { sxs = rect.width / 2 * 0.97; sys = rect.height / 2 * 0.92; }
+        else sxs = sys = Math.min(rect.width, rect.height) / 2 * 0.94;
+      }
+      const same = on && name === lastName;
+      const rdx = same && !snap ? cx - lastCx : 0, rdy = same && !snap ? cy - lastCy : 0;
+      lastName = on ? name : 'scatter'; lastCx = cx; lastCy = cy;
+      // taille des triangles proportionnelle à l'échelle de la forme (formes plus nettes sur mobile)
+      curOn = on;
+      const sfT = on ? Math.max(0.62, Math.min(1, (name === 'wave' ? sys * 1.6 : sxs) / 220)) : 1;
+      curSF = snap ? sfT : curSF + (sfT - curSF) * Math.min(1, 0.06 * dt);
+
+      // paramètres animés de la frame
+      const t = T, br = 1 + 0.028 * Math.sin(t * 0.9);
+      const tgtLv = api.playing ? 0.22 + api.level * 0.78 : 0.16 + 0.06 * Math.sin(t * 0.9);
+      lvS += (tgtLv - lvS) * Math.min(1, 0.12 * dt);
+      const amp = 0.26 + lvS * 0.68;
+      for (let k = 0; k < 3; k++) NS[k] += ((k === api.step ? 1.42 : 1) - NS[k]) * Math.min(1, 0.08 * dt);
+      const hAng = 0.05 * Math.sin(t * 0.8), hCa = Math.cos(hAng), hSa = Math.sin(hAng);
+      const pAng = -0.11 + 0.035 * Math.sin(t * 0.6), pCa = Math.cos(pAng), pSa = Math.sin(pAng), pFy = 0.02 * Math.sin(t * 0.9);
+      const triA = [0.05 * Math.sin(t * 0.5), 0.55 * Math.sin(t * 0.55), -t * 0.45];
+      const triC = triA.map(Math.cos), triSn = triA.map(Math.sin);
+      const triB = [0, 1, 2].map(j => 1 + 0.035 * Math.sin(t * 1.4 + j * 1.9));
+      const pinDy = 0.035 * Math.sin(t * 1.8), pinS = 1 + 0.12 * Math.sin(t * 1.8);
+      const dots = [0, 0, 0, 0].map((_, k) => k ? -0.065 * Math.max(0, Math.sin(t * 4.5 - k * 0.9)) : 0);
+
+      const damp = Math.pow(0.86, dt), ka = Math.min(1, 0.035 * dt);
+      const P = api.pointer, pAct = P.active && !snap;
+      const R = 120, R2 = R * R, REP = 2.6;
+      const RA = P.magnet ? 320 : 220, RA2 = RA * RA, ATT = P.magnet ? 1.3 : 0.55;
+
+      for (let i = 0; i < N; i++) {
+        let h0 = hx[i], h1 = hy[i];
+        if (!snap) { h0 += hvx[i] * dt; h1 += hvy[i] * dt - sd * dep[i]; }
+        const inS = on && i < SN;
+        let wx = 0, wy = 0;
+        if (h0 < -30) wx = W + 60; else if (h0 > W + 30) wx = -(W + 60);
+        if (h1 < -30) wy = H + 60; else if (h1 > H + 30) wy = -(H + 60);
+        if (wx || wy) { h0 += wx; h1 += wy; if (!inS) { px[i] += wx; py[i] += wy; } }
+        hx[i] = h0; hy[i] = h1;
+
+        let tx, ty, k, aT;
+        if (inS) {
+          let bx, by;
+          if (name === 'wave') {
+            const u = pu[i], env = Math.pow(Math.max(0, 1 - u * u), 1.3), sp = strand[i] * 1.15;
+            bx = u;
+            by = env * amp * (0.62 * Math.sin(u * 5 + t * 2 + sp) + 0.38 * Math.sin(u * 12 - t * 3.2 + sp * 1.7)) + pv[i] * 0.045 * (0.4 + env);
+          } else {
+            bx = S.pts[i * 2]; by = S.pts[i * 2 + 1];
+            const tg = S.tag[i];
+            switch (name) {
+              case 'call': {
+                if (tg === 1) { const c = S.c0, dx = bx - c[0], dy = by - c[1], d = Math.sqrt(dx * dx + dy * dy), s = 1 + 0.05 * Math.sin(t * 2.4 - d * 9); bx = c[0] + dx * s; by = c[1] + dy * s; }
+                else { const c = S.cent[0], dx = bx - c[0], dy = by - c[1]; bx = c[0] + dx * hCa - dy * hSa; by = c[1] + dx * hSa + dy * hCa; }
+                break;
+              }
+              case 'voice': by *= 1 + 0.3 * Math.sin(t * 3.2 + bx * 8) * (0.55 + 0.45 * Math.sin(t * 1.3 + bx * 2.5)); break;
+              case 'phone': { const x = bx, y = by; bx = x * pCa - y * pSa; by = x * pSa + y * pCa + pFy; break; }
+              case 'tri': { const c = S.cent[0], s = triB[tg], dx = (bx - c[0]) * s, dy = (by - c[1]) * s; bx = c[0] + dx * triC[tg] - dy * triSn[tg]; by = c[1] + dx * triSn[tg] + dy * triC[tg]; break; }
+              case 'steps': if (tg < 3) { const c = S.cent[tg], s = NS[tg]; bx = c[0] + (bx - c[0]) * s; by = c[1] + (by - c[1]) * s; } break;
+              case 'bubble': by += dots[tg] || 0; break;
+              case 'pin': if (tg === 0) by += pinDy; else { const c = S.cent[1]; bx = c[0] + (bx - c[0]) * pinS; } break;
+            }
+          }
+          bx += Math.sin(t * 1.1 + ph[i]) * 0.006; by += Math.cos(t * 1.3 + ph[i] * 1.7) * 0.006;
+          tx = cx + bx * sxs * br; ty = cy + by * sys * br;
+          px[i] += rdx; py[i] += rdy;
+          k = kk[i]; aT = a0[i];
+        } else {
+          tx = h0; ty = h1; k = 0.014; aT = i < SN ? aa[i] * 0.7 : aa[i];
+        }
+
+        if (snap) { px[i] = tx; py[i] = ty; vx[i] = vy[i] = 0; al[i] = aT; }
+        else {
+          let ax = (tx - px[i]) * k, ay = (ty - py[i]) * k;
+          if (pAct) {
+            const dx = px[i] - P.x, dy = py[i] - P.y, d2 = dx * dx + dy * dy;
+            if (inS) { if (d2 < R2) { const d = Math.sqrt(d2) + 0.001, f = (1 - d / R) * REP; ax += dx / d * f; ay += dy / d * f; } }
+            else if (d2 < RA2 && d2 > 324) { const d = Math.sqrt(d2), f = (1 - d / RA) * ATT; ax -= dx / d * f; ay -= dy / d * f; }
+          }
+          vx[i] = (vx[i] + ax * dt) * damp; vy[i] = (vy[i] + ay * dt) * damp;
+          px[i] += vx[i] * dt; py[i] += vy[i] * dt;
+          al[i] += (aT - al[i]) * ka;
+          rot[i] += rs[i] * dt;
+        }
+        const a = al[i];
+        bk[i] = a < 0.04 ? 9 : a < 0.24 ? 0 : a < 0.48 ? 1 : a < 0.77 ? 2 : 3;
+      }
+    }
+
+    function draw() {
+      ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+      ctx.clearRect(0, 0, W, H);
+      ctx.lineWidth = 1.1; ctx.lineJoin = 'round';
+      for (let c = 0; c < 5; c++) {
+        const g = groups[c];
+        for (let b = 0; b < 4; b++) {
+          ctx.beginPath(); let any = false;
+          for (let n = 0; n < g.length; n++) {
+            const i = g[n]; if (bk[i] !== b) continue;
+            const x = px[i], y = py[i]; if (x < -10 || y < -10 || x > W + 10 || y > H + 10) continue;
+            const s = curOn && i < SN ? sz[i] * curSF : sz[i], co = Math.cos(rot[i]) * s, si = Math.sin(rot[i]) * s;
+            ctx.moveTo(x + co, y + si);
+            ctx.lineTo(x - 0.5 * co - 0.866 * si, y + 0.866 * co - 0.5 * si);
+            ctx.lineTo(x - 0.5 * co + 0.866 * si, y - 0.866 * co - 0.5 * si);
+            ctx.closePath(); any = true;
+          }
+          if (any) { ctx.globalAlpha = LV[b]; ctx.strokeStyle = PALETTE[c]; ctx.stroke(); }
+        }
+      }
+      ctx.globalAlpha = 1;
+    }
+
+    function resize() {
+      const w = window.innerWidth, h = window.innerHeight;
+      if (W && H) { const fx = w / W, fy = h / H; for (let i = 0; i < N; i++) { hx[i] *= fx; hy[i] *= fy; } }
+      W = w; H = h; DPR = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.round(W * DPR); canvas.height = Math.round(H * DPR);
+      api.measure();
+    }
+
+    let raf = 0, running = false, last = 0;
+    function frame(now) {
+      raf = requestAnimationFrame(frame);
+      let dt = last ? (now - last) / 16.667 : 1; last = now;
+      if (dt > 4) dt = 4; else if (dt < 0.1) dt = 0.1;
+      T += dt / 60;
+      step(dt, false); draw();
+      if (api.onFrame) api.onFrame(dt);
+    }
+    api.start = () => { if (running) return; running = true; last = 0; raf = requestAnimationFrame(frame); };
+    api.stop = () => { running = false; cancelAnimationFrame(raf); };
+    api.render = () => { step(1, true); draw(); };
+    api.isRunning = () => running;
+
+    resize();
+    window.addEventListener('resize', rafThrottle(() => { resize(); if (!running) api.render(); }));
+    return api;
+  })();
+
+  /* ======================================================================
+     Titres révélés mot par mot
+     ====================================================================== */
+  $$('.js-words').forEach(el => {
+    const text = el.textContent.trim().replace(/[ \t\r\n]+/g, ' ');
+    const sr = document.createElement('span'); sr.className = 'sr-only'; sr.textContent = text;
+    const vis = document.createElement('span'); vis.setAttribute('aria-hidden', 'true');
+    text.split(' ').forEach((w, i, arr) => {
+      const s = document.createElement('span'); s.className = 'w'; s.style.setProperty('--i', i); s.textContent = w;
+      vis.appendChild(s); if (i < arr.length - 1) vis.appendChild(document.createTextNode(' '));
+    });
+    el.textContent = ''; el.append(sr, vis);
+  });
+
+  /* ======================================================================
+     Compteurs animés
+     ====================================================================== */
+  function countUp(el, from = 0) {
+    const to = parseFloat(el.dataset.count) || 0;
+    if (reduced) { el.textContent = nf.format(to); return; }
+    const t0 = performance.now(), dur = +el.dataset.dur || 1800;
+    cancelAnimationFrame(el._raf);
+    const tick = now => {
+      const p = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - p, 4);
+      el.textContent = nf.format(Math.round(from + (to - from) * e));
+      if (p < 1) el._raf = requestAnimationFrame(tick);
+    };
+    el._raf = requestAnimationFrame(tick);
+  }
+
+  /* ======================================================================
+     Révélations au scroll
+     ====================================================================== */
+  const revealEls = $$('.js-words:not([data-instant]), .reveal, [data-count]');
+  if (reduced || !('IntersectionObserver' in window)) {
+    revealEls.forEach(el => el.classList.add('is-in'));
+    $$('.js-words').forEach(el => el.classList.add('is-in'));
+  } else {
+    $$('[data-count]').forEach(el => { el.textContent = '0'; });
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        const el = e.target; el.classList.add('is-in');
+        if (el.hasAttribute('data-count')) countUp(el);
+        io.unobserve(el);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.1 });
+    revealEls.forEach(el => io.observe(el));
+    const heroIn = () => $$('.js-words[data-instant]').forEach(el => el.classList.add('is-in'));
+    (document.fonts && document.fonts.ready ? Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 700))]) : Promise.resolve()).then(() => requestAnimationFrame(heroIn));
+  }
+
+  /* ======================================================================
+     Calculateur d'appels manqués
+     ====================================================================== */
+  (() => {
+    const form = $('#calc'); if (!form) return;
+    const inputs = $$('input', form), out = $('#calc-out'), live = $('#calc-live');
+    const fit = inp => { inp.style.width = (Math.max(1, String(inp.value).length) + 0.9) + 'ch'; };
+    const compute = () => {
+      const [a, b, c] = inputs.map(i => Math.max(0, parseFloat(i.value) || 0));
+      return Math.round((a * b * c * 52 / 12) / 10) * 10;
+    };
+    let timer;
+    inputs.forEach(inp => {
+      fit(inp);
+      inp.addEventListener('input', () => {
+        if (inp.value.length > 4) inp.value = inp.value.slice(0, 4);
+        fit(inp);
+        const from = parseInt(out.textContent.replace(/\D/g, ''), 10) || 0;
+        out.dataset.count = compute(); out.dataset.dur = 700; countUp(out, from);
+        clearTimeout(timer); timer = setTimeout(() => { live.textContent = `Environ ${nf.format(compute())} euros par mois.`; }, 600);
+      });
+    });
+    out.dataset.count = compute();
+  })();
+
+  /* ======================================================================
+     Navigation : état au scroll, lien actif, menu mobile
+     ====================================================================== */
+  const nav = $('#nav'), menuBtn = $('.nav__menu'), menu = $('#menu');
+  let lastY = window.scrollY, menuOpen = false;
+  const navLinks = $$('.nav__links a');
+  const targets = navLinks.map(a => $(a.getAttribute('href')));
+  const onScroll = rafThrottle(() => {
+    const y = window.scrollY;
+    nav.classList.toggle('is-scrolled', y > 40);
+    if (!menuOpen && !nav.contains(document.activeElement)) nav.classList.toggle('is-hidden', y > lastY && y > 480);
+    if (y < lastY - 4) nav.classList.remove('is-hidden');
+    lastY = y;
+    const probe = y + window.innerHeight * 0.4;
+    let cur = -1; targets.forEach((t, i) => { if (t && t.offsetTop <= probe && t.offsetTop + t.offsetHeight > probe) cur = i; });
+    navLinks.forEach((a, i) => { a.classList.toggle('is-current', i === cur); if (i === cur) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current'); });
+    if (reduced) Engine.render();
+  });
+  window.addEventListener('scroll', onScroll, { passive: true });
+  nav.addEventListener('focusin', () => nav.classList.remove('is-hidden'));
+  onScroll();
+
+  function setMenu(open) {
+    menuOpen = open;
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.textContent = open ? 'Fermer' : 'Menu';
+    $$('main, footer').forEach(el => { el.inert = open; });
+    if (open) {
+      menu.hidden = false; nav.classList.add('is-scrolled'); nav.classList.remove('is-hidden');
+      root.classList.add('no-scroll');
+      requestAnimationFrame(() => requestAnimationFrame(() => menu.classList.add('is-open')));
+      $('a', menu).focus({ preventScroll: true });
+    } else {
+      menu.classList.remove('is-open'); root.classList.remove('no-scroll');
+      nav.classList.toggle('is-scrolled', window.scrollY > 40);
+      setTimeout(() => { if (!menuOpen) menu.hidden = true; }, reduced ? 0 : 500);
+    }
+  }
+  menuBtn.addEventListener('click', () => setMenu(!menuOpen));
+  $$('a', menu).forEach(a => a.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && menuOpen) { setMenu(false); menuBtn.focus(); } });
+  window.matchMedia('(min-width: 961px)').addEventListener('change', e => { if (e.matches && menuOpen) setMenu(false); });
+
+  /* ======================================================================
+     FAQ (accordéon)
+     ====================================================================== */
+  $$('.faq__q').forEach(btn => btn.addEventListener('click', () => {
+    const item = btn.closest('.faq__item'), open = !item.classList.contains('is-open');
+    item.classList.toggle('is-open', open); btn.setAttribute('aria-expanded', String(open));
+  }));
+
+  /* ======================================================================
+     Étapes : l'étape au centre de l'écran s'allume (et son nœud grossit)
+     ====================================================================== */
+  (() => {
+    const steps = $$('.step'); if (!steps.length || !('IntersectionObserver' in window)) return;
+    const sio = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      const i = steps.indexOf(e.target);
+      steps.forEach((s, j) => s.classList.toggle('is-active', j === i));
+      Engine.step = i;
+    }), { rootMargin: '-45% 0px -45% 0px' });
+    steps.forEach(s => sio.observe(s));
+  })();
+
+  /* ======================================================================
+     Démo audio de Sonna
+     Lit CONFIG.demoAudio s'il existe ; sinon, aperçu animé de la transcription.
+     ====================================================================== */
+  (() => {
+    const btn = $('#play'), label = $('#play-label'), time = $('#demo-time'), note = $('#demo-note');
+    const list = $('#transcript'), lines = $$('.line', list);
+    const starts = lines.map(l => parseFloat(l.dataset.start) || 0);
+    const durs = lines.map(l => 1000 + l.querySelector('.line__text').textContent.length * 52);
+    const GAP = 600, simTotal = durs.reduce((a, b) => a + b, 0) + GAP * (durs.length - 1);
+    const fmt = s => { s = Math.max(0, Math.floor(s)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+    const audio = new Audio(); audio.preload = 'none';
+    let mode = null, playing = false, raf = 0, simT = 0, simStart = 0, actx = null, analyser = null, buf = null, silent = 0;
+
+    function setCurrent(idx) { lines.forEach((l, i) => { l.classList.toggle('is-current', i === idx); l.classList.toggle('is-past', i < idx); }); }
+    function setPlaying(p) {
+      playing = p; Engine.playing = p;
+      btn.setAttribute('aria-pressed', String(p));
+      label.textContent = p ? 'Pause' : 'Écouter la démo';
+      list.classList.toggle('is-playing', p);
+      if (!p) Engine.level = 0;
+    }
+    function connect() {
+      if (actx || !/^https?:/.test(location.protocol)) return;
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext; actx = new AC();
+        const src = actx.createMediaElementSource(audio); analyser = actx.createAnalyser(); analyser.fftSize = 512;
+        buf = new Uint8Array(analyser.fftSize); src.connect(analyser); analyser.connect(actx.destination);
+      } catch (e) { analyser = null; }
+    }
+    function audioLevel(now) {
+      if (analyser) {
+        analyser.getByteTimeDomainData(buf); let s = 0;
+        for (let i = 0; i < buf.length; i++) { const v = (buf[i] - 128) / 128; s += v * v; }
+        const rms = Math.sqrt(s / buf.length);
+        if (rms > 0.002) { silent = 0; return Math.min(1, rms * 4.5); }
+        if (++silent < 30) return 0;
+      }
+      return 0.45 + 0.55 * Math.abs(Math.sin(now * 0.013) * Math.sin(now * 0.0071 + 1));
+    }
+    function tick(now) {
+      if (!playing) return;
+      let cur, total, idx = -1, level = 0;
+      if (mode === 'audio') {
+        cur = audio.currentTime; total = audio.duration || 0;
+        starts.forEach((s, i) => { if (cur >= s) idx = i; });
+        level = audioLevel(now);
+      } else {
+        simT = now - simStart;
+        if (simT >= simTotal) { finish(); return; }
+        let acc = 0, speaking = false;
+        for (let i = 0; i < durs.length; i++) { if (simT < acc + durs[i]) { idx = i; speaking = true; break; } acc += durs[i]; if (simT < acc + GAP) { idx = i; break; } acc += GAP; }
+        cur = simT / 1000; total = simTotal / 1000;
+        level = speaking ? 0.4 + 0.6 * Math.abs(Math.sin(now * 0.013) * Math.sin(now * 0.0047 + 1.3)) : 0.04;
+      }
+      time.textContent = `${fmt(cur)} / ${fmt(total)}`;
+      setCurrent(idx); Engine.level = level;
+      raf = requestAnimationFrame(tick);
+    }
+    function finish() {
+      setPlaying(false); simT = 0; setCurrent(-1);
+      time.textContent = mode === 'audio' ? fmt(audio.duration || 0) : `${fmt(0)} / ${fmt(simTotal / 1000)}`;
+    }
+    function startSim() {
+      mode = 'sim'; note.hidden = false;
+      simStart = performance.now() - simT; setPlaying(true);
+      cancelAnimationFrame(raf); raf = requestAnimationFrame(tick);
+    }
+    async function play() {
+      if (mode !== 'sim' && CONFIG.demoAudio) {
+        try {
+          if (!audio.src) audio.src = CONFIG.demoAudio;
+          connect(); if (actx && actx.state === 'suspended') await actx.resume();
+          await audio.play();
+          mode = 'audio'; setPlaying(true); cancelAnimationFrame(raf); raf = requestAnimationFrame(tick); return;
+        } catch (err) {
+          if (err && err.name === 'NotAllowedError') return;
+          audio.removeAttribute('src');
+        }
+      }
+      startSim();
+    }
+    function pause() {
+      if (mode === 'audio') audio.pause(); else simT = performance.now() - simStart;
+      setPlaying(false); cancelAnimationFrame(raf);
+    }
+    btn.addEventListener('click', () => (playing ? pause() : play()));
+    audio.addEventListener('ended', finish);
+    audio.addEventListener('loadedmetadata', () => { if (!playing) time.textContent = fmt(audio.duration); });
+  })();
+
+  /* ======================================================================
+     Formulaire de contact
+     ====================================================================== */
+  (() => {
+    const form = $('#contact-form'); if (!form) return;
+    const status = $('#f-status'), submit = $('#f-submit');
+    const el = form.elements;
+    const setErr = (input, msg) => {
+      const field = input.closest('.field'), err = field && field.querySelector('.field__err');
+      if (field) field.classList.toggle('is-invalid', !!msg);
+      if (err) err.textContent = msg || '';
+      input.setAttribute('aria-invalid', msg ? 'true' : 'false');
+    };
+    form.addEventListener('input', e => { if (e.target.getAttribute('aria-invalid') === 'true') setErr(e.target, ''); });
+    form.addEventListener('change', e => { if (e.target.type === 'checkbox') setErr(e.target, ''); });
+    form.addEventListener('submit', async e => {
+      e.preventDefault();
+      if (el.website.value) return; // pot de miel anti-spam
+      const errors = [];
+      const check = (input, cond, msg) => { if (cond) { setErr(input, msg); errors.push(input); } else setErr(input, ''); };
+      check(el.nom, !el.nom.value.trim(), 'Indiquez votre nom.');
+      check(el.etablissement, !el.etablissement.value.trim(), 'Indiquez le nom de votre établissement.');
+      check(el.telephone, !el.telephone.value.trim() && !el.email.value.trim(), 'Laissez au moins un téléphone ou un e-mail.');
+      check(el.email, !!el.email.value.trim() && !el.email.validity.valid, 'Cette adresse e-mail semble incomplète.');
+      check(el.consentement, !el.consentement.checked, 'Merci d\'accepter d\'être recontacté·e.');
+      if (errors.length) { errors[0].focus(); status.textContent = ''; return; }
+
+      const data = new FormData(form); data.delete('website');
+      submit.disabled = true; status.textContent = 'Envoi en cours…';
+      if (CONFIG.formEndpoint) {
+        try {
+          const res = await fetch(CONFIG.formEndpoint, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+          if (!res.ok) throw new Error(res.status);
+          form.reset(); status.textContent = 'Merci ! On vous recontacte très vite.';
+        } catch (err) {
+          status.textContent = `L'envoi n'a pas abouti. Écrivez-nous sur WhatsApp ou à ${CONFIG.email}.`;
+        }
+      } else {
+        const lines = [`Nom : ${data.get('nom')}`, `Établissement : ${data.get('etablissement')}`, `Téléphone : ${data.get('telephone') || '—'}`, `E-mail : ${data.get('email') || '—'}`, `Intérêt : ${data.get('offre')}`, '', data.get('message') || ''];
+        window.location.href = `mailto:${CONFIG.email}?subject=${encodeURIComponent('Demande de démo — ' + data.get('etablissement'))}&body=${encodeURIComponent(lines.join('\n'))}`;
+        status.textContent = 'Merci ! Votre messagerie s\'ouvre pour envoyer la demande.';
+      }
+      submit.disabled = false;
+    });
+  })();
+
+  /* ======================================================================
+     Pages légales (dialog)
+     ====================================================================== */
+  (() => {
+    const open = id => {
+      const d = document.getElementById(id); if (!d || typeof d.showModal !== 'function') return false;
+      $$('dialog[open]').forEach(o => o.close());
+      d.showModal(); d.scrollTop = 0; root.classList.remove('has-cursor');
+      return true;
+    };
+    $$('[data-dialog]').forEach(a => a.addEventListener('click', e => { if (open(a.dataset.dialog)) e.preventDefault(); }));
+    $$('dialog.legal').forEach(d => {
+      $('.legal__close', d).addEventListener('click', () => d.close());
+      d.addEventListener('close', () => { if (cursorEl) root.classList.add('has-cursor'); });
+    });
+    if (location.hash === '#mentions-legales') open('legal');
+    if (location.hash === '#politique-de-confidentialite') open('privacy');
+  })();
+
+  /* ======================================================================
+     Pointeur : curseur personnalisé + interaction avec les particules
+     ====================================================================== */
+  let cursorEl = null;
+  const P = Engine.pointer;
+  if (finePointer && !reduced) {
+    cursorEl = document.createElement('div'); cursorEl.className = 'cursor'; cursorEl.setAttribute('aria-hidden', 'true');
+    cursorEl.innerHTML = '<div class="cursor__dot"></div>';
+    document.body.appendChild(cursorEl); root.classList.add('has-cursor');
+    let cx = -100, cy = -100;
+    Engine.onFrame = dt => {
+      const f = 1 - Math.pow(0.7, dt);
+      cx += (P.x - cx) * f; cy += (P.y - cy) * f;
+      cursorEl.style.transform = `translate3d(${cx.toFixed(1)}px, ${cy.toFixed(1)}px, 0)`;
+    };
+    window.addEventListener('pointerdown', () => cursorEl.classList.add('is-down'));
+    window.addEventListener('pointerup', () => cursorEl.classList.remove('is-down'));
+  }
+  window.addEventListener('pointermove', e => {
+    P.x = e.clientX; P.y = e.clientY; P.active = true;
+    if (cursorEl) cursorEl.classList.add('is-visible');
+  }, { passive: true });
+  window.addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') P.active = false; });
+  window.addEventListener('pointercancel', () => { P.active = false; });
+  document.documentElement.addEventListener('mouseleave', () => { P.active = false; if (cursorEl) cursorEl.classList.remove('is-visible'); });
+  document.addEventListener('pointerover', e => {
+    const t = e.target.closest && e.target.closest('a, button, label, [role="button"]');
+    const field = e.target.closest && e.target.closest('input:not([type="radio"]):not([type="checkbox"]), textarea');
+    P.magnet = !!(t && t.classList.contains('btn'));
+    if (cursorEl) { cursorEl.classList.toggle('is-hover', !!t && !field); cursorEl.classList.toggle('is-text', !!field); }
+  });
+
+  /* ======================================================================
+     Démarrage
+     ====================================================================== */
+  const remeasure = rafThrottle(() => { Engine.measure(); if (reduced || !Engine.isRunning || !Engine.isRunning()) Engine.render(); });
+  if ('ResizeObserver' in window) new ResizeObserver(remeasure).observe(document.body);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(remeasure);
+  window.addEventListener('load', remeasure);
+
+  const boot = () => { if (reduced) { Engine.stop(); Engine.render(); } else Engine.start(); };
+  boot();
+  document.addEventListener('visibilitychange', () => { if (document.hidden) Engine.stop(); else if (!reduced) Engine.start(); });
+  mqReduce.addEventListener && mqReduce.addEventListener('change', e => { reduced = e.matches; boot(); });
+})();
+</script>
+</body>
+</html>
