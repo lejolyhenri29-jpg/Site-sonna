@@ -1,0 +1,17 @@
+{
+  "brand": {
+    "name": "Saviz",
+    "slug": "saviz",
+    "scheme": "saviz",
+    "bundleId": "be.saviz.app",
+    "mascot": "Sépi",
+    "supportEmail": "support@saviz.app",
+    "privacyUrl": "https://saviz.app/confidentialite",
+    "termsUrl": "https://saviz.app/conditions"
+  },
+  "products": {
+    "entitlement": "premium",
+    "monthly": "saviz_monthly",
+    "annual": "saviz_annual"
+  }
+}

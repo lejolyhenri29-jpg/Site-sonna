@@ -1,0 +1,110 @@
+{
+  "id": "argent-3",
+  "pathId": "argent",
+  "order": 3,
+  "title": "Le budget 50/30/20",
+  "subtitle": "Une règle simple pour savoir où va ton argent",
+  "minutes": 4,
+  "keywords": ["budget", "épargne", "dépenses", "50/30/20", "fonds d'urgence"],
+  "disclaimer": "Contenu éducatif, pas un conseil financier personnalisé.",
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "« Je ne sais pas où passe mon argent »",
+      "body": "C'est la phrase la plus courante quand on parle de budget. Bonne nouvelle : pas besoin de noter chaque café dans un tableur. Une règle en trois chiffres suffit pour commencer.",
+      "visual": { "kind": "bigNumber", "value": 3, "decimals": 0, "label": "chiffres à retenir : 50, 30, 20" },
+      "a11y": "Le chiffre 3 s'affiche : trois chiffres à retenir."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "50 % besoins, 30 % envies, 20 % épargne",
+      "body": "On partage ce qui rentre chaque mois (après impôts) en trois parts. 50 % pour les besoins : logement, courses, transport, factures. 30 % pour les envies : sorties, vêtements, abonnements. 20 % pour l'avenir : épargne et remboursement de dettes.",
+      "visual": { "kind": "split", "unit": "%", "segments": [ { "label": "Besoins", "value": 50, "color": "blue" }, { "label": "Envies", "value": 30, "color": "coral" }, { "label": "Épargne", "value": 20, "color": "mint" } ] },
+      "a11y": "Un anneau partagé en trois : 50 % besoins, 30 % envies, 20 % épargne.",
+      "alt": [
+        { "style": "simple", "text": "La moitié pour ce qui est obligatoire, un peu moins d'un tiers pour te faire plaisir, et un cinquième pour ton futur toi." },
+        { "style": "analogy", "text": "Pense à une pizza coupée en 10 parts : 5 parts pour vivre, 3 parts pour le plaisir, 2 parts que tu congèles pour plus tard." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "example",
+      "title": "Avec 800 € par mois",
+      "body": "Tu touches 800 € par mois (job étudiant, aide, bourse…). La règle donne : 400 € pour les besoins, 240 € pour les envies, 160 € pour l'épargne. Si ton loyer à lui seul dépasse 400 €, ce n'est pas un échec : on adapte les pourcentages, l'important est d'avoir un repère.",
+      "visual": { "kind": "bars", "format": "euro", "bars": [ { "label": "Besoins", "value": 400, "color": "blue" }, { "label": "Envies", "value": 240, "color": "coral" }, { "label": "Épargne", "value": 160, "color": "mint" } ] },
+      "a11y": "Barres pour 800 € par mois : 400 € besoins, 240 € envies, 160 € épargne."
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "sort",
+        "question": "Classe chaque dépense dans la bonne catégorie.",
+        "categories": [ { "id": "besoin", "label": "Besoin" }, { "id": "envie", "label": "Envie" } ],
+        "items": [
+          { "label": "Loyer", "category": "besoin" },
+          { "label": "Abonnement de streaming", "category": "envie" },
+          { "label": "Abonnement de transport", "category": "besoin" },
+          { "label": "Resto entre amis", "category": "envie" },
+          { "label": "Courses de base", "category": "besoin" }
+        ],
+        "explanation": "Un besoin, c'est ce dont tu ne peux pas te passer pour vivre ou travailler. Une envie peut être très importante pour toi… mais elle reste réductible si nécessaire."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "Se payer en premier",
+      "body": "L'erreur classique : épargner « ce qui reste » en fin de mois. Souvent, il ne reste rien. L'astuce : programme un virement automatique vers ton épargne le jour où l'argent arrive. Tu vis ensuite avec le reste, sans y penser.",
+      "visual": { "kind": "flow", "steps": [ { "label": "L'argent arrive", "icon": "💶" }, { "label": "Virement auto vers l'épargne", "icon": "🔁" }, { "label": "Tu dépenses le reste", "icon": "🛒" } ] },
+      "a11y": "Trois étapes : l'argent arrive, un virement automatique part vers l'épargne, puis tu dépenses le reste.",
+      "alt": [
+        { "style": "simple", "text": "Mets l'argent de côté au début du mois, pas à la fin. Comme ça, tu ne peux pas l'oublier ni le dépenser par accident." }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "concept",
+      "title": "Le coussin de sécurité",
+      "body": "Première mission des 20 % : construire une réserve pour les imprévus (ordinateur cassé, facture surprise). On conseille souvent l'équivalent de 3 à 6 mois de dépenses, sur un compte disponible rapidement. Ce coussin évite de devoir s'endetter au pire moment.",
+      "visual": { "kind": "iconGrid", "columns": 3, "items": [ { "icon": "💻", "label": "Appareil cassé" }, { "icon": "🦷", "label": "Frais de santé" }, { "icon": "🚲", "label": "Réparation" } ] },
+      "a11y": "Trois exemples d'imprévus : appareil cassé, frais de santé, réparation.",
+      "alt": [
+        { "style": "analogy", "text": "C'est l'airbag de tes finances : tu espères ne jamais t'en servir, mais le jour où il y a un choc, il te protège." }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Tu gagnes 1 200 € par mois. Selon la règle 50/30/20, combien mettre de côté ?",
+        "options": ["120 €", "240 €", "360 €", "600 €"],
+        "answer": 1,
+        "explanation": "20 % de 1 200 €, c'est 240 €."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "50 % besoins, 30 % envies, 20 % épargne : un repère, pas une loi.",
+        "Épargne au début du mois avec un virement automatique.",
+        "Priorité de l'épargne : un coussin de sécurité de quelques mois de dépenses."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Ouvre ton appli bancaire et classe tes dépenses du mois dernier en besoins, envies et épargne. Où en es-tu par rapport à 50/30/20 ?",
+    "byGoal": {
+      "money": "Programme aujourd'hui un virement automatique, même de 10 €, vers un compte d'épargne le jour où tu reçois ton argent."
+    }
+  },
+  "sources": [
+    { "label": "Elizabeth Warren et Amelia Warren Tyagi, All Your Worth (2005) : origine de la règle 50/30/20" },
+    { "label": "Wikifin (FSMA, Belgique) : gérer son budget", "url": "https://www.wikifin.be/fr" }
+  ]
+}

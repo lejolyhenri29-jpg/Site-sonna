@@ -1,0 +1,97 @@
+{
+  "id": "stoicisme-5",
+  "pathId": "stoicisme",
+  "order": 5,
+  "title": "Le temps, ta ressource la plus précieuse",
+  "subtitle": "Memento mori, version optimiste",
+  "minutes": 4,
+  "keywords": ["temps", "Sénèque", "memento mori", "brièveté de la vie", "priorités"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "On protège notre argent, pas notre temps",
+      "body": "On refuse de prêter 50 € à un inconnu. Mais on laisse n'importe quelle appli nous prendre des heures. Il y a près de 2 000 ans, Sénèque faisait déjà ce constat : nous sommes avares de notre argent et prodigues de notre temps, la seule chose dont il serait honorable d'être avare.",
+      "visual": { "kind": "balance", "left": { "label": "Mon argent : je le protège", "weight": 1 }, "right": { "label": "Mon temps : je le donne", "weight": 3 } },
+      "a11y": "Une balance : on protège son argent mais on laisse filer son temps."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "La vie n'est pas courte, on la gaspille",
+      "body": "Dans « De la brièveté de la vie », Sénèque écrit que la vie est assez longue si on sait l'employer. Le problème n'est pas le manque de temps, mais tout ce qu'on laisse filer sans l'avoir choisi : distractions, obligations inutiles, projets remis à « plus tard ».",
+      "visual": { "kind": "quote", "text": "Ce n'est pas que nous ayons peu de temps, c'est que nous en perdons beaucoup.", "author": "Sénèque", "source": "De la brièveté de la vie, I" },
+      "a11y": "Citation de Sénèque : ce n'est pas que nous ayons peu de temps, c'est que nous en perdons beaucoup.",
+      "alt": [
+        { "style": "simple", "text": "On se plaint de ne pas avoir le temps, mais on en perd beaucoup sans s'en rendre compte. Le vrai problème, c'est ce qu'on en fait." },
+        { "style": "analogy", "text": "C'est comme un seau percé : le seau est assez grand, mais l'eau fuit par mille petits trous." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "Ta vie en un coup d'œil",
+      "body": "Chaque point représente une année d'une vie de 80 ans. Si tu as 20 ans, voilà ce qui est déjà derrière toi, et tout ce qui reste devant. Ce n'est pas fait pour angoisser : c'est fait pour réaliser que chaque année compte, et qu'il en reste beaucoup à bien remplir.",
+      "visual": { "kind": "lifeGrid", "total": 80, "filled": 20, "columns": 10, "labelFilled": "Déjà vécues", "labelLeft": "À vivre" },
+      "a11y": "Une grille de 80 points : 20 sont colorés (les années déjà vécues à 20 ans), 60 restent à vivre.",
+      "alt": [
+        { "style": "example", "text": "Si tu vois ta famille 3 fois par an et qu'il te reste 40 ans avec elle, ça fait 120 visites. Vu comme ça, chaque visite prend un autre sens." }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "Memento mori : un rappel pour vivre",
+      "body": "« Souviens-toi que tu vas mourir. » Pour les stoïciens, ce n'est pas morbide : c'est un rappel de priorité. Marc Aurèle s'écrivait à lui-même de ne pas vivre comme s'il avait dix mille ans devant lui. Penser à la fin rend plus facile de dire non à l'inutile et oui à l'essentiel.",
+      "visual": { "kind": "quote", "text": "Ne vis pas comme si tu avais dix mille ans à vivre.", "author": "Marc Aurèle", "source": "Pensées pour moi-même, IV, 17" },
+      "a11y": "Citation de Marc Aurèle : ne vis pas comme si tu avais dix mille ans à vivre."
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Selon Sénèque, quel est le vrai problème du temps ?",
+        "options": [
+          "La vie est beaucoup trop courte",
+          "Nous gaspillons une grande partie du temps que nous avons",
+          "Il faut travailler sans jamais se reposer",
+          "Le temps n'a aucune valeur"
+        ],
+        "answer": 1,
+        "explanation": "Pour Sénèque, la vie est assez longue si on l'emploie bien. C'est le gaspillage, pas la brièveté, qui pose problème. Et le repos choisi n'est pas du gaspillage !"
+      }
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "truefalse",
+        "statement": "Pour les stoïciens, « memento mori » est surtout une invitation à profiter consciemment du présent.",
+        "answer": true,
+        "explanation": "Se rappeler que le temps est limité aide à mieux choisir comment l'utiliser, au lieu de tout remettre à plus tard."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Le temps est la seule ressource qu'on ne récupère jamais.",
+        "Le problème n'est pas la brièveté de la vie mais le gaspillage.",
+        "Memento mori : un rappel pour choisir ses priorités, pas pour angoisser."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Regarde ton temps d'écran d'hier dans les réglages de ton téléphone. Choisis une appli à laquelle tu « prêtes » trop de temps et fixe-lui une limite.",
+    "byGoal": {
+      "calm": "Prends 10 minutes aujourd'hui pour une activité que tu remets à « plus tard » depuis trop longtemps : appeler quelqu'un, sortir marcher, écrire.",
+      "career": "Note les trois projets qui comptent le plus pour toi cette année. Ce qui n'y contribue pas peut attendre ou être refusé."
+    }
+  },
+  "sources": [
+    { "label": "Sénèque, De la brièveté de la vie, I et III : domaine public, traduction Saviz" },
+    { "label": "Marc Aurèle, Pensées pour moi-même, IV, 17 : domaine public, traduction Saviz" }
+  ]
+}

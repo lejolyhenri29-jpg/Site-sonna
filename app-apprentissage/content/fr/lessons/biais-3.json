@@ -1,0 +1,110 @@
+{
+  "id": "biais-3",
+  "pathId": "biais",
+  "order": 3,
+  "title": "Le piège des coûts irrécupérables",
+  "subtitle": "Pourquoi on s'accroche à ce qui ne marche pas",
+  "minutes": 4,
+  "keywords": ["coûts irrécupérables", "sunk cost", "Concorde", "décision", "abandonner"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Le film nul",
+      "body": "Tu as payé 12 € ta place de cinéma. Au bout de 30 minutes, le film est vraiment mauvais. Tu restes « pour ne pas gaspiller les 12 € » ? Pourtant, que tu restes ou non, ces 12 € sont dépensés. La seule question est : comment veux-tu utiliser les 90 prochaines minutes ?",
+      "visual": { "kind": "bigNumber", "value": 12, "suffix": " €", "decimals": 0, "label": "déjà dépensés, quoi que tu fasses" },
+      "a11y": "Le montant de 12 € s'affiche : il est déjà dépensé quelle que soit la décision."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "Ce qui est perdu est perdu",
+      "body": "Un coût irrécupérable, c'est un coût déjà payé (argent, temps, efforts) qu'on ne peut plus récupérer, quoi qu'on décide. Le piège, c'est de continuer un projet, une formation ou une relation uniquement parce qu'on y a déjà beaucoup investi, et non parce que la suite en vaut la peine.",
+      "visual": { "kind": "balance", "left": { "label": "Ce que j'ai déjà mis", "weight": 3 }, "right": { "label": "Ce que la suite m'apportera", "weight": 1 } },
+      "a11y": "Une balance penche du côté de ce qui a déjà été investi, alors que seule la valeur de la suite devrait compter.",
+      "alt": [
+        { "style": "simple", "text": "Ce que tu as déjà payé ne reviendra pas. Pour décider, regarde seulement ce que la suite va te coûter et te rapporter." },
+        { "style": "analogy", "text": "Si tu t'es trompé de route depuis 1 heure, continuer tout droit « parce que tu as déjà roulé longtemps » ne te rapproche pas de ta destination." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "example",
+      "title": "Le week-end au ski",
+      "body": "En 1985, les psychologues Hal Arkes et Catherine Blumer posent ce problème à des étudiants : tu as payé 100 $ un week-end au ski dans le Michigan, puis 50 $ un autre, que tu préfères, dans le Wisconsin. Ils tombent le même week-end et ne sont pas remboursables. Lequel choisis-tu ? Plus de la moitié ont choisi le plus cher… celui qu'ils aimaient le moins.",
+      "visual": { "kind": "bars", "format": "percent", "bars": [ { "label": "Le plus cher (moins aimé)", "value": 54, "color": "violet" }, { "label": "Le préféré (moins cher)", "value": 46, "color": "mint" } ] },
+      "a11y": "Deux barres : 54 % choisissent le voyage le plus cher mais moins aimé, 46 % choisissent celui qu'ils préfèrent."
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Dans l'exemple du ski, quel est le choix rationnel ?",
+        "options": [
+          "Le Michigan, car il a coûté plus cher",
+          "Le Wisconsin, car on le préfère",
+          "Aucun des deux, pour économiser",
+          "Tirer au sort"
+        ],
+        "answer": 1,
+        "explanation": "Les 150 $ sont dépensés dans tous les cas. La seule différence entre les deux options, c'est le plaisir à venir : le Wisconsin l'emporte."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "L'effet Concorde",
+      "body": "On parle aussi d'« effet Concorde ». Ce projet d'avion supersonique franco-britannique a continué à être financé pendant des années alors que sa rentabilité était très douteuse, en partie parce qu'on y avait déjà investi énormément. Les entreprises et les États tombent aussi dans le piège.",
+      "visual": { "kind": "flow", "loop": true, "steps": [ { "label": "On a déjà beaucoup investi", "icon": "💰" }, { "label": "Abandonner semble un gâchis", "icon": "😣" }, { "label": "On investit encore plus", "icon": "📈" } ] },
+      "a11y": "Un cycle : on a déjà beaucoup investi, abandonner semble un gâchis, donc on investit encore plus."
+    },
+    {
+      "id": "c5",
+      "type": "concept",
+      "title": "La question qui libère",
+      "body": "Pour sortir du piège, demande-toi : « Si je partais de zéro aujourd'hui, sans avoir rien investi, est-ce que je choisirais de commencer ça ? » Si la réponse est non, ce qui est déjà investi ne devrait pas suffire à te faire continuer.",
+      "visual": { "kind": "quote", "text": "Si je partais de zéro aujourd'hui, est-ce que je choisirais de commencer ça ?", "author": "La question à te poser" },
+      "a11y": "Citation : si je partais de zéro aujourd'hui, est-ce que je choisirais de commencer ça ?",
+      "alt": [
+        { "style": "example", "text": "Tu es en deuxième année d'études et tu détestes ta filière. Les deux années passées ne reviendront pas. La vraie question : dans quelle filière veux-tu passer les prochaines années ?" }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "sort",
+        "question": "Coût irrécupérable ou coût futur ?",
+        "categories": [ { "id": "passe", "label": "Irrécupérable" }, { "id": "futur", "label": "Futur" } ],
+        "items": [
+          { "label": "Les 300 € déjà payés pour une salle de sport", "category": "passe" },
+          { "label": "Le temps que te prendrait la fin d'un projet", "category": "futur" },
+          { "label": "Les 6 mois passés à apprendre un instrument", "category": "passe" },
+          { "label": "Les mensualités restantes d'un abonnement résiliable", "category": "futur" }
+        ],
+        "explanation": "Seuls les coûts futurs peuvent encore changer selon ta décision. Les coûts passés sont les mêmes quoi que tu choisisses."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Ce qui est déjà dépensé ne revient pas, quoi que tu décides.",
+        "Décide en regardant uniquement l'avenir.",
+        "Question clé : « Est-ce que je commencerais aujourd'hui ? »"
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Pense à une chose que tu continues « parce que tu as déjà commencé » (série, abonnement, projet, livre). Pose-toi la question : est-ce que je la commencerais aujourd'hui ?",
+    "byGoal": {
+      "money": "Passe en revue tes abonnements : pour chacun, demande-toi si tu t'abonnerais aujourd'hui. Sinon, résilie."
+    }
+  },
+  "sources": [
+    { "label": "H. R. Arkes et C. Blumer (1985), « The psychology of sunk cost », Organizational Behavior and Human Decision Processes, 35(1)", "url": "https://cognition.aau.at/bg/BA/Arkes%20%26%20Blumer%201985.pdf" },
+    { "label": "H. R. Arkes et P. Ayton (1999), « The Sunk Cost and Concorde Effects », Psychological Bulletin" }
+  ]
+}

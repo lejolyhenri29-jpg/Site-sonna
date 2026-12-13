@@ -1,0 +1,96 @@
+{
+  "id": "stoicisme-4",
+  "pathId": "stoicisme",
+  "order": 4,
+  "title": "Imaginer le pire (pour être prêt)",
+  "subtitle": "La préparation stoïcienne aux difficultés",
+  "minutes": 4,
+  "keywords": ["premeditatio malorum", "Sénèque", "anxiété", "préparation", "pre-mortem"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Un exercice qui semble pessimiste",
+      "body": "Chaque matin, imaginer ce qui pourrait mal tourner dans sa journée. Ça ressemble à une recette pour déprimer. Pourtant, c'est un exercice classique des stoïciens, et des équipes de projet modernes l'utilisent aussi. Le secret est dans la façon de le faire.",
+      "visual": { "kind": "iconGrid", "columns": 3, "items": [ { "icon": "🌧️", "label": "Imprévu" }, { "icon": "🧭", "label": "Préparation" }, { "icon": "🌤️", "label": "Sérénité" } ] },
+      "a11y": "Trois icônes : imprévu, préparation, sérénité."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "Premeditatio malorum",
+      "body": "Les auteurs modernes appellent cet exercice premeditatio malorum, la « préméditation des maux ». Sénèque, dans ses Lettres à Lucilius, conseille de garder à l'esprit que les revers sont possibles, pour ne pas être pris au dépourvu. Ce qu'on a anticipé frappe moins fort que ce qui arrive par surprise.",
+      "visual": { "kind": "balance", "left": { "label": "Choc d'un imprévu total", "weight": 3 }, "right": { "label": "Choc d'un risque anticipé", "weight": 1 } },
+      "a11y": "Une balance : le choc d'un imprévu total pèse plus lourd que celui d'un risque déjà anticipé.",
+      "alt": [
+        { "style": "simple", "text": "Si tu as déjà pensé à ce qui pourrait rater, tu es moins secoué quand ça arrive, et tu sais mieux quoi faire." },
+        { "style": "analogy", "text": "C'est comme un exercice d'évacuation incendie : on espère ne jamais en avoir besoin, mais le jour J, on sait où aller." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "La différence avec ruminer",
+      "body": "Ruminer, c'est tourner en boucle autour d'un danger, sans fin ni action. La premeditatio est un exercice court, avec un but : 1. imaginer l'obstacle, 2. préparer une réponse, 3. se rappeler que même si ça arrive, on pourra y faire face. Puis on passe à autre chose.",
+      "visual": { "kind": "flow", "steps": [ { "label": "J'imagine l'obstacle", "icon": "🌧️" }, { "label": "Je prépare ma réponse", "icon": "🛠️" }, { "label": "Je passe à autre chose", "icon": "➡️" } ] },
+      "a11y": "Trois étapes : imaginer l'obstacle, préparer sa réponse, passer à autre chose.",
+      "alt": [
+        { "style": "example", "text": "Avant un oral : « Et si j'ai un trou de mémoire ? » → « Je garde une fiche avec mes 3 idées clés et je respire avant de reprendre. » Fin de l'exercice." }
+      ]
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Quelle phrase correspond à une vraie premeditatio malorum ?",
+        "options": [
+          "« Tout va forcément rater, c'est sûr. »",
+          "« Le train pourrait être en retard : je pars 20 minutes plus tôt et je garde le numéro de l'école. »",
+          "« Je refuse de penser aux problèmes. »",
+          "« Je repense toute la nuit à ce qui pourrait mal tourner. »"
+        ],
+        "answer": 1,
+        "explanation": "On imagine un obstacle précis, on prépare une réponse concrète, puis on arrête d'y penser. Ni catastrophisme, ni déni, ni rumination."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "example",
+      "title": "La version moderne : le pre-mortem",
+      "body": "Le psychologue Gary Klein a proposé le « pre-mortem » (Harvard Business Review, 2007). Avant de lancer un projet, l'équipe imagine qu'il a totalement échoué, puis chacun écrit pourquoi. Cela fait apparaître des risques que personne n'osait signaler, et permet de les traiter avant qu'il ne soit trop tard.",
+      "visual": { "kind": "stack", "blocks": [ { "label": "« Imaginons : le projet a échoué. »" }, { "label": "Chacun écrit les causes possibles" }, { "label": "On corrige le plan dès maintenant" } ] },
+      "a11y": "Trois étapes du pre-mortem : imaginer que le projet a échoué, écrire les causes possibles, corriger le plan dès maintenant."
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "truefalse",
+        "statement": "La premeditatio malorum consiste à ruminer longtemps sur tout ce qui pourrait mal tourner.",
+        "answer": false,
+        "explanation": "C'est un exercice court et orienté vers l'action : imaginer, préparer, puis lâcher. Ruminer, c'est l'inverse."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Anticiper les obstacles les rend moins choquants.",
+        "Exercice court : imaginer, préparer, passer à autre chose.",
+        "Version moderne en équipe : le pre-mortem."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Choisis le moment le plus important de ta journée de demain. Écris un obstacle possible et ta réponse en une phrase. Puis ferme ton carnet.",
+    "byGoal": {
+      "career": "Pour ton prochain projet de groupe, propose un pre-mortem de 10 minutes : « Imaginons que c'est un échec. Pourquoi ? »"
+    }
+  },
+  "sources": [
+    { "label": "Sénèque, Lettres à Lucilius (notamment la lettre 91) : domaine public" },
+    { "label": "G. Klein (2007), « Performing a Project Premortem », Harvard Business Review" }
+  ]
+}

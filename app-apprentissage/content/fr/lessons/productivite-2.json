@@ -1,0 +1,110 @@
+{
+  "id": "productivite-2",
+  "pathId": "productivite",
+  "order": 2,
+  "title": "La courbe de l'oubli",
+  "subtitle": "Et comment la battre avec la répétition espacée",
+  "minutes": 4,
+  "keywords": ["mémoire", "oubli", "Ebbinghaus", "répétition espacée", "effet test", "réviser"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Tout relire la veille de l'examen",
+      "body": "Tu relis ton cours trois fois la veille, tu as l'impression de tout savoir… et une semaine plus tard, il ne reste presque rien. Ce n'est pas un problème de mémoire personnelle : c'est la façon dont fonctionne la mémoire de tout le monde.",
+      "visual": { "kind": "curve", "xLabel": "Temps", "yLabel": "Souvenir", "series": [ { "preset": "forgetting", "label": "Sans révision", "color": "coral" } ] },
+      "a11y": "Une courbe qui descend vite au début puis plus lentement : la mémoire baisse rapidement après l'apprentissage."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "Hermann Ebbinghaus et la courbe de l'oubli",
+      "body": "En 1885, le psychologue allemand Hermann Ebbinghaus mémorise des listes de syllabes sans sens, puis mesure ce qu'il en reste avec le temps. Il découvre que l'oubli est très rapide juste après l'apprentissage, puis ralentit. Son expérience a depuis été reproduite par d'autres chercheurs.",
+      "visual": { "kind": "curve", "xLabel": "Temps", "yLabel": "Souvenir", "series": [ { "preset": "forgetting", "label": "Courbe de l'oubli", "color": "coral" } ] },
+      "a11y": "La courbe de l'oubli : une chute rapide au début, puis une descente de plus en plus lente.",
+      "alt": [
+        { "style": "simple", "text": "Ce que tu viens d'apprendre s'efface vite au début, puis plus lentement. Si tu ne fais rien, une grande partie disparaît." },
+        { "style": "analogy", "text": "C'est comme des traces de pas dans le sable mouillé : elles s'effacent vite au début, à moins que tu repasses au même endroit." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "La répétition espacée",
+      "body": "Chaque fois que tu révises au bon moment, juste avant d'oublier, le souvenir devient plus solide et décline plus lentement. On peut donc espacer de plus en plus les révisions : 1 jour, 3 jours, une semaine, deux semaines… Une méta-analyse de plus de 300 expériences confirme que réviser en espaçant bat le « bachotage » en bloc pour retenir à long terme.",
+      "visual": { "kind": "curve", "xLabel": "Temps", "yLabel": "Souvenir", "series": [ { "preset": "spaced", "label": "Avec révisions espacées", "color": "blue" } ] },
+      "a11y": "Une courbe en dents de scie : après chaque révision, le souvenir remonte, et il baisse de plus en plus lentement ; les révisions sont de plus en plus espacées.",
+      "alt": [
+        { "style": "simple", "text": "Révise un peu, puis attends, puis révise encore, en laissant de plus en plus de temps entre chaque fois. C'est bien plus efficace que tout réviser d'un coup." }
+      ]
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Tu as 4 heures pour réviser un cours qui sera évalué dans un mois. Quelle stratégie aide le plus à retenir ?",
+        "options": [
+          "4 heures la veille de l'examen",
+          "4 séances d'une heure, de plus en plus espacées",
+          "4 heures le jour même où on a vu le cours",
+          "Relire 10 fois le résumé"
+        ],
+        "answer": 1,
+        "explanation": "Pour la même durée totale, répartir les révisions dans le temps donne une meilleure mémorisation à long terme : c'est l'effet d'espacement."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "Se tester, plutôt que relire",
+      "body": "Deuxième secret : l'effet test. En 2006, Henry Roediger et Jeffrey Karpicke montrent que se tester (essayer de retrouver l'information de mémoire) améliore la rétention à long terme plus que relire le même contenu. Relire donne une impression de maîtrise ; se tester crée vraiment le souvenir.",
+      "visual": { "kind": "checklist", "items": [ { "text": "Relire et surligner : impression de savoir", "tone": "neutral" }, { "text": "Se tester de mémoire : souvenir durable", "tone": "good" } ] },
+      "a11y": "Relire et surligner donne une impression de savoir ; se tester de mémoire crée un souvenir durable.",
+      "alt": [
+        { "style": "analogy", "text": "Regarder quelqu'un faire des pompes ne te muscle pas. Essayer de te souvenir, c'est faire les pompes toi-même." }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "example",
+      "title": "C'est exactement ce que fait cette app",
+      "body": "Les quiz au milieu et à la fin de chaque leçon utilisent l'effet test. Ensuite, chaque notion revient dans ton onglet « Réviser » après 1, 3, 7, 16, 35 puis 90 jours. Si tu te trompes, elle revient plus tôt. Tu apprends en 4 minutes, et tu retiens pour longtemps.",
+      "visual": { "kind": "iconGrid", "columns": 6, "items": [ { "icon": "1", "label": "jour" }, { "icon": "3", "label": "jours" }, { "icon": "7", "label": "jours" }, { "icon": "16", "label": "jours" }, { "icon": "35", "label": "jours" }, { "icon": "90", "label": "jours" } ] },
+      "a11y": "Les intervalles de révision de l'app : 1, 3, 7, 16, 35 et 90 jours."
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "truefalse",
+        "statement": "Relire plusieurs fois son cours est la méthode la plus efficace pour retenir à long terme.",
+        "answer": false,
+        "explanation": "Se tester de mémoire, à intervalles espacés, est nettement plus efficace que relire, même si relire donne une impression de maîtrise."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "On oublie très vite après avoir appris, puis plus lentement.",
+        "Réviser en espaçant de plus en plus rend le souvenir solide.",
+        "Se tester bat relire.",
+        "Ton onglet « Réviser » fait tout ça pour toi."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Choisis un cours de cette semaine. Ferme tes notes et écris de mémoire tout ce dont tu te souviens pendant 5 minutes. Puis vérifie. Recommence dans 3 jours.",
+    "byGoal": {
+      "career": "Avant ta prochaine présentation, entraîne-toi à la dire sans notes plutôt que de la relire. Puis refais-le deux jours plus tard."
+    }
+  },
+  "sources": [
+    { "label": "H. Ebbinghaus (1885), Über das Gedächtnis (La mémoire)" },
+    { "label": "J. Murre et J. Dros (2015), « Replication and Analysis of Ebbinghaus' Forgetting Curve », PLOS ONE" },
+    { "label": "N. Cepeda et al. (2006), « Distributed practice in verbal recall tasks », Psychological Bulletin", "url": "https://pubmed.ncbi.nlm.nih.gov/16719566/" },
+    { "label": "H. Roediger et J. Karpicke (2006), « Test-enhanced learning », Psychological Science", "url": "https://pubmed.ncbi.nlm.nih.gov/16507066/" }
+  ]
+}

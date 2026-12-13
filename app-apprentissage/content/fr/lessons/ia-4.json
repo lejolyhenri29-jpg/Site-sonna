@@ -1,0 +1,100 @@
+{
+  "id": "ia-4",
+  "pathId": "ia",
+  "order": 4,
+  "title": "IA et vie privée",
+  "subtitle": "Ce qu'il ne faut jamais coller dans un chatbot",
+  "minutes": 4,
+  "keywords": ["vie privée", "données personnelles", "RGPD", "IA", "sécurité", "confidentialité"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Le code qui a fuité",
+      "body": "Au printemps 2023, selon la presse, des ingénieurs de Samsung ont collé du code source confidentiel et des notes de réunion internes dans ChatGPT pour se faire aider. Ces données sont sorties de l'entreprise. Peu après, Samsung a restreint l'usage des IA génératives par ses employés.",
+      "visual": { "kind": "flow", "steps": [ { "label": "Données confidentielles", "icon": "🔒" }, { "label": "Collées dans un chatbot", "icon": "📋" }, { "label": "Sorties de l'entreprise", "icon": "🌐" } ] },
+      "a11y": "Des données confidentielles collées dans un chatbot sortent du contrôle de l'entreprise."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "Où vont tes messages ?",
+      "body": "Quand tu écris à un chatbot en ligne, ton texte est envoyé sur les serveurs de l'entreprise qui le fournit. Selon le service et tes réglages, il peut être conservé, relu par des humains pour la sécurité, ou utilisé pour améliorer les modèles. Les règles varient : il faut lire les paramètres de confidentialité de chaque outil.",
+      "visual": { "kind": "flow", "steps": [ { "label": "Ton téléphone", "icon": "📱" }, { "label": "Serveurs du fournisseur", "icon": "🖥️" }, { "label": "Conservation / amélioration ?", "icon": "❓" } ] },
+      "a11y": "Ton message part de ton téléphone vers les serveurs du fournisseur, où il peut être conservé ou utilisé selon les règles du service.",
+      "alt": [
+        { "style": "simple", "text": "Ce que tu écris à une IA ne reste pas dans ton téléphone. Considère que c'est comme l'envoyer à une entreprise." },
+        { "style": "analogy", "text": "Écrire à un chatbot, c'est un peu comme parler à un guichet : la personne est là pour t'aider, mais tu ne lui donnerais pas le code de ta carte bancaire." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "La liste rouge",
+      "body": "Ne colle jamais : tes mots de passe et codes, tes numéros de carte ou de compte, tes documents d'identité, les données de santé ou personnelles d'autres personnes, les documents confidentiels de ton école ou de ton employeur. En cas de doute, anonymise : remplace les noms et les chiffres par des exemples.",
+      "visual": { "kind": "checklist", "items": [ { "text": "Mots de passe, codes", "tone": "bad" }, { "text": "Numéros de carte ou de compte", "tone": "bad" }, { "text": "Pièces d'identité", "tone": "bad" }, { "text": "Données d'autres personnes", "tone": "bad" }, { "text": "Documents confidentiels", "tone": "bad" } ] },
+      "a11y": "Liste rouge : mots de passe, numéros de carte ou de compte, pièces d'identité, données d'autres personnes, documents confidentiels."
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "sort",
+        "question": "Ok à partager avec un chatbot, ou à éviter ?",
+        "categories": [ { "id": "ok", "label": "✅ Ok" }, { "id": "non", "label": "🚫 À éviter" } ],
+        "items": [
+          { "label": "Un texte que tu as écrit, pour le corriger", "category": "ok" },
+          { "label": "Le contrat de travail de ton collègue", "category": "non" },
+          { "label": "Ton mot de passe, « pour qu'il t'aide à le retenir »", "category": "non" },
+          { "label": "Une question générale sur la photosynthèse", "category": "ok" },
+          { "label": "Une photo de ta carte d'identité", "category": "non" }
+        ],
+        "explanation": "Tes propres textes et des questions générales, pas de problème. Les données sensibles, les tiennes comme celles des autres, restent hors du chatbot."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "Tes droits en Europe",
+      "body": "Dans l'Union européenne, le RGPD protège tes données personnelles. Tu as notamment le droit de savoir quelles données une entreprise détient sur toi, de les faire corriger ou supprimer, et de t'opposer à certains usages. Beaucoup de chatbots proposent aussi un réglage pour que tes conversations ne servent pas à entraîner leurs modèles.",
+      "visual": { "kind": "iconGrid", "columns": 3, "items": [ { "icon": "👁️", "label": "Droit d'accès" }, { "icon": "✏️", "label": "Droit de rectification" }, { "icon": "🗑️", "label": "Droit à l'effacement" } ] },
+      "a11y": "Trois droits du RGPD : droit d'accès, droit de rectification, droit à l'effacement.",
+      "alt": [
+        { "style": "example", "text": "Va dans les paramètres de ton chatbot préféré, section « Confidentialité » ou « Données », et regarde si tes conversations servent à l'entraînement. Tu peux souvent le désactiver." }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "truefalse",
+        "statement": "Remplacer les vrais noms et chiffres par des exemples avant de demander de l'aide à une IA est une bonne pratique.",
+        "answer": true,
+        "explanation": "Anonymiser permet d'obtenir de l'aide sur la structure ou le style d'un texte, sans exposer d'informations sensibles."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Ce que tu écris à un chatbot part sur les serveurs du fournisseur.",
+        "Liste rouge : mots de passe, données bancaires, identité, données d'autrui, documents confidentiels.",
+        "Anonymise, et vérifie les réglages de confidentialité.",
+        "Le RGPD te donne des droits sur tes données."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Ouvre les réglages de confidentialité du chatbot que tu utilises le plus et vérifie si tes conversations servent à l'entraînement. Choisis consciemment.",
+    "byGoal": {
+      "career": "Avant d'utiliser une IA pour un stage ou un job, demande quelle est la politique de l'entreprise sur les outils d'IA et les données confidentielles."
+    }
+  },
+  "sources": [
+    { "label": "Règlement général sur la protection des données (RGPD), règlement (UE) 2016/679", "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj" },
+    { "label": "Autorité de protection des données (Belgique)", "url": "https://www.autoriteprotectiondonnees.be" },
+    { "label": "CNIL (France) : intelligence artificielle et données personnelles", "url": "https://www.cnil.fr" },
+    { "label": "Bloomberg, mai 2023 : Samsung restreint l'usage des IA génératives après une fuite de code interne" }
+  ]
+}

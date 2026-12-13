@@ -1,0 +1,96 @@
+{
+  "id": "ia-3",
+  "pathId": "ia",
+  "order": 3,
+  "title": "Écrire une bonne demande",
+  "subtitle": "Les 4 ingrédients d'un prompt efficace",
+  "minutes": 4,
+  "keywords": ["prompt", "IA", "chatbot", "rôle", "contexte", "format", "exemples"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "« Fais-moi un CV »",
+      "body": "Demande ça à une IA, et tu obtiendras un CV générique, plat, qui pourrait être celui de n'importe qui. Le problème ne vient pas de l'IA : elle ne sait rien de toi, ni de ce que tu veux. La qualité de la réponse dépend énormément de la qualité de la demande.",
+      "visual": { "kind": "balance", "left": { "label": "Demande vague", "weight": 1 }, "right": { "label": "Réponse vague", "weight": 1 } },
+      "a11y": "Une balance équilibrée : une demande vague donne une réponse vague."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "Les 4 ingrédients",
+      "body": "Une bonne demande contient souvent : 1. Le contexte (qui tu es, pour quoi faire). 2. La tâche précise (ce que tu veux exactement). 3. Le format (longueur, ton, structure). 4. Des exemples ou critères (à quoi ressemble un bon résultat). Pas besoin de formule magique : il suffit d'être clair, comme avec un humain.",
+      "visual": { "kind": "stack", "blocks": [ { "label": "Contexte", "sub": "Qui je suis, pour quoi faire" }, { "label": "Tâche", "sub": "Ce que je veux exactement" }, { "label": "Format", "sub": "Longueur, ton, structure" }, { "label": "Exemples", "sub": "À quoi ressemble un bon résultat" } ] },
+      "a11y": "Quatre blocs qui s'empilent : contexte, tâche, format, exemples.",
+      "alt": [
+        { "style": "simple", "text": "Dis à l'IA qui tu es, ce que tu veux, sous quelle forme, et montre-lui un exemple. Plus c'est clair, meilleur c'est." },
+        { "style": "analogy", "text": "C'est comme briefer un graphiste : « fais-moi un logo » donne n'importe quoi ; « un logo pour mon club de vélo, minimaliste, en vert, comme celui-ci » donne quelque chose d'utile." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "example",
+      "title": "Avant / après",
+      "body": "Avant : « Fais-moi un CV. » Après : « Je suis étudiant en 2e année de commerce international en Belgique. Je postule à un stage en marketing dans une PME exportatrice. Voici mes expériences : […]. Rédige le paragraphe de présentation de mon CV en 4 lignes maximum, ton professionnel mais dynamique, en mettant en avant mes langues et mon job d'été. »",
+      "visual": { "kind": "checklist", "items": [ { "text": "Contexte : étudiant, stage marketing, PME", "tone": "good" }, { "text": "Tâche : paragraphe de présentation", "tone": "good" }, { "text": "Format : 4 lignes, ton pro et dynamique", "tone": "good" }, { "text": "Critères : langues et job d'été", "tone": "good" } ] },
+      "a11y": "La demande améliorée contient le contexte, la tâche, le format et les critères."
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Quelle demande obtiendra probablement la meilleure réponse ?",
+        "options": [
+          "« Explique l'inflation »",
+          "« Explique l'inflation à un lycéen en 5 phrases, avec un exemple sur le prix d'un sandwich »",
+          "« INFLATION »",
+          "« Dis-moi tout sur l'économie »"
+        ],
+        "answer": 1,
+        "explanation": "Elle précise le public (un lycéen), le format (5 phrases) et le type d'exemple attendu. L'IA sait exactement quoi produire."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "Itérer : c'est une conversation",
+      "body": "La première réponse est rarement parfaite. Continue la discussion : « Plus court », « Plus concret », « Donne-moi 3 versions différentes », « Qu'est-ce qui manque ? ». Tu peux aussi demander à l'IA de te poser des questions avant de répondre : « Pose-moi les questions dont tu as besoin pour bien faire ce travail. »",
+      "visual": { "kind": "flow", "loop": true, "steps": [ { "label": "Je demande", "icon": "✍️" }, { "label": "L'IA répond", "icon": "🤖" }, { "label": "J'affine", "icon": "🎯" } ] },
+      "a11y": "Un cycle : je demande, l'IA répond, j'affine ma demande.",
+      "alt": [
+        { "style": "example", "text": "« Voici mon brouillon de mail de motivation. Avant de le corriger, pose-moi 3 questions pour mieux comprendre ce que je veux mettre en avant. »" }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "order",
+        "question": "Remets les éléments d'une bonne demande dans un ordre logique.",
+        "items": ["Le contexte", "La tâche précise", "Le format attendu", "Un exemple ou des critères"],
+        "explanation": "L'ordre n'est pas une règle absolue, mais partir du contexte puis préciser la tâche et le format rend la demande claire."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Contexte + tâche + format + exemples.",
+        "Écris comme si tu briefais un humain intelligent qui ne te connaît pas.",
+        "Itère : la première réponse est un brouillon."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Reprends une question que tu as posée récemment à une IA et réécris-la avec les 4 ingrédients. Compare les deux réponses.",
+    "byGoal": {
+      "career": "Utilise les 4 ingrédients pour demander à une IA de te faire passer un entretien d'embauche fictif pour le stage ou le job que tu vises."
+    }
+  },
+  "sources": [
+    { "label": "Anthropic : guide de prompt engineering (documentation officielle)", "url": "https://docs.anthropic.com" },
+    { "label": "OpenAI : bonnes pratiques de prompt (documentation officielle)", "url": "https://platform.openai.com/docs" }
+  ]
+}

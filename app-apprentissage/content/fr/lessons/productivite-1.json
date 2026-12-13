@@ -1,0 +1,103 @@
+{
+  "id": "productivite-1",
+  "pathId": "productivite",
+  "order": 1,
+  "title": "La boucle de l'habitude",
+  "subtitle": "Comment un geste devient automatique",
+  "minutes": 4,
+  "keywords": ["habitudes", "automatisme", "signal", "routine", "récompense", "66 jours"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Le mythe des 21 jours",
+      "body": "« Il faut 21 jours pour créer une habitude. » Tu l'as sûrement déjà entendu. La science dit autre chose, et la vraie réponse est plus rassurante qu'on ne le croit.",
+      "visual": { "kind": "bigNumber", "value": 21, "suffix": " jours ?", "decimals": 0, "label": "un chiffre qui ne vient pas de la recherche" },
+      "a11y": "Le chiffre 21 jours s'affiche avec un point d'interrogation."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "Signal, routine, récompense",
+      "body": "Une habitude, c'est un comportement déclenché automatiquement par un contexte. On la décrit souvent comme une boucle : un signal (une heure, un lieu, une émotion) déclenche une routine (le geste), qui apporte une récompense (plaisir, soulagement). À force de répétition, le cerveau associe le signal au geste.",
+      "visual": { "kind": "flow", "loop": true, "steps": [ { "label": "Signal", "sub": "Je m'assois dans le bus", "icon": "🔔" }, { "label": "Routine", "sub": "J'ouvre mon appli", "icon": "📱" }, { "label": "Récompense", "sub": "Un peu de nouveauté", "icon": "🎁" } ] },
+      "a11y": "Un cycle : un signal (s'asseoir dans le bus), une routine (ouvrir son appli), une récompense (un peu de nouveauté), qui renforce le signal.",
+      "alt": [
+        { "style": "simple", "text": "Un déclencheur, une action, un petit plaisir. Répète la boucle assez souvent et ton cerveau la lance tout seul." },
+        { "style": "analogy", "text": "C'est comme un sentier dans l'herbe : plus on passe au même endroit, plus le chemin se creuse, et plus il devient naturel de l'emprunter." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "Combien de temps, vraiment ?",
+      "body": "En 2010, une équipe de l'University College London (Phillippa Lally et ses collègues) a suivi 96 volontaires qui adoptaient un nouveau geste quotidien. Pour atteindre le plateau d'automatisme, il a fallu 66 jours en moyenne, avec une énorme variation : de 18 à 254 jours selon les personnes et les habitudes (les durées longues sont des projections).",
+      "visual": { "kind": "curve", "xLabel": "Jours de répétition", "yLabel": "Automatisme", "series": [ { "preset": "plateau", "label": "Automatisme", "color": "blue" } ] },
+      "a11y": "Une courbe qui monte vite au début puis se stabilise en plateau : l'automatisme augmente avec les répétitions puis plafonne.",
+      "alt": [
+        { "style": "simple", "text": "En moyenne, un peu plus de deux mois. Mais certains y arrivent en moins de trois semaines, d'autres en plusieurs mois. Les deux sont normaux." }
+      ]
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Dans l'étude de 2010, combien de temps a-t-il fallu en moyenne pour qu'un geste devienne automatique ?",
+        "options": ["7 jours", "21 jours", "66 jours", "1 an"],
+        "answer": 2,
+        "explanation": "66 jours en moyenne, avec une très grande variation selon les personnes (de 18 à 254 jours)."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "Rater un jour n'est pas grave",
+      "body": "Bonne nouvelle de la même étude : rater une occasion de temps en temps n'a pas sérieusement freiné la formation de l'habitude. Ce qui compte, c'est la régularité sur la durée, pas la perfection. Le piège, c'est de se dire « j'ai raté, tant pis, j'arrête ».",
+      "visual": { "kind": "checklist", "items": [ { "text": "Rater un jour de temps en temps", "tone": "good" }, { "text": "Reprendre dès le lendemain", "tone": "good" }, { "text": "Abandonner après un raté", "tone": "bad" } ] },
+      "a11y": "Rater un jour de temps en temps et reprendre le lendemain, c'est bien. Abandonner après un raté, c'est le vrai piège."
+    },
+    {
+      "id": "c5",
+      "type": "concept",
+      "title": "Accrocher l'habitude à un signal",
+      "body": "La façon la plus efficace de démarrer : accrocher le nouveau geste à un signal qui existe déjà dans ta journée, dans le même contexte. « Après mon café du matin, je lis une leçon de 4 minutes. » Plus le signal est précis et stable, plus l'automatisme se forme vite.",
+      "visual": { "kind": "flow", "steps": [ { "label": "Après mon café…", "icon": "☕" }, { "label": "…je fais ma leçon", "icon": "📚" }, { "label": "…et je coche ma série", "icon": "🔥" } ] },
+      "a11y": "Exemple : après mon café, je fais ma leçon, puis je coche ma série.",
+      "alt": [
+        { "style": "example", "text": "« Quand je me brosse les dents le soir, je prépare mon sac pour demain. » Le brossage de dents existe déjà : il devient le déclencheur." }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "order",
+        "question": "Remets la boucle de l'habitude dans l'ordre.",
+        "items": ["Signal", "Routine", "Récompense"],
+        "explanation": "Le signal déclenche la routine, et la récompense renforce l'association entre les deux."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Habitude = signal → routine → récompense, répétés dans le même contexte.",
+        "En moyenne 66 jours, mais de 18 à 254 selon les cas.",
+        "Rater un jour n'est pas grave : reprendre, c'est ce qui compte.",
+        "Accroche le nouveau geste à un signal existant."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Écris ta phrase : « Après [habitude existante], je vais [nouveau geste de 2 minutes]. » Fais-le dès aujourd'hui.",
+    "byGoal": {
+      "calm": "Choisis un mini-geste apaisant (3 respirations, un verre d'eau) et accroche-le à un moment fixe, comme le retour à la maison."
+    }
+  },
+  "sources": [
+    { "label": "P. Lally, C. van Jaarsveld, H. Potts et J. Wardle (2010), « How are habits formed: Modelling habit formation in the real world », European Journal of Social Psychology, 40(6)" },
+    { "label": "UCL : How long does it take to form a habit?", "url": "https://www.ucl.ac.uk/news/2009/aug/how-long-does-it-take-form-habit" }
+  ]
+}

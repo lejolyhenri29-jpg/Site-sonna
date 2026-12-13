@@ -1,0 +1,88 @@
+{
+  "id": "negociation-3",
+  "pathId": "negociation",
+  "order": 3,
+  "title": "Le pouvoir de la première offre",
+  "subtitle": "Faut-il parler en premier ?",
+  "minutes": 4,
+  "keywords": ["première offre", "ancrage", "Galinsky", "négociation", "salaire"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "« Faites-moi une offre »",
+      "body": "La plupart des gens ont peur de donner un chiffre en premier, de peur de « perdre ». Pourtant, la recherche montre souvent l'inverse : celui qui fait la première offre a un avantage. Tu te souviens de l'effet d'ancrage ? Il revient ici.",
+      "visual": { "kind": "iconGrid", "columns": 2, "items": [ { "icon": "🤐", "label": "Attendre l'autre" }, { "icon": "⚓", "label": "Poser l'ancre" } ] },
+      "a11y": "Deux attitudes : attendre que l'autre parle, ou poser l'ancre en premier."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "La première offre fait ancre",
+      "body": "En 2001, les chercheurs Adam Galinsky et Thomas Mussweiler ont montré dans plusieurs expériences que la première offre influence fortement l'accord final : la partie qui fait la première offre obtient souvent un meilleur résultat. Le premier chiffre devient le point de référence autour duquel la discussion tourne.",
+      "visual": { "kind": "range", "min": 0, "max": 100, "unit": "", "ranges": [ { "label": "Discussion", "from": 55, "to": 80, "color": "coral" } ], "markers": [ { "label": "Première offre", "value": 80 }, { "label": "Accord", "value": 68 } ] },
+      "a11y": "La première offre placée haut attire l'accord final vers elle : la discussion se fait autour de cette ancre.",
+      "alt": [
+        { "style": "simple", "text": "Le premier prix dit à voix haute reste dans la tête de tout le monde. Ensuite, on négocie autour de lui." },
+        { "style": "example", "text": "Si tu demandes 1 000 € pour ton stage, la discussion tourne autour de 1 000 €. Si l'employeur dit d'abord 600 €, elle tourne autour de 600 €." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "Ambitieuse, mais défendable",
+      "body": "Une bonne première offre est ambitieuse (près du haut de ce qui est raisonnable) et justifiée : « Selon les offres similaires que j'ai trouvées, entre 900 et 1 000 €… ». Une offre absurde, elle, fait perdre ta crédibilité et peut faire fuir l'autre.",
+      "visual": { "kind": "checklist", "items": [ { "text": "Ambitieuse", "tone": "good" }, { "text": "Appuyée sur des faits", "tone": "good" }, { "text": "Absurde ou insultante", "tone": "bad" } ] },
+      "a11y": "Une bonne première offre est ambitieuse et appuyée sur des faits, jamais absurde ou insultante."
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Pour un stage, les offres similaires vont de 700 à 1 000 € par mois. Quelle première demande est la plus efficace ?",
+        "options": ["650 €, pour être sûr d'être pris", "980 €, en citant les offres similaires", "2 500 €, pour avoir de la marge", "« Je ne sais pas, ce que vous voulez »"],
+        "answer": 1,
+        "explanation": "980 € est ambitieux mais crédible, et la justification renforce l'ancre. 2 500 € est absurde, 650 € te fait perdre de l'argent, et ne rien dire laisse l'autre poser l'ancre."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "Et si c'est l'autre qui ancre ?",
+      "body": "Ne réagis pas au chiffre comme s'il était normal. Remets tout de suite le focus sur tes propres références : « Merci. De mon côté, d'après mes recherches, c'est plutôt entre 900 et 1 000 €. » Et souviens-toi de ton BATNA : il te protège de l'ancre de l'autre.",
+      "visual": { "kind": "flow", "steps": [ { "label": "L'autre pose un chiffre bas", "icon": "⬇️" }, { "label": "Je ne m'y attache pas", "icon": "✋" }, { "label": "Je recentre sur mes références", "icon": "📊" } ] },
+      "a11y": "Si l'autre pose un chiffre bas, ne t'y attache pas et recentre la discussion sur tes propres références."
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "truefalse",
+        "statement": "Faire la première offre est toujours une erreur, car on révèle ses intentions.",
+        "answer": false,
+        "explanation": "La recherche montre que la première offre crée souvent une ancre avantageuse. Il faut surtout être bien préparé (connaître les prix du marché) avant de la faire."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "La première offre fait souvent ancre et oriente l'accord.",
+        "Ambitieuse, mais justifiée par des faits.",
+        "Si l'autre ancre en premier, recentre sur tes références."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Cherche le prix ou le salaire de référence d'une chose que tu vas bientôt négocier, et prépare ta phrase de première offre avec sa justification.",
+    "byGoal": {
+      "career": "Prépare ta phrase de demande de salaire : « D'après [source], pour ce poste, c'est entre X et Y. Je vise Y. »"
+    }
+  },
+  "sources": [
+    { "label": "A. D. Galinsky et T. Mussweiler (2001), « First offers as anchors: The role of perspective-taking and negotiator focus », Journal of Personality and Social Psychology, 81(4)" },
+    { "label": "Program on Negotiation, Harvard Law School : la première offre", "url": "https://www.pon.harvard.edu" }
+  ]
+}

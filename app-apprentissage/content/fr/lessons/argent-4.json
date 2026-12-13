@@ -1,0 +1,110 @@
+{
+  "id": "argent-4",
+  "pathId": "argent",
+  "order": 4,
+  "title": "Tous les œufs dans le même panier ?",
+  "subtitle": "La diversification, ou l'art de ne pas tout perdre",
+  "minutes": 4,
+  "keywords": ["diversification", "risque", "actions", "fonds", "ETF", "investir"],
+  "disclaimer": "Contenu éducatif, pas un conseil en investissement. Investir comporte un risque de perte en capital.",
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Le pari sur une seule entreprise",
+      "body": "Le 15 septembre 2008, la banque américaine Lehman Brothers fait faillite. Ses actions ne valent presque plus rien. Ceux qui avaient tout misé dessus ont presque tout perdu. Ceux qui en avaient un peu, parmi des centaines d'autres entreprises, ont mieux encaissé le choc.",
+      "visual": { "kind": "diversify", "count": 1 },
+      "a11y": "Un seul panier contenant tous les œufs tombe : tout est perdu."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "Diversifier, c'est répartir",
+      "body": "Diversifier, c'est répartir son argent entre beaucoup de placements différents, qui ne réagissent pas tous de la même façon. Si l'un s'effondre, il ne représente qu'une petite part du total. Avec 100 placements de même taille, la faillite d'un seul ne coûte qu'environ 1 % de l'ensemble.",
+      "visual": { "kind": "diversify", "count": 25 },
+      "a11y": "Vingt-cinq petits paniers : un seul tombe, les autres restent. La perte totale est faible.",
+      "alt": [
+        { "style": "simple", "text": "Si tu mets tout sur un seul cheval et qu'il tombe, tu perds tout. Si tu en as plein et qu'un seul tombe, tu perds peu." },
+        { "style": "analogy", "text": "C'est comme une équipe de foot : si un joueur se blesse, l'équipe continue à jouer. Avec un seul joueur, le match est fini." }
+      ]
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Tu as réparti ton argent à parts égales entre 50 entreprises. L'une d'elles fait faillite. Quelle part de ton argent perds-tu environ ?",
+        "options": ["50 %", "10 %", "2 %", "0 %"],
+        "answer": 2,
+        "explanation": "Une entreprise sur 50, c'est 1/50, soit 2 % de ton argent."
+      }
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "Les fonds : un panier tout fait",
+      "body": "Acheter soi-même des centaines d'actions est compliqué. Un fonds (dont les ETF, ou « trackers ») regroupe l'argent de nombreuses personnes pour acheter un large panier de placements, par exemple toutes les grandes entreprises d'un indice boursier. Avec une seule part, tu possèdes un petit morceau de chacune.",
+      "visual": { "kind": "iconGrid", "columns": 4, "items": [ { "icon": "🏭", "label": "Industrie" }, { "icon": "💊", "label": "Santé" }, { "icon": "💻", "label": "Tech" }, { "icon": "🛒", "label": "Commerce" }, { "icon": "⚡", "label": "Énergie" }, { "icon": "🏦", "label": "Banques" }, { "icon": "🚗", "label": "Transport" }, { "icon": "📡", "label": "Télécoms" } ] },
+      "a11y": "Huit secteurs différents réunis dans un même panier : industrie, santé, tech, commerce, énergie, banques, transport, télécoms.",
+      "alt": [
+        { "style": "analogy", "text": "Un fonds, c'est comme un assortiment de bonbons : au lieu d'acheter un paquet de chaque, tu achètes un sachet qui contient un peu de tout." }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "La limite : quand tout baisse ensemble",
+      "body": "La diversification protège contre le problème d'une entreprise ou d'un secteur. Mais lors d'une grande crise, presque tous les marchés peuvent baisser en même temps, comme en 2008. C'est pourquoi on adapte aussi ses placements à la durée : l'argent dont tu as besoin bientôt ne devrait pas être exposé à de fortes variations.",
+      "visual": { "kind": "checklist", "items": [ { "text": "Protège contre la chute d'une entreprise", "tone": "good" }, { "text": "Protège contre la crise d'un secteur", "tone": "good" }, { "text": "Ne protège pas d'une crise générale", "tone": "bad" } ] },
+      "a11y": "Liste : la diversification protège contre la chute d'une entreprise et la crise d'un secteur, mais pas contre une crise générale des marchés."
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "truefalse",
+        "statement": "Un portefeuille bien diversifié ne peut jamais perdre de valeur.",
+        "answer": false,
+        "explanation": "La diversification réduit le risque lié à une entreprise ou à un secteur, mais un portefeuille peut baisser lors d'une crise générale des marchés."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "quiz",
+      "quiz": {
+        "kind": "sort",
+        "question": "Diversifié ou concentré ?",
+        "categories": [ { "id": "div", "label": "Diversifié" }, { "id": "conc", "label": "Concentré" } ],
+        "items": [
+          { "label": "Toutes mes économies dans l'action de mon employeur", "category": "conc" },
+          { "label": "Un fonds qui suit 1 000 entreprises de plusieurs pays", "category": "div" },
+          { "label": "Une seule cryptomonnaie", "category": "conc" },
+          { "label": "Plusieurs types de placements répartis dans le temps", "category": "div" }
+        ],
+        "explanation": "Plus ton argent dépend d'une seule chose, plus il est concentré, et plus un seul problème peut faire mal."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Diversifier = répartir pour qu'un seul échec ne coûte pas tout.",
+        "Les fonds et ETF permettent de diversifier avec peu d'argent.",
+        "La diversification ne protège pas contre une crise générale.",
+        "L'argent nécessaire à court terme ne se place pas sur des produits volatils."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Fais la liste de ce que tu possèdes (épargne, placements, objets de valeur). Est-ce qu'une seule chose représente plus de la moitié du total ?",
+    "byGoal": {
+      "career": "Si un jour ton employeur te propose ses propres actions, souviens-toi : ton salaire dépend déjà de lui. Y placer aussi toute ton épargne, c'est doubler le même risque."
+    }
+  },
+  "sources": [
+    { "label": "FSMA (Belgique) : informations pour les investisseurs", "url": "https://www.fsma.be/fr" },
+    { "label": "AMF (France) : comprendre les placements et le risque", "url": "https://www.amf-france.org" },
+    { "label": "Faillite de Lehman Brothers, 15 septembre 2008 (fait historique largement documenté)" }
+  ]
+}

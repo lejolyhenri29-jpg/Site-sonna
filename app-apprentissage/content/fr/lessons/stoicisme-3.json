@@ -1,0 +1,103 @@
+{
+  "id": "stoicisme-3",
+  "pathId": "stoicisme",
+  "order": 3,
+  "title": "Ce ne sont pas les choses qui nous troublent",
+  "subtitle": "Événement, jugement, émotion",
+  "minutes": 5,
+  "keywords": ["jugement", "émotions", "Épictète", "TCC", "Ellis", "broicism"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Le message « vu » sans réponse",
+      "body": "Tu envoies un message important. « Vu » à 14 h 02. Pas de réponse. Une personne pense : « Il m'ignore, il m'en veut. » Une autre : « Il est occupé, il répondra plus tard. » Même événement, deux émotions totalement différentes. Qu'est-ce qui a changé ?",
+      "visual": { "kind": "iconGrid", "columns": 2, "items": [ { "icon": "😰", "label": "« Il m'ignore »" }, { "icon": "😌", "label": "« Il est occupé »" } ] },
+      "a11y": "Deux réactions au même message resté sans réponse : l'une anxieuse, l'autre sereine."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "La phrase la plus célèbre d'Épictète",
+      "body": "Ce n'est pas l'événement seul qui crée l'émotion, mais l'interprétation qu'on en fait. Entre ce qui arrive et ce qu'on ressent, il y a un jugement, souvent rapide et automatique. Et ce jugement, on peut apprendre à l'examiner.",
+      "visual": { "kind": "quote", "text": "Ce qui trouble les hommes, ce ne sont pas les choses, mais les jugements qu'ils portent sur les choses.", "author": "Épictète", "source": "Manuel, 5" },
+      "a11y": "Citation d'Épictète : ce qui trouble les hommes, ce ne sont pas les choses, mais les jugements qu'ils portent sur les choses.",
+      "alt": [
+        { "style": "simple", "text": "Ce qui te met en colère ou te rend triste, c'est souvent ce que tu te racontes sur ce qui s'est passé, plus que ce qui s'est passé." },
+        { "style": "analogy", "text": "C'est comme des lunettes : le monde est le même, mais selon les verres que tu portes, il te paraît sombre ou clair." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "Événement → jugement → émotion",
+      "body": "Au XXe siècle, le psychologue Albert Ellis, qui citait Épictète comme source d'inspiration, a formalisé cette idée dans un modèle simple, l'un des fondements des thérapies cognitives et comportementales (TCC). Un événement déclenche une pensée ; c'est la pensée qui produit en grande partie l'émotion et le comportement.",
+      "visual": { "kind": "flow", "steps": [ { "label": "Événement", "sub": "Message sans réponse", "icon": "📱" }, { "label": "Jugement", "sub": "« Il m'en veut »", "icon": "💭" }, { "label": "Émotion", "sub": "Anxiété", "icon": "😰" } ] },
+      "a11y": "Trois étapes : un événement (message sans réponse), un jugement (« il m'en veut »), une émotion (anxiété).",
+      "alt": [
+        { "style": "example", "text": "Ton prof te demande de passer à son bureau. Si tu penses « j'ai fait une bêtise », tu stresses. Si tu penses « il veut peut-être me proposer quelque chose », tu es curieux. Le fait est le même." }
+      ]
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "order",
+        "question": "Remets dans l'ordre le modèle stoïcien et cognitif.",
+        "items": ["Événement", "Jugement", "Émotion"],
+        "explanation": "L'événement arrive, on l'interprète (jugement), et c'est cette interprétation qui façonne en grande partie l'émotion."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "Stoïque ≠ ne rien ressentir",
+      "body": "Sur les réseaux, on présente souvent le stoïcisme comme « cacher ses émotions et rester dur ». C'est une caricature. Les stoïciens visaient à se libérer des passions fondées sur de faux jugements (colère, peur excessive), mais valorisaient des émotions saines, comme la joie, la vigilance raisonnable et la bienveillance. Le but n'est pas de réprimer, mais de mieux juger.",
+      "visual": { "kind": "checklist", "items": [ { "text": "Réprimer ses émotions", "tone": "bad" }, { "text": "Jouer les durs", "tone": "bad" }, { "text": "Examiner ses jugements", "tone": "good" }, { "text": "Cultiver des émotions saines (joie, bienveillance)", "tone": "good" } ] },
+      "a11y": "Le vrai stoïcisme : pas réprimer ses émotions ni jouer les durs, mais examiner ses jugements et cultiver des émotions saines.",
+      "alt": [
+        { "style": "simple", "text": "Être stoïque, ce n'est pas être un robot. C'est éviter de se laisser emporter par des émotions basées sur des idées fausses." }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "concept",
+      "title": "La technique de la pause",
+      "body": "Épictète conseille de dire à une impression forte : « Attends, laisse-moi voir qui tu es et ce que tu représentes. » En pratique : 1. Remarque l'émotion. 2. Identifie le jugement derrière (« il m'ignore »). 3. Demande-toi : est-ce un fait, ou une interprétation ? Y a-t-il d'autres explications ?",
+      "visual": { "kind": "stack", "blocks": [ { "label": "1. Je remarque l'émotion" }, { "label": "2. Je trouve le jugement derrière" }, { "label": "3. Fait ou interprétation ?" } ] },
+      "a11y": "Trois étapes : remarquer l'émotion, trouver le jugement qui la cause, se demander si c'est un fait ou une interprétation."
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "truefalse",
+        "statement": "Le stoïcisme authentique recommande de cacher toutes ses émotions pour paraître fort.",
+        "answer": false,
+        "explanation": "Les stoïciens cherchaient à juger correctement, pas à réprimer. Ils valorisaient même des émotions saines comme la joie et la bienveillance."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Entre l'événement et l'émotion, il y a un jugement.",
+        "Cette idée d'Épictète a inspiré les thérapies cognitives modernes.",
+        "Stoïque ne veut pas dire insensible : il s'agit de mieux juger, pas de réprimer.",
+        "Technique : émotion → jugement → fait ou interprétation ?"
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "La prochaine fois qu'une émotion forte arrive aujourd'hui, prends 10 secondes pour formuler le jugement derrière, puis trouve deux autres explications possibles.",
+    "byGoal": {
+      "calm": "Ce soir, repense au moment le plus stressant de ta journée et écris : l'événement, ton jugement, ton émotion. Le jugement était-il un fait ?"
+    }
+  },
+  "sources": [
+    { "label": "Épictète, Manuel, 5 : domaine public, traduction Saviz" },
+    { "label": "A. Ellis (1962), Reason and Emotion in Psychotherapy : le modèle ABC, qui cite l'influence d'Épictète" },
+    { "label": "Stanford Encyclopedia of Philosophy : Stoicism (section sur les passions et les « eupatheiai »)", "url": "https://plato.stanford.edu/entries/stoicism/" }
+  ]
+}

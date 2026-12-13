@@ -1,0 +1,96 @@
+{
+  "id": "ia-1",
+  "pathId": "ia",
+  "order": 1,
+  "title": "Comment une IA écrit",
+  "subtitle": "Prédire le mot suivant, à très grande échelle",
+  "minutes": 4,
+  "keywords": ["IA", "LLM", "modèle de langage", "token", "chatbot", "prédiction"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Complète la phrase",
+      "body": "« Le chat est monté sur le… » Tu as sûrement pensé « toit », « canapé » ou « lit ». Ton cerveau a prédit les mots les plus probables. Les chatbots d'IA font quelque chose de très similaire, mais à une échelle gigantesque.",
+      "visual": { "kind": "tokens", "prompt": "Le chat est monté sur le", "steps": [ { "options": [ { "token": "toit", "p": 0.41 }, { "token": "canapé", "p": 0.27 }, { "token": "lit", "p": 0.18 }, { "token": "frigo", "p": 0.06 } ] } ] },
+      "a11y": "Après « Le chat est monté sur le », plusieurs mots candidats avec leur probabilité : toit, canapé, lit, frigo. Les probabilités sont illustratives."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "Un modèle de langage",
+      "body": "Les chatbots comme ChatGPT, Claude ou Gemini reposent sur des « grands modèles de langage » (LLM). Entraînés sur d'énormes quantités de textes, ils apprennent à prédire la suite la plus plausible d'un texte. Pour répondre, ils prédisent un morceau de mot (un « token »), l'ajoutent, puis prédisent le suivant, et ainsi de suite.",
+      "visual": { "kind": "tokens", "prompt": "La capitale de la Belgique est", "steps": [ { "options": [ { "token": "Bruxelles", "p": 0.93 }, { "token": "Anvers", "p": 0.03 }, { "token": "Liège", "p": 0.02 } ] }, { "options": [ { "token": ".", "p": 0.71 }, { "token": ",", "p": 0.22 } ] } ] },
+      "a11y": "L'IA écrit mot par mot : après « La capitale de la Belgique est », le mot le plus probable est « Bruxelles », puis un point. Les probabilités sont illustratives.",
+      "alt": [
+        { "style": "simple", "text": "L'IA a lu énormément de textes. Quand tu lui écris, elle devine, morceau par morceau, ce qui vient le plus probablement ensuite." },
+        { "style": "analogy", "text": "C'est comme la saisie prédictive de ton clavier, mais en beaucoup, beaucoup plus puissant, et capable de tenir compte de tout ce qui a été dit avant." }
+      ]
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Comment un modèle de langage produit-il sa réponse ?",
+        "options": [
+          "Il cherche la réponse exacte dans une base de données",
+          "Il prédit la suite du texte, morceau par morceau",
+          "Il recopie une page web",
+          "Un humain écrit la réponse en direct"
+        ],
+        "answer": 1,
+        "explanation": "Il génère le texte token par token, en choisissant à chaque fois une suite plausible. Certains outils ajoutent une recherche web, mais le cœur reste la prédiction."
+      }
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "Plausible ne veut pas dire vrai",
+      "body": "C'est la conséquence la plus importante : le modèle est entraîné à produire du texte plausible, qui ressemble à ce qu'un humain écrirait. Le plus souvent, plausible et vrai coïncident. Mais pas toujours. Un modèle peut écrire une phrase parfaitement fluide… et fausse. On en parle dans la prochaine leçon.",
+      "visual": { "kind": "checklist", "items": [ { "text": "Texte fluide et naturel", "tone": "good" }, { "text": "Souvent juste", "tone": "good" }, { "text": "Pas de garantie de vérité", "tone": "bad" } ] },
+      "a11y": "Le texte produit est fluide et souvent juste, mais sans garantie de vérité."
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "Ce que ça change pour toi",
+      "body": "Une IA est excellente pour reformuler, résumer, expliquer autrement, proposer des idées, structurer un texte. Elle est moins fiable pour les faits précis, les chiffres, les citations et les sources, surtout sans recherche web. Utilise-la comme un assistant brillant mais parfois trop sûr de lui.",
+      "visual": { "kind": "matrix", "xLabel": "Besoin d'exactitude →", "yLabel": "Utilité de l'IA →", "quadrants": ["✅ Idées, reformulation", "⚠️ Explications (vérifier)", "Peu utile", "🔎 Faits, chiffres : toujours vérifier"] },
+      "a11y": "Matrice : l'IA est très utile pour les idées et la reformulation ; pour les explications il faut vérifier ; pour les faits et chiffres précis, toujours vérifier.",
+      "alt": [
+        { "style": "example", "text": "Demander à une IA 10 idées de titres pour ton exposé : parfait. Lui demander la date exacte d'un traité pour ton mémoire : vérifie dans une vraie source." }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "truefalse",
+        "statement": "Si une IA répond avec assurance et dans un français parfait, c'est que sa réponse est forcément vraie.",
+        "answer": false,
+        "explanation": "La fluidité vient de l'entraînement à produire du texte plausible. Elle ne garantit pas l'exactitude."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Un modèle de langage prédit la suite d'un texte, token par token.",
+        "Il produit du texte plausible, souvent mais pas toujours vrai.",
+        "Super pour reformuler et trouver des idées ; vérifie les faits."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Pose une question factuelle à un chatbot sur un sujet que tu connais très bien. Repère ce qui est juste, approximatif ou faux.",
+    "byGoal": {
+      "career": "Demande à une IA de reformuler un paragraphe de ton CV de trois façons différentes, puis choisis et corrige la meilleure toi-même."
+    }
+  },
+  "sources": [
+    { "label": "A. Vaswani et al. (2017), « Attention Is All You Need » : l'architecture Transformer à la base des LLM actuels" },
+    { "label": "Les probabilités affichées dans cette leçon sont des illustrations, pas des mesures réelles d'un modèle." }
+  ]
+}

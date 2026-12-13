@@ -1,0 +1,100 @@
+{
+  "id": "stoicisme-2",
+  "pathId": "stoicisme",
+  "order": 2,
+  "title": "Les quatre vertus",
+  "subtitle": "La boussole morale des stoïciens",
+  "minutes": 4,
+  "keywords": ["vertus", "sagesse", "courage", "justice", "tempérance", "Marc Aurèle"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Un empereur qui prenait des notes",
+      "body": "Marc Aurèle a dirigé l'Empire romain de 161 à 180. Le soir, il écrivait pour lui-même des notes en grec, sans intention de les publier. On les connaît aujourd'hui sous le nom de « Pensées pour moi-même ». On y retrouve une boussole très stoïcienne : quatre vertus.",
+      "visual": { "kind": "iconGrid", "columns": 2, "items": [ { "icon": "🦉", "label": "Sagesse" }, { "icon": "🦁", "label": "Courage" }, { "icon": "⚖️", "label": "Justice" }, { "icon": "🌊", "label": "Tempérance" } ] },
+      "a11y": "Quatre vertus en grille : sagesse, courage, justice, tempérance."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "Pour les stoïciens, la vertu est le seul vrai bien",
+      "body": "Argent, réputation, santé : les stoïciens les appellent des « indifférents ». On peut les préférer, mais ils ne rendent pas bon en eux-mêmes : on peut être riche et malheureux, ou célèbre et injuste. Seule la vertu, c'est-à-dire la qualité de notre caractère et de nos choix, est toujours bonne.",
+      "visual": { "kind": "circles", "inner": "Toujours bon : la vertu", "outer": "« Indifférents préférables »", "items": [ { "label": "Sagesse", "inside": true }, { "label": "Courage", "inside": true }, { "label": "Argent", "inside": false }, { "label": "Réputation", "inside": false }, { "label": "Confort", "inside": false } ] },
+      "a11y": "Au centre, la vertu, toujours bonne : sagesse, courage. Autour, les « indifférents préférables » : argent, réputation, confort.",
+      "alt": [
+        { "style": "simple", "text": "Avoir de l'argent ou du succès, c'est agréable. Mais ce qui fait de toi quelqu'un de bien, c'est comment tu te comportes." },
+        { "style": "analogy", "text": "L'argent, c'est comme un outil : un marteau peut construire une maison ou casser une vitre. Ce qui compte, c'est la main qui le tient." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "Les quatre, en une phrase chacune",
+      "body": "Sagesse : savoir distinguer ce qui est vraiment bon, mauvais ou indifférent. Courage : faire ce qui est juste malgré la peur ou l'inconfort. Justice : agir de façon équitable et utile envers les autres. Tempérance : la maîtrise de soi, la juste mesure dans ses désirs.",
+      "visual": { "kind": "stack", "blocks": [ { "label": "Sagesse", "sub": "Bien juger" }, { "label": "Courage", "sub": "Agir malgré la peur" }, { "label": "Justice", "sub": "Être équitable" }, { "label": "Tempérance", "sub": "Se maîtriser" } ] },
+      "a11y": "Quatre blocs : sagesse (bien juger), courage (agir malgré la peur), justice (être équitable), tempérance (se maîtriser).",
+      "alt": [
+        { "style": "example", "text": "Un camarade se fait moquer dans le groupe. Sagesse : comprendre que c'est injuste. Courage : oser le dire. Justice : le défendre. Tempérance : le faire calmement, sans humilier les autres à ton tour." }
+      ]
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "sort",
+        "question": "Quelle vertu est principalement en jeu ?",
+        "categories": [ { "id": "courage", "label": "Courage" }, { "id": "temperance", "label": "Tempérance" } ],
+        "items": [
+          { "label": "Prendre la parole en réunion pour signaler une erreur", "category": "courage" },
+          { "label": "Ne pas commander un 3e dessert", "category": "temperance" },
+          { "label": "Avouer à un ami que tu t'es trompé", "category": "courage" },
+          { "label": "Poser ton téléphone pour te concentrer", "category": "temperance" }
+        ],
+        "explanation": "Le courage, c'est agir malgré la peur ou la gêne. La tempérance, c'est la maîtrise de ses envies."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "Des vertus tournées vers les autres",
+      "body": "Le stoïcisme n'est pas une philosophie du chacun pour soi. Pour les stoïciens, nous faisons partie d'une grande communauté humaine. Marc Aurèle répète que nous sommes faits pour coopérer, comme les mains, les pieds ou les paupières. La justice est donc centrale.",
+      "visual": { "kind": "quote", "text": "Nous sommes nés pour coopérer, comme les pieds, les mains, les paupières.", "author": "Marc Aurèle", "source": "Pensées pour moi-même, II, 1" },
+      "a11y": "Citation de Marc Aurèle : nous sommes nés pour coopérer, comme les pieds, les mains, les paupières."
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Pour un stoïcien, l'argent est…",
+        "options": [
+          "Un mal à fuir absolument",
+          "Le seul vrai bien",
+          "Un « indifférent » : on peut le préférer, mais il ne rend pas bon",
+          "Une vertu"
+        ],
+        "answer": 2,
+        "explanation": "Les stoïciens ne méprisent pas l'argent (Sénèque était très riche), mais il ne fait pas la valeur d'une personne. Seule la vertu est toujours bonne."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Quatre vertus : sagesse, courage, justice, tempérance.",
+        "Argent, réputation, confort : des « indifférents », agréables mais pas essentiels.",
+        "Le stoïcisme est tourné vers les autres, pas seulement vers soi."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Ce soir, comme Marc Aurèle, écris 3 lignes : à quel moment de ta journée as-tu fait preuve d'une des quatre vertus, et à quel moment aurais-tu pu mieux faire ?",
+    "byGoal": {}
+  },
+  "sources": [
+    { "label": "Marc Aurèle, Pensées pour moi-même, II, 1 : texte dans le domaine public, traduction Saviz" },
+    { "label": "Stanford Encyclopedia of Philosophy : Stoicism", "url": "https://plato.stanford.edu/entries/stoicism/" }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "argent-2",
+  "pathId": "argent",
+  "order": 2,
+  "title": "L'inflation, le voleur discret",
+  "subtitle": "Pourquoi 100 € aujourd'hui ne valent pas 100 € demain",
+  "minutes": 4,
+  "keywords": ["inflation", "prix", "pouvoir d'achat", "BCE", "taux réel"],
+  "disclaimer": "Contenu éducatif, pas un conseil financier personnalisé.",
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Ton billet rétrécit",
+      "body": "Un billet de 100 € reste un billet de 100 €. Mais ce qu'il permet d'acheter, lui, change chaque année. Ce phénomène porte un nom : l'inflation.",
+      "visual": { "kind": "shrink", "amount": 100, "rate": 0.02, "years": 10, "interactive": false },
+      "a11y": "Un billet de 100 € rétrécit progressivement pour montrer la perte de pouvoir d'achat."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "C'est quoi, l'inflation ?",
+      "body": "L'inflation, c'est la hausse générale et durable des prix. Quand elle est de 2 % sur un an, un panier de courses qui coûtait 100 € en coûte en moyenne 102 €. Ton argent achète donc un peu moins : c'est la baisse du pouvoir d'achat.",
+      "visual": { "kind": "shrink", "amount": 100, "rate": 0.02, "years": 10, "interactive": true },
+      "a11y": "Visuel interactif : on choisit un taux d'inflation et on voit ce que 100 € permettent encore d'acheter après 10 ans. À 2 %, il reste l'équivalent de 82 €.",
+      "alt": [
+        { "style": "simple", "text": "Les prix montent un peu chaque année. Avec le même argent, tu peux donc acheter un peu moins de choses qu'avant." },
+        { "style": "analogy", "text": "C'est comme une glace au soleil : elle ne disparaît pas d'un coup, mais si tu attends trop, il en reste moins." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "2 %, ça a l'air petit…",
+      "body": "La Banque centrale européenne vise une inflation de 2 % par an à moyen terme, jugée saine pour l'économie. Mais elle se cumule, comme des intérêts composés à l'envers : à 2 % par an, 100 € n'achètent plus que l'équivalent de 82 € après 10 ans, et de 67 € après 20 ans.",
+      "visual": { "kind": "bars", "format": "euro", "bars": [ { "label": "Aujourd'hui", "value": 100, "color": "mint" }, { "label": "Dans 10 ans", "value": 82, "color": "amber" }, { "label": "Dans 20 ans", "value": 67, "color": "coral" } ] },
+      "a11y": "Barres : 100 € aujourd'hui, l'équivalent de 82 € dans 10 ans et de 67 € dans 20 ans, avec 2 % d'inflation par an.",
+      "alt": [
+        { "style": "simple", "text": "Un petit pourcentage chaque année devient gros avec le temps, parce que les hausses s'ajoutent les unes sur les autres." }
+      ]
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "L'inflation est de 3 % sur un an. Ton salaire augmente de 1 %. Que se passe-t-il ?",
+        "options": ["Ton pouvoir d'achat augmente", "Ton pouvoir d'achat baisse", "Rien ne change", "Tes prix baissent"],
+        "answer": 1,
+        "explanation": "Les prix montent plus vite que ton salaire : avec le même travail, tu peux acheter un peu moins qu'avant (environ 2 % de moins)."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "Le taux réel : la seule chose qui compte",
+      "body": "Ton épargne rapporte 1 % ? Si l'inflation est de 3 %, tu perds en réalité environ 2 % de pouvoir d'achat par an. Ce qui compte, c'est le taux réel : le rendement moins l'inflation (approximation). Un compte « qui rapporte » peut donc te faire perdre du pouvoir d'achat.",
+      "visual": { "kind": "balance", "left": { "label": "Intérêts +1 %", "weight": 1 }, "right": { "label": "Inflation 3 %", "weight": 3 } },
+      "a11y": "Une balance penche du côté de l'inflation (3 %) face aux intérêts (1 %) : le taux réel est négatif.",
+      "alt": [
+        { "style": "simple", "text": "Gagner 1 % quand tout coûte 3 % plus cher, c'est comme courir sur un tapis qui recule plus vite que toi." }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "example",
+      "title": "2022 : l'inflation s'emballe",
+      "body": "Après la crise de l'énergie, l'inflation dans la zone euro a dépassé 10 % sur un an en octobre 2022 (10,6 % selon Eurostat). Les prix de l'énergie et de l'alimentation ont fortement augmenté. Puis la BCE a relevé ses taux pour ralentir la hausse des prix.",
+      "visual": { "kind": "bigNumber", "value": 10.6, "suffix": " %", "decimals": 1, "label": "inflation zone euro, octobre 2022" },
+      "a11y": "Le chiffre 10,6 % s'affiche : l'inflation annuelle de la zone euro en octobre 2022."
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "truefalse",
+        "statement": "Laisser une grosse somme dormir pendant des années sur un compte qui ne rapporte rien la protège de l'inflation.",
+        "answer": false,
+        "explanation": "Le montant reste le même, mais ce qu'il permet d'acheter diminue chaque année. C'est pour ça qu'on parle de « voleur discret »."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "quiz",
+      "quiz": {
+        "kind": "order",
+        "question": "Remets dans l'ordre : que vaut 100 € d'aujourd'hui, avec 2 % d'inflation par an ?",
+        "items": ["Aujourd'hui : 100 €", "Dans 10 ans : environ 82 €", "Dans 20 ans : environ 67 €"],
+        "explanation": "Le pouvoir d'achat diminue de plus en plus avec le temps : 100 € → 82 € → 67 €."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "L'inflation = la hausse générale des prix, donc la baisse du pouvoir d'achat.",
+        "La BCE vise 2 % par an à moyen terme.",
+        "Taux réel ≈ rendement − inflation : c'est lui qui compte.",
+        "De l'argent qui dort perd de la valeur avec le temps."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Compare le taux de ton compte d'épargne avec l'inflation actuelle de ton pays (publiée par Statbel en Belgique, l'Insee en France). Ton taux réel est-il positif ou négatif ?",
+    "byGoal": {
+      "career": "La prochaine fois que tu discutes d'un salaire ou d'une augmentation, compare-la au taux d'inflation pour savoir si ton pouvoir d'achat monte vraiment."
+    }
+  },
+  "sources": [
+    { "label": "Banque centrale européenne : la stratégie de politique monétaire (objectif de 2 %)", "url": "https://www.ecb.europa.eu" },
+    { "label": "Eurostat : indice des prix à la consommation harmonisé, zone euro, octobre 2022 (10,6 %)", "url": "https://ec.europa.eu/eurostat" },
+    { "label": "Calculs Saviz : 100 ÷ 1,02^10 ≈ 82 ; 100 ÷ 1,02^20 ≈ 67" }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "id": "negociation-5",
+  "pathId": "negociation",
+  "order": 5,
+  "title": "Positions ou intérêts ?",
+  "subtitle": "Le secret des accords gagnant-gagnant",
+  "minutes": 4,
+  "keywords": [
+    "intérêts",
+    "positions",
+    "gagnant-gagnant",
+    "négociation raisonnée",
+    "Fisher",
+    "Ury"
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "L'histoire de l'orange",
+      "body": "Deux sœurs se disputent la dernière orange. Elles finissent par la couper en deux. La première presse sa moitié pour le jus et jette l'écorce. La seconde râpe l'écorce de sa moitié pour un gâteau et jette la pulpe. Chacune aurait pu avoir 100 % de ce qu'elle voulait.",
+      "visual": {
+        "kind": "iconGrid",
+        "columns": 2,
+        "items": [
+          {
+            "icon": "🧃",
+            "label": "Elle voulait le jus"
+          },
+          {
+            "icon": "🍰",
+            "label": "Elle voulait l'écorce"
+          }
+        ]
+      },
+      "a11y": "Deux sœurs : l'une voulait le jus de l'orange, l'autre l'écorce pour un gâteau."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "La position et l'intérêt",
+      "body": "La position, c'est ce que l'on demande (« je veux l'orange »). L'intérêt, c'est pourquoi on le demande (« je veux faire du jus »). Fisher et Ury, dans leur approche de la négociation raisonnée, proposent de négocier sur les intérêts plutôt que sur les positions. Les positions s'opposent souvent ; les intérêts, beaucoup moins.",
+      "visual": {
+        "kind": "iceberg",
+        "aboveLabel": "Position (ce qu'on dit)",
+        "belowLabel": "Intérêts (pourquoi)",
+        "above": [
+          "« Je veux l'orange »"
+        ],
+        "below": [
+          "Faire du jus",
+          "Faire un gâteau",
+          "Ne pas se sentir lésée"
+        ]
+      },
+      "a11y": "Un iceberg : au-dessus de l'eau, la position « je veux l'orange » ; en dessous, les intérêts cachés : faire du jus, faire un gâteau, ne pas se sentir lésée.",
+      "alt": [
+        {
+          "style": "simple",
+          "text": "Ce que les gens demandent n'est pas toujours ce dont ils ont vraiment besoin. Cherche le « pourquoi » derrière la demande."
+        },
+        {
+          "style": "analogy",
+          "text": "La position, c'est la pointe de l'iceberg qu'on voit. Les intérêts, c'est la grosse partie cachée sous l'eau."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "example",
+      "title": "La fenêtre de la bibliothèque",
+      "body": "Un étudiant veut ouvrir la fenêtre (position), un autre veut la garder fermée (position). Ouvrir à moitié ne satisfait personne. Mais le premier veut de l'air frais (intérêt), le second veut éviter le courant d'air sur ses feuilles (intérêt). Solution : ouvrir la fenêtre d'une pièce voisine.",
+      "visual": {
+        "kind": "flow",
+        "steps": [
+          {
+            "label": "Positions opposées",
+            "icon": "⚔️"
+          },
+          {
+            "label": "On cherche les intérêts",
+            "icon": "🔍"
+          },
+          {
+            "label": "Solution créative",
+            "icon": "💡"
+          }
+        ]
+      },
+      "a11y": "Des positions opposées, puis la recherche des intérêts, puis une solution créative qui satisfait les deux."
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "sort",
+        "question": "Position ou intérêt ?",
+        "categories": [
+          {
+            "id": "position",
+            "label": "Position"
+          },
+          {
+            "id": "interet",
+            "label": "Intérêt"
+          }
+        ],
+        "items": [
+          {
+            "label": "« Je veux 1 000 € par mois »",
+            "category": "position"
+          },
+          {
+            "label": "Pouvoir payer mon loyer sans stress",
+            "category": "interet"
+          },
+          {
+            "label": "« Je refuse de travailler le vendredi »",
+            "category": "position"
+          },
+          {
+            "label": "Avoir du temps pour mes cours",
+            "category": "interet"
+          }
+        ],
+        "explanation": "La position est la demande exprimée. L'intérêt est le besoin qui se cache derrière, et il peut souvent être satisfait de plusieurs façons."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "La question magique : « Pourquoi ? »",
+      "body": "Pour trouver les intérêts, demande avec curiosité : « Qu'est-ce qui est important pour toi là-dedans ? », « Qu'est-ce qui t'inquiète ? » Puis partage aussi les tiens. Une fois les intérêts sur la table, cherchez ensemble plusieurs options avant de décider.",
+      "visual": {
+        "kind": "stack",
+        "blocks": [
+          {
+            "label": "Comprendre ses intérêts"
+          },
+          {
+            "label": "Partager les miens"
+          },
+          {
+            "label": "Imaginer plusieurs options"
+          },
+          {
+            "label": "Choisir ensemble"
+          }
+        ]
+      },
+      "a11y": "Quatre étapes : comprendre ses intérêts, partager les miens, imaginer plusieurs options, choisir ensemble.",
+      "alt": [
+        {
+          "style": "example",
+          "text": "Ton employeur refuse une augmentation (position). Pourquoi ? Budget bloqué jusqu'en janvier (intérêt). Option : une augmentation actée dès janvier, plus une formation payée maintenant."
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "truefalse",
+        "statement": "Dans l'histoire de l'orange, couper le fruit en deux était la meilleure solution possible.",
+        "answer": false,
+        "explanation": "En connaissant leurs intérêts (jus et écorce), elles auraient pu avoir chacune 100 % de ce qu'elles voulaient au lieu de 50 %."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Position = ce qu'on demande. Intérêt = pourquoi on le demande.",
+        "Négocie sur les intérêts : ils sont souvent compatibles.",
+        "Demande « pourquoi », puis imaginez plusieurs options ensemble."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Pense à un désaccord en cours (coloc, famille, projet). Écris la position de chacun, puis devine l'intérêt qui se cache derrière. Une solution qui satisfait les deux intérêts apparaît-elle ?",
+    "byGoal": {
+      "career": "Lors de ta prochaine négociation de stage ou de job, demande : « Qu'est-ce qui serait idéal pour vous dans ce recrutement ? » avant de parler de tes conditions."
+    }
+  },
+  "sources": [
+    {
+      "label": "R. Fisher et W. Ury (1981), Getting to Yes : la distinction entre positions et intérêts (l'histoire de l'orange est une parabole classique des cours de négociation)"
+    },
+    {
+      "label": "Mary Parker Follett (années 1920) : l'exemple classique de la fenêtre de la bibliothèque, repris par Fisher et Ury"
+    },
+    {
+      "label": "Program on Negotiation, Harvard Law School",
+      "url": "https://www.pon.harvard.edu"
+    }
+  ]
+}

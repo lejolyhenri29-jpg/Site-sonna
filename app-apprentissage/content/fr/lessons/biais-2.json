@@ -1,0 +1,104 @@
+{
+  "id": "biais-2",
+  "pathId": "biais",
+  "order": 2,
+  "title": "L'effet d'ancrage",
+  "subtitle": "Le premier chiffre que tu vois te colle à la peau",
+  "minutes": 4,
+  "keywords": ["ancrage", "prix", "soldes", "Kahneman", "Tversky", "estimation"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "« Avant 199 €, maintenant 99 € »",
+      "body": "Ce prix barré te donne l'impression de faire une affaire. Mais vaut-il vraiment 99 € ? Le premier chiffre que tu as vu, 199 €, a déjà influencé ton jugement. Bienvenue dans l'effet d'ancrage.",
+      "visual": { "kind": "range", "min": 0, "max": 250, "unit": "€", "ranges": [], "markers": [ { "label": "Prix barré", "value": 199 }, { "label": "Prix soldé", "value": 99 } ] },
+      "a11y": "Sur une ligne de prix, un repère à 199 € (prix barré) et un autre à 99 € (prix soldé)."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "Une ancre dans ton cerveau",
+      "body": "L'effet d'ancrage, c'est notre tendance à nous appuyer trop fortement sur la première information reçue (l'« ancre ») pour faire une estimation. On ajuste ensuite à partir de cette ancre, mais pas assez. Même une ancre absurde ou tirée au hasard peut fonctionner.",
+      "visual": { "kind": "range", "min": 0, "max": 100, "unit": "%", "ranges": [], "markers": [ { "label": "Ancre", "value": 65 }, { "label": "Estimation", "value": 45 } ] },
+      "a11y": "Une ancre est placée sur une ligne ; l'estimation part de l'ancre et s'en éloigne un peu, mais reste attirée par elle.",
+      "alt": [
+        { "style": "simple", "text": "Le premier nombre que tu entends reste dans ta tête. Ensuite, tes estimations restent proches de lui, même s'il n'a aucun rapport." },
+        { "style": "analogy", "text": "Comme un bateau ancré : il peut bouger un peu avec les vagues, mais il reste attaché au même point." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "example",
+      "title": "La roue truquée",
+      "body": "En 1974, les chercheurs Amos Tversky et Daniel Kahneman font tourner devant des participants une roue qui s'arrête soit sur 10, soit sur 65. Puis ils demandent : « Quel pourcentage des pays de l'ONU sont africains ? » Chez ceux qui avaient vu 10, l'estimation médiane était de 25 %. Chez ceux qui avaient vu 65 : 45 %. Un nombre tiré au hasard a déplacé les réponses de 20 points.",
+      "visual": { "kind": "bars", "format": "percent", "bars": [ { "label": "Roue sur 10", "value": 25, "color": "blue" }, { "label": "Roue sur 65", "value": 45, "color": "violet" } ] },
+      "a11y": "Deux barres : estimation de 25 % après avoir vu le nombre 10, estimation de 45 % après avoir vu 65."
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Dans l'expérience de la roue, pourquoi le résultat est-il si surprenant ?",
+        "options": [
+          "Parce que les participants connaissaient la bonne réponse",
+          "Parce que la roue n'avait aucun lien avec la question",
+          "Parce que la roue était cachée",
+          "Parce que personne n'a répondu"
+        ],
+        "answer": 1,
+        "explanation": "Le nombre de la roue était sans rapport avec l'ONU. Il a pourtant influencé les estimations : c'est toute la force de l'ancrage."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "Où se cachent les ancres",
+      "body": "Les prix barrés. Le menu où un plat très cher rend les autres « raisonnables ». La première offre dans une négociation. Le prix demandé pour un appartement. Une note annoncée avant une correction. Une fois qu'on les connaît, on les voit partout.",
+      "visual": { "kind": "iconGrid", "columns": 3, "items": [ { "icon": "🏷️", "label": "Prix barrés" }, { "icon": "🍽️", "label": "Plat très cher sur la carte" }, { "icon": "🤝", "label": "Première offre" }, { "icon": "🏠", "label": "Prix demandé" }, { "icon": "📊", "label": "Chiffre annoncé" }, { "icon": "⭐", "label": "Note de départ" } ] },
+      "a11y": "Six exemples d'ancres : prix barrés, plat très cher sur la carte, première offre, prix demandé, chiffre annoncé, note de départ.",
+      "alt": [
+        { "style": "example", "text": "Quand un vendeur te montre d'abord un téléphone à 1 300 €, celui à 800 € te semble soudain bon marché. Sans le premier, tu l'aurais peut-être trouvé cher." }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "concept",
+      "title": "Se libérer de l'ancre",
+      "body": "Avant de regarder le prix proposé, fixe ta propre estimation : « Combien ça vaut pour moi ? » Compare avec plusieurs sources indépendantes. Et pose-toi la question inverse : « Si on m'avait d'abord annoncé un prix très bas, est-ce que je trouverais ce prix bon ? »",
+      "visual": { "kind": "stack", "blocks": [ { "label": "Fixer mon estimation avant de voir le prix" }, { "label": "Comparer plusieurs sources" }, { "label": "Imaginer l'ancre inverse" } ] },
+      "a11y": "Trois réflexes : fixer sa propre estimation d'abord, comparer plusieurs sources, imaginer l'ancre inverse."
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "truefalse",
+        "statement": "Si on sait qu'un chiffre est tiré au hasard, il ne peut pas nous influencer.",
+        "answer": false,
+        "explanation": "Dans l'expérience de la roue, les participants voyaient la roue tourner devant eux, et l'ancre a quand même influencé leurs réponses."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Le premier chiffre vu sert d'ancre à nos estimations.",
+        "Même une ancre absurde ou aléatoire fonctionne.",
+        "Antidote : faire sa propre estimation avant de voir le chiffre."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Lors de ton prochain achat, cache le prix « avant » et demande-toi : est-ce que je paierais ce prix-là si je n'avais jamais vu l'autre ?",
+    "byGoal": {
+      "career": "Avant un entretien d'embauche, renseigne-toi sur les salaires du poste et fixe ton chiffre à l'avance, pour ne pas te laisser ancrer par le premier chiffre de l'employeur."
+    }
+  },
+  "sources": [
+    { "label": "A. Tversky et D. Kahneman (1974), « Judgment under Uncertainty: Heuristics and Biases », Science, 185(4157)" },
+    { "label": "Simply Psychology : Anchoring bias", "url": "https://www.simplypsychology.org/what-is-the-anchoring-bias.html" }
+  ]
+}

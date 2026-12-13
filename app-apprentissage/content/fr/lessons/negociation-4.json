@@ -1,0 +1,101 @@
+{
+  "id": "negociation-4",
+  "pathId": "negociation",
+  "order": 4,
+  "title": "L'écoute active",
+  "subtitle": "Celui qui écoute le mieux mène la discussion",
+  "minutes": 4,
+  "keywords": ["écoute active", "reformulation", "questions ouvertes", "Carl Rogers", "communication"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Préparer sa réponse au lieu d'écouter",
+      "body": "Dans une discussion tendue, on passe souvent le temps où l'autre parle à préparer notre réponse. Résultat : on rate les informations les plus précieuses, comme ses vraies motivations, ses contraintes ou ses craintes. En négociation, ces informations valent de l'or.",
+      "visual": { "kind": "iconGrid", "columns": 2, "items": [ { "icon": "🗣️", "label": "Parler pour gagner" }, { "icon": "👂", "label": "Écouter pour comprendre" } ] },
+      "a11y": "Deux attitudes : parler pour gagner, ou écouter pour comprendre."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "Écouter activement",
+      "body": "Le psychologue Carl Rogers et Richard Farson ont décrit l'« écoute active » en 1957. L'idée : écouter pour comprendre le point de vue de l'autre, et le lui montrer. On ne se contente pas de se taire : on montre qu'on a compris, sans juger tout de suite.",
+      "visual": { "kind": "flow", "steps": [ { "label": "Écouter sans interrompre", "icon": "👂" }, { "label": "Reformuler", "icon": "🔁" }, { "label": "Vérifier", "icon": "✅" } ] },
+      "a11y": "Trois étapes de l'écoute active : écouter sans interrompre, reformuler, vérifier qu'on a bien compris.",
+      "alt": [
+        { "style": "simple", "text": "Écouter activement, c'est écouter pour comprendre, pas pour répondre, puis montrer à l'autre que tu as compris." },
+        { "style": "analogy", "text": "C'est comme un miroir : tu renvoies à l'autre ce qu'il a dit, et il se sent compris." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "La reformulation",
+      "body": "Reformuler, c'est redire avec tes mots ce que l'autre vient d'exprimer : « Si je comprends bien, ce qui t'inquiète, c'est le délai, pas le prix ? » Ça montre que tu écoutes, ça évite les malentendus, et ça pousse souvent l'autre à préciser sa pensée.",
+      "visual": { "kind": "stack", "blocks": [ { "label": "« Si je comprends bien… »" }, { "label": "« Ce qui compte pour toi, c'est… »" }, { "label": "« C'est bien ça ? »" } ] },
+      "a11y": "Trois formules de reformulation : si je comprends bien, ce qui compte pour toi c'est, c'est bien ça ?",
+      "alt": [
+        { "style": "example", "text": "Ton coloc : « J'en ai marre, c'est toujours le bazar. » Toi : « Tu as l'impression que tu ranges plus que les autres, c'est ça ? » Vous parlez enfin du vrai problème." }
+      ]
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Un client dit : « Votre offre est trop chère. » Quelle réponse relève de l'écoute active ?",
+        "options": [
+          "« Non, c'est le prix du marché. »",
+          "« Je peux baisser de 10 %. »",
+          "« Trop chère par rapport à quoi ? Qu'est-ce qui compte le plus pour vous dans ce projet ? »",
+          "« Dans ce cas, tant pis. »"
+        ],
+        "answer": 2,
+        "explanation": "Les questions ouvertes aident à comprendre ce qu'il y a derrière l'objection : un budget limité, une comparaison avec un concurrent, un doute sur la valeur…"
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "Les questions ouvertes",
+      "body": "Une question fermée appelle « oui » ou « non ». Une question ouverte (« comment… ? », « qu'est-ce qui… ? », « en quoi… ? ») invite l'autre à développer. C'est en le laissant parler que tu découvres ce qu'il veut vraiment, et donc les solutions possibles.",
+      "visual": { "kind": "checklist", "items": [ { "text": "« Tu es d'accord ? » → fermée", "tone": "neutral" }, { "text": "« Qu'est-ce qui te ferait dire oui ? » → ouverte", "tone": "good" }, { "text": "« Comment tu vois les choses ? » → ouverte", "tone": "good" } ] },
+      "a11y": "Exemples : « Tu es d'accord ? » est une question fermée ; « Qu'est-ce qui te ferait dire oui ? » et « Comment tu vois les choses ? » sont ouvertes."
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "sort",
+        "question": "Question ouverte ou fermée ?",
+        "categories": [ { "id": "ouverte", "label": "Ouverte" }, { "id": "fermee", "label": "Fermée" } ],
+        "items": [
+          { "label": "« Qu'est-ce qui est le plus important pour vous ? »", "category": "ouverte" },
+          { "label": "« Le prix vous convient ? »", "category": "fermee" },
+          { "label": "« Comment avez-vous choisi ce budget ? »", "category": "ouverte" },
+          { "label": "« Vous signez aujourd'hui ? »", "category": "fermee" }
+        ],
+        "explanation": "Les questions qui commencent par « qu'est-ce que », « comment », « en quoi » ouvrent la discussion. Celles qui appellent oui ou non la ferment."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Écoute pour comprendre, pas pour répondre.",
+        "Reformule pour montrer que tu as compris et éviter les malentendus.",
+        "Pose des questions ouvertes pour découvrir les vrais besoins."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Dans ta prochaine conversation, reformule au moins une fois ce que l'autre vient de dire avant de donner ton avis. Observe sa réaction.",
+    "byGoal": {
+      "career": "Lors de ton prochain échange avec un prof, un manager ou un client, pose au moins deux questions ouvertes avant de proposer quoi que ce soit."
+    }
+  },
+  "sources": [
+    { "label": "C. R. Rogers et R. E. Farson (1957), Active Listening, Industrial Relations Center, University of Chicago" }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "productivite-3",
+  "pathId": "productivite",
+  "order": 3,
+  "title": "Urgent ou important ?",
+  "subtitle": "La matrice d'Eisenhower",
+  "minutes": 4,
+  "keywords": ["priorités", "Eisenhower", "urgent", "important", "organisation", "to-do list"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Occupé toute la journée, rien d'important fait",
+      "body": "Répondre aux messages, aux notifications, aux petites demandes… La journée passe, on a été occupé en permanence, et pourtant le dossier important n'a pas avancé d'une ligne. Ce piège a été très bien résumé par un président américain.",
+      "visual": { "kind": "iconGrid", "columns": 3, "items": [ { "icon": "📩", "label": "Messages" }, { "icon": "🔔", "label": "Notifications" }, { "icon": "📁", "label": "Le vrai projet ?" } ] },
+      "a11y": "Messages, notifications… et le vrai projet qui n'avance pas."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "Deux questions différentes",
+      "body": "En 1954, Dwight Eisenhower cite dans un discours un ancien président d'université : « J'ai deux sortes de problèmes, les urgents et les importants. Les urgents ne sont pas importants, et les importants ne sont jamais urgents. » Urgent = demande une réaction rapide. Important = contribue à tes objectifs à long terme. Ce n'est pas la même chose.",
+      "visual": { "kind": "matrix", "xLabel": "Urgent →", "yLabel": "Important →", "quadrants": ["Important, pas urgent", "Important et urgent", "Ni l'un ni l'autre", "Urgent, pas important"] },
+      "a11y": "Une matrice à quatre cases selon deux axes, urgent et important : important et urgent, important pas urgent, urgent pas important, ni l'un ni l'autre.",
+      "alt": [
+        { "style": "simple", "text": "Urgent, c'est ce qui crie fort. Important, c'est ce qui compte vraiment. Souvent, ce qui crie le plus fort n'est pas ce qui compte le plus." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "Que faire de chaque case ?",
+      "body": "Important et urgent : fais-le maintenant (un rendu pour ce soir). Important, pas urgent : planifie-le (réviser, faire du sport, préparer son CV). Urgent, pas important : délègue ou réduis (beaucoup de messages et de demandes). Ni l'un ni l'autre : supprime (le scroll sans fin).",
+      "visual": { "kind": "matrix", "xLabel": "Urgent →", "yLabel": "Important →", "quadrants": ["📅 Planifier", "⚡ Faire maintenant", "🗑️ Supprimer", "🤝 Déléguer ou réduire"] },
+      "a11y": "La même matrice avec les actions : faire maintenant, planifier, déléguer ou réduire, supprimer.",
+      "alt": [
+        { "style": "example", "text": "Ton projet de fin d'année est à rendre dans 2 mois : important mais pas urgent. Si tu ne le planifies pas, il deviendra urgent… au pire moment." }
+      ]
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "sort",
+        "question": "Planifier ou supprimer ?",
+        "categories": [ { "id": "planifier", "label": "📅 Planifier" }, { "id": "supprimer", "label": "🗑️ Supprimer" } ],
+        "items": [
+          { "label": "Préparer un examen dans 3 semaines", "category": "planifier" },
+          { "label": "Scroller sans but pendant une heure", "category": "supprimer" },
+          { "label": "Commencer à faire du sport", "category": "planifier" },
+          { "label": "Regarder les stories de comptes qui ne t'intéressent plus", "category": "supprimer" }
+        ],
+        "explanation": "Ce qui est important mais pas urgent se planifie, sinon ça n'arrive jamais. Ce qui n'est ni urgent ni important peut disparaître."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "La case qui change une vie",
+      "body": "La case « important, pas urgent » contient les choses qui transforment une vie : apprendre, sa santé, ses relations, ses projets. Comme rien ne presse, on les repousse sans fin. Astuce : réserve-leur un créneau fixe dans ton agenda, comme un rendez-vous que tu ne peux pas annuler.",
+      "visual": { "kind": "iconGrid", "columns": 4, "items": [ { "icon": "📚", "label": "Apprendre" }, { "icon": "🏃", "label": "Santé" }, { "icon": "❤️", "label": "Relations" }, { "icon": "🚀", "label": "Projets" } ] },
+      "a11y": "Les grandes choses importantes mais pas urgentes : apprendre, la santé, les relations, les projets."
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Un ami t'écrit pour un service sans importance, à faire dans l'heure. Dans quelle case ?",
+        "options": ["Important et urgent", "Important, pas urgent", "Urgent, pas important", "Ni urgent ni important"],
+        "answer": 2,
+        "explanation": "C'est pressé, mais ça ne contribue pas à tes objectifs. Tu peux aider plus tard, proposer une alternative ou dire non gentiment."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Urgent ≠ important.",
+        "Faire, planifier, déléguer ou réduire, supprimer.",
+        "Protège un créneau fixe pour l'important non urgent."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Prends ta liste de tâches de demain et place chaque tâche dans une des 4 cases. Bloque un créneau pour une tâche « importante, pas urgente ».",
+    "byGoal": {
+      "career": "Identifie une action importante mais pas urgente pour ta carrière (CV, LinkedIn, contact à relancer) et bloque 30 minutes cette semaine pour la faire."
+    }
+  },
+  "sources": [
+    { "label": "Discours de Dwight D. Eisenhower, Evanston (Illinois), 19 août 1954" },
+    { "label": "Eisenhower Presidential Library", "url": "https://www.eisenhowerlibrary.gov" }
+  ]
+}

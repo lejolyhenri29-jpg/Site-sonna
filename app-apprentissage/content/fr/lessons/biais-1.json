@@ -1,0 +1,108 @@
+{
+  "id": "biais-1",
+  "pathId": "biais",
+  "order": 1,
+  "title": "Le biais de confirmation",
+  "subtitle": "Pourquoi on ne voit que ce qui nous donne raison",
+  "minutes": 4,
+  "keywords": ["biais de confirmation", "croyances", "réseaux sociaux", "Wason", "esprit critique"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Un petit test",
+      "body": "Je pense à une règle. La suite 2-4-6 la respecte. Quelle suite proposerais-tu pour deviner ma règle ? La plupart des gens testent 8-10-12, puis 20-22-24… et se trompent. On verra pourquoi.",
+      "visual": { "kind": "iconGrid", "columns": 4, "items": [ { "icon": "2", "label": "" }, { "icon": "4", "label": "" }, { "icon": "6", "label": "" }, { "icon": "?", "label": "La règle ?" } ] },
+      "a11y": "La suite 2, 4, 6 s'affiche avec la question : quelle est la règle ?"
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "Chercher à avoir raison",
+      "body": "Le biais de confirmation, c'est la tendance à chercher, remarquer et retenir les informations qui confirment ce qu'on pense déjà, et à ignorer celles qui le contredisent. Ce n'est pas de la mauvaise foi : c'est un raccourci automatique du cerveau.",
+      "visual": { "kind": "filter", "kept": "Ce qui me donne raison", "rejected": "Ce qui me contredit" },
+      "a11y": "Des points de deux couleurs tombent vers un filtre : seuls ceux qui confirment l'opinion passent, les autres sont écartés.",
+      "alt": [
+        { "style": "simple", "text": "Ton cerveau aime avoir raison. Alors il remarque surtout les preuves qui l'arrangent, et oublie les autres." },
+        { "style": "analogy", "text": "C'est comme porter des lunettes teintées en rose et conclure que le monde entier est rose." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "example",
+      "title": "La solution du test 2-4-6",
+      "body": "La règle était simplement : « trois nombres croissants ». En 1960, le psychologue Peter Wason a montré que la plupart des participants ne testaient que des suites qui confirmaient leur idée (« +2 à chaque fois »). Pour trouver la vraie règle, il fallait tester des suites qui pouvaient la contredire, comme 1-2-3 ou 6-4-2.",
+      "visual": { "kind": "checklist", "items": [ { "text": "8-10-12 → oui (confirme mon idée)", "tone": "neutral" }, { "text": "1-2-3 → oui ! Mon idée « +2 » est fausse", "tone": "good" }, { "text": "6-4-2 → non : la règle demande un ordre croissant", "tone": "good" } ] },
+      "a11y": "Trois essais : 8-10-12 confirme, 1-2-3 révèle que l'idée « plus 2 » est fausse, 6-4-2 montre que l'ordre croissant compte."
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Tu penses qu'un nouveau restaurant est mauvais. Quel comportement montre le biais de confirmation ?",
+        "options": [
+          "Lire autant d'avis positifs que négatifs",
+          "Ne lire que les avis à une étoile",
+          "Y aller pour te faire ton propre avis",
+          "Demander l'avis de quelqu'un qui l'a adoré"
+        ],
+        "answer": 1,
+        "explanation": "Ne chercher que les avis négatifs, c'est sélectionner les informations qui confirment ce que tu crois déjà."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "L'algorithme en rajoute une couche",
+      "body": "Sur les réseaux sociaux, tu vois surtout des contenus proches de ceux avec lesquels tu as déjà interagi. Résultat : ton fil peut renforcer ce que tu penses déjà. Ton biais de confirmation et la logique de recommandation se renforcent l'un l'autre.",
+      "visual": { "kind": "flow", "loop": true, "steps": [ { "label": "Tu likes ce qui te donne raison", "icon": "❤️" }, { "label": "L'algorithme t'en montre plus", "icon": "📲" }, { "label": "Tu te sens encore plus sûr", "icon": "😌" } ] },
+      "a11y": "Un cycle : tu aimes les contenus qui te donnent raison, l'algorithme t'en montre davantage, et ta certitude augmente.",
+      "alt": [
+        { "style": "simple", "text": "Plus tu regardes un type de vidéos, plus on t'en propose. Tu finis par croire que tout le monde pense comme toi." }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "concept",
+      "title": "L'antidote : chercher à se contredire",
+      "body": "Trois réflexes simples. 1. Te demander : « Qu'est-ce qui me ferait changer d'avis ? » 2. Lire la meilleure version de l'argument opposé, pas la plus caricaturale. 3. Remarquer quand une info te fait plaisir : c'est le moment d'être encore plus prudent.",
+      "visual": { "kind": "stack", "blocks": [ { "label": "Qu'est-ce qui me ferait changer d'avis ?" }, { "label": "La meilleure version de l'avis opposé" }, { "label": "Plus une info me plaît, plus je vérifie" } ] },
+      "a11y": "Trois réflexes empilés : se demander ce qui ferait changer d'avis, lire le meilleur argument opposé, vérifier davantage les infos qui plaisent.",
+      "alt": [
+        { "style": "analogy", "text": "Fais comme un bon détective : il ne cherche pas seulement les indices qui accusent son suspect préféré, il cherche aussi ceux qui pourraient l'innocenter." }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "truefalse",
+        "statement": "Les personnes intelligentes ou diplômées échappent au biais de confirmation.",
+        "answer": false,
+        "explanation": "Ce biais touche tout le monde. Être doué pour argumenter peut même aider à trouver de « bonnes » raisons de garder son avis."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "On cherche naturellement ce qui nous donne raison.",
+        "Les algorithmes peuvent renforcer ce biais.",
+        "Antidote : chercher activement ce qui pourrait nous contredire."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Choisis une opinion à laquelle tu tiens et cherche le meilleur argument contre elle. Pas pour changer d'avis : juste pour le comprendre.",
+    "byGoal": {
+      "money": "Avant ton prochain achat important, cherche volontairement trois avis négatifs sur le produit que tu veux déjà acheter.",
+      "career": "Pour ton prochain projet de groupe, demande à quelqu'un de jouer l'avocat du diable sur ta meilleure idée."
+    }
+  },
+  "sources": [
+    { "label": "P. C. Wason (1960), « On the failure to eliminate hypotheses in a conceptual task », Quarterly Journal of Experimental Psychology" },
+    { "label": "R. S. Nickerson (1998), « Confirmation bias: A ubiquitous phenomenon in many guises », Review of General Psychology" }
+  ]
+}

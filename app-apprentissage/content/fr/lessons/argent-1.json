@@ -1,0 +1,118 @@
+{
+  "id": "argent-1",
+  "pathId": "argent",
+  "order": 1,
+  "title": "Les intérêts composés",
+  "subtitle": "Pourquoi le temps vaut plus que le montant",
+  "minutes": 4,
+  "keywords": ["épargne", "intérêts", "règle de 72", "investir", "temps"],
+  "disclaimer": "Contenu éducatif, pas un conseil financier personnalisé. Les placements peuvent perdre de la valeur.",
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Deux amies, un même effort",
+      "body": "Léa et Inès mettent chacune 100 € de côté par mois. Léa commence à 20 ans, Inès à 30. À 60 ans, Léa a presque deux fois plus d'argent qu'Inès. Pourtant, elle n'a versé que 12 000 € de plus. Comment c'est possible ?",
+      "visual": { "kind": "bigNumber", "value": 2, "prefix": "×", "decimals": 0, "label": "presque deux fois plus pour Léa" },
+      "a11y": "Le chiffre « fois deux » s'affiche en grand."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "Des intérêts sur les intérêts",
+      "body": "Tu places 1 000 € à 5 % par an. Après un an, tu as 1 050 €. La deuxième année, les 5 % s'appliquent sur 1 050 €, pas sur 1 000 € : tu gagnes 52,50 € au lieu de 50 €. Chaque année, la base grossit, donc les gains aussi. Fais glisser le curseur pour voir l'effet du temps.",
+      "visual": { "kind": "compound", "monthly": 100, "rate": 0.05, "years": 10, "maxYears": 40, "interactive": true },
+      "a11y": "Graphique interactif : l'épargne cumulée de 100 € par mois à 5 % par an. Une zone montre l'argent versé, l'autre les intérêts gagnés. Plus les années passent, plus la part des intérêts devient grande.",
+      "alt": [
+        { "style": "simple", "text": "Imagine une boule de neige qui roule. Au début elle est petite et ramasse peu de neige. Plus elle grossit, plus elle en ramasse à chaque tour. Ton argent fait pareil : les intérêts produisent eux-mêmes des intérêts." },
+        { "style": "analogy", "text": "C'est comme un arbre fruitier : tu replantes les graines de chaque récolte. Au bout de quelques années, tu n'as plus un arbre mais un verger, sans avoir acheté de nouveaux arbres." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "Simple ou composé : l'écart se creuse",
+      "body": "Avec des intérêts simples, tu gagnes toujours 5 % de la somme de départ. Avec des intérêts composés, tu gagnes 5 % de tout ce que tu as déjà. Sur 30 ans, 1 000 € deviennent 2 500 € dans le premier cas… et environ 4 322 € dans le second.",
+      "visual": { "kind": "bars", "format": "euro", "bars": [ { "label": "Départ", "value": 1000, "color": "muted" }, { "label": "Intérêts simples (30 ans)", "value": 2500, "color": "blue" }, { "label": "Intérêts composés (30 ans)", "value": 4322, "color": "mint" } ] },
+      "a11y": "Trois barres : 1 000 € au départ, 2 500 € avec des intérêts simples, 4 322 € avec des intérêts composés après 30 ans à 5 % par an.",
+      "alt": [
+        { "style": "simple", "text": "Intérêts simples : on te paie toujours sur ta première mise. Intérêts composés : on te paie sur tout ce que tu as accumulé. Le deuxième gagne de plus en plus vite." }
+      ]
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Tu places 1 000 € à 10 % par an, avec intérêts composés. Combien as-tu après 2 ans ?",
+        "options": ["1 100 €", "1 200 €", "1 210 €", "2 000 €"],
+        "answer": 2,
+        "explanation": "Année 1 : 1 000 € + 10 % = 1 100 €. Année 2 : 1 100 € + 10 % = 1 210 €. Les 10 € en plus, ce sont les intérêts gagnés sur les intérêts."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "La règle de 72",
+      "body": "Une astuce de calcul mental : divise 72 par le taux annuel pour savoir en combien d'années ton argent double à peu près. À 6 % par an, 72 ÷ 6 = 12 ans (le calcul exact donne 11,9 ans). À 2 %, il faut environ 36 ans.",
+      "visual": { "kind": "bigNumber", "value": 12, "suffix": " ans", "decimals": 0, "label": "pour doubler à 6 % par an" },
+      "a11y": "Le nombre 12 ans s'affiche : c'est le temps pour doubler son argent à 6 % par an.",
+      "alt": [
+        { "style": "simple", "text": "72 divisé par le pourcentage = nombre d'années pour doubler. C'est approximatif, mais très proche du vrai résultat pour des taux entre 2 et 10 %." }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "example",
+      "title": "Retour sur Léa et Inès",
+      "body": "Hypothèse : 100 € par mois, 5 % par an, jusqu'à 60 ans. Léa (40 ans d'épargne) arrive à environ 152 600 €, dont 48 000 € versés. Inès (30 ans) arrive à environ 83 200 €, dont 36 000 € versés. Les 10 années d'avance de Léa ont « travaillé » le plus longtemps.",
+      "visual": { "kind": "bars", "format": "euro", "bars": [ { "label": "Léa, dès 20 ans", "value": 152602, "color": "mint" }, { "label": "Inès, dès 30 ans", "value": 83226, "color": "blue" } ] },
+      "a11y": "Deux barres : environ 152 600 € pour Léa qui commence à 20 ans, environ 83 200 € pour Inès qui commence à 30 ans.",
+      "alt": [
+        { "style": "example", "text": "Même 20 € par mois, commencés tôt, comptent. À 5 % par an, 20 € par mois pendant 10 ans donnent environ 3 100 €, dont 2 400 € versés." }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "truefalse",
+        "statement": "D'après la règle de 72, à 8 % par an, ton argent double en environ 9 ans.",
+        "answer": true,
+        "explanation": "72 ÷ 8 = 9. Le calcul exact donne 9,006 ans : la règle est très précise ici."
+      }
+    },
+    {
+      "id": "q3",
+      "type": "quiz",
+      "quiz": {
+        "kind": "truefalse",
+        "statement": "Les intérêts composés jouent aussi contre toi quand tu as une dette.",
+        "answer": true,
+        "explanation": "Oui : sur un crédit à la consommation ou un découvert, les intérêts non remboursés s'ajoutent à la dette et produisent à leur tour des intérêts."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Les intérêts composés = des intérêts sur les intérêts.",
+        "Le temps compte souvent plus que le montant : commencer tôt, même petit.",
+        "Règle de 72 : 72 ÷ taux = années pour doubler.",
+        "Ça marche aussi à l'envers avec les dettes."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Regarde le taux de ton compte d'épargne et calcule avec la règle de 72 en combien d'années ton argent doublerait.",
+    "byGoal": {
+      "career": "Calcule ce que deviendraient 50 € par mois mis de côté dès ton premier salaire, avec la règle de 72.",
+      "money": "Regarde le taux de ton compte d'épargne et calcule avec la règle de 72 en combien d'années ton argent doublerait. Compare avec le taux d'inflation actuel."
+    }
+  },
+  "sources": [
+    { "label": "Wikifin (FSMA, Belgique) : éducation financière", "url": "https://www.wikifin.be/fr" },
+    { "label": "Calculs Saviz : formule de la valeur future d'une épargne mensuelle, capitalisation mensuelle à 5 % par an" }
+  ]
+}
