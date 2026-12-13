@@ -1,0 +1,30 @@
+# Vérifie l'app Saviz à chaque push : contenu, typage, lint et tests.
+name: App Saviz
+
+on:
+  push:
+    paths: ['app-apprentissage/**', '.github/workflows/app-apprentissage.yml']
+  pull_request:
+    paths: ['app-apprentissage/**', '.github/workflows/app-apprentissage.yml']
+
+defaults:
+  run:
+    working-directory: app-apprentissage
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: app-apprentissage/package-lock.json
+      - run: npm ci
+      - run: npm run check
+      - name: Build web (fumée)
+        run: npx expo export --platform web
+        env:
+          EXPO_OFFLINE: '1'
