@@ -1,0 +1,97 @@
+{
+  "id": "stoicisme-1",
+  "pathId": "stoicisme",
+  "order": 1,
+  "title": "Ce qui dépend de toi",
+  "subtitle": "La distinction qui change tout",
+  "minutes": 4,
+  "keywords": ["stoïcisme", "Épictète", "contrôle", "dichotomie du contrôle", "sérénité"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Un esclave devenu philosophe",
+      "body": "Épictète est né esclave vers l'an 50, dans l'actuelle Turquie. Affranchi, il devient l'un des plus grands professeurs de philosophie de Rome. Son enseignement commence par une idée très simple, notée par son élève Arrien dans le « Manuel ».",
+      "visual": { "kind": "quote", "text": "Parmi les choses, les unes dépendent de nous, les autres n'en dépendent pas.", "author": "Épictète", "source": "Manuel, 1" },
+      "a11y": "Citation d'Épictète : parmi les choses, les unes dépendent de nous, les autres n'en dépendent pas."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "Deux cercles",
+      "body": "Ce qui dépend de toi : tes jugements, tes intentions, tes efforts, tes choix d'action. Ce qui ne dépend pas de toi : la météo, l'avis des autres, le passé, le résultat final d'un examen ou d'un match. Les stoïciens proposent de concentrer ton énergie sur le premier cercle.",
+      "visual": { "kind": "circles", "inner": "Dépend de moi", "outer": "Ne dépend pas de moi", "items": [ { "label": "Mes efforts", "inside": true }, { "label": "Mes réactions", "inside": true }, { "label": "Mes choix", "inside": true }, { "label": "La météo", "inside": false }, { "label": "L'avis des autres", "inside": false }, { "label": "Le passé", "inside": false } ] },
+      "a11y": "Deux cercles. Au centre, ce qui dépend de moi : mes efforts, mes réactions, mes choix. Autour, ce qui n'en dépend pas : la météo, l'avis des autres, le passé.",
+      "alt": [
+        { "style": "simple", "text": "Il y a des choses que tu peux changer, et d'autres non. S'inquiéter des secondes ne sert à rien : mets ton énergie dans les premières." },
+        { "style": "analogy", "text": "Un archer contrôle son entraînement, sa visée et le moment où il lâche la flèche. Le coup de vent qui la dévie, lui, ne dépend pas de lui." }
+      ]
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "sort",
+        "question": "Classe chaque élément.",
+        "categories": [ { "id": "moi", "label": "Dépend de moi" }, { "id": "pasmoi", "label": "Ne dépend pas de moi" } ],
+        "items": [
+          { "label": "Le temps que je passe à réviser", "category": "moi" },
+          { "label": "La difficulté de l'examen", "category": "pasmoi" },
+          { "label": "La façon dont je réponds à une critique", "category": "moi" },
+          { "label": "Le nombre de likes sur ma publication", "category": "pasmoi" },
+          { "label": "Ma décision de m'excuser", "category": "moi" }
+        ],
+        "explanation": "Tes actions, tes efforts et tes réactions t'appartiennent. Les résultats et les réactions des autres sont influencés par toi, mais ne dépendent pas entièrement de toi."
+      }
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "Influencer n'est pas contrôler",
+      "body": "Attention au piège : ce n'est pas « je m'en fiche de ce que je ne contrôle pas ». Tu peux influencer ta note en révisant, mais tu ne contrôles pas le résultat. Les stoïciens disent : vise le meilleur résultat, mais place ta satisfaction dans le fait d'avoir bien agi, pas dans le résultat.",
+      "visual": { "kind": "flow", "steps": [ { "label": "Je contrôle mes efforts", "icon": "💪" }, { "label": "J'influence le résultat", "icon": "🎯" }, { "label": "J'accepte l'issue", "icon": "🧘" } ] },
+      "a11y": "Trois étapes : je contrôle mes efforts, j'influence le résultat, j'accepte l'issue.",
+      "alt": [
+        { "style": "example", "text": "Pour un entretien d'embauche : tu contrôles ta préparation et ta tenue. Tu ne contrôles pas les autres candidats. Si tu as tout donné, tu as « réussi » ce qui dépendait de toi, quelle que soit la réponse." }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "Pourquoi ça apaise",
+      "body": "Une grande partie de notre stress vient de l'énergie dépensée sur ce qu'on ne peut pas changer : ruminer le passé, vouloir contrôler l'avis des autres. Recentrer son attention sur ses propres actions donne à la fois plus de calme et plus d'efficacité. Cette idée inspire aussi la célèbre « prière de la sérénité » et certaines thérapies modernes.",
+      "visual": { "kind": "balance", "left": { "label": "Énergie sur ce que je contrôle", "weight": 3 }, "right": { "label": "Énergie sur le reste", "weight": 1 } },
+      "a11y": "Une balance penche du côté de l'énergie mise sur ce que l'on contrôle."
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "truefalse",
+        "statement": "Pour un stoïcien, puisque le résultat d'un examen ne dépend pas entièrement de moi, je n'ai pas besoin de réviser.",
+        "answer": false,
+        "explanation": "Réviser dépend de toi : c'est justement là que doit aller ton énergie. Ce que tu acceptes, c'est l'issue, une fois que tu as fait de ton mieux."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Certaines choses dépendent de nous (jugements, efforts, choix), d'autres non.",
+        "Mets ton énergie dans le premier cercle.",
+        "Influencer n'est pas contrôler : vise le meilleur, accepte l'issue."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Pense à une chose qui t'inquiète en ce moment. Écris deux colonnes : ce qui dépend de toi, ce qui n'en dépend pas. Choisis une seule action dans la première colonne et fais-la aujourd'hui.",
+    "byGoal": {
+      "career": "Avant ta prochaine échéance (examen, entretien, présentation), liste ce que tu contrôles dans ta préparation et concentre-toi uniquement là-dessus."
+    }
+  },
+  "sources": [
+    { "label": "Épictète, Manuel (rédigé par Arrien, IIe siècle), chapitre 1 : texte dans le domaine public, traduction Saviz" },
+    { "label": "Stanford Encyclopedia of Philosophy : Epictetus", "url": "https://plato.stanford.edu/entries/epictetus/" }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "biais-5",
+  "pathId": "biais",
+  "order": 5,
+  "title": "L'effet de halo",
+  "subtitle": "Une qualité qui éclaire (à tort) tout le reste",
+  "minutes": 4,
+  "keywords": ["effet de halo", "première impression", "jugement", "Thorndike", "recrutement"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Beau, donc gentil ?",
+      "body": "Une personne est séduisante, souriante, bien habillée. Sans le savoir, tu risques de la juger aussi plus intelligente, plus honnête et plus compétente. Rien ne le prouve pourtant. C'est l'effet de halo.",
+      "visual": { "kind": "iconGrid", "columns": 3, "items": [ { "icon": "😎", "label": "Séduisant" }, { "icon": "🧠", "label": "→ intelligent ?" }, { "icon": "🤝", "label": "→ honnête ?" } ] },
+      "a11y": "Une seule qualité visible, être séduisant, entraîne des suppositions sur l'intelligence et l'honnêteté."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "Une lumière qui déborde",
+      "body": "L'effet de halo, c'est quand une impression générale, positive ou négative, sur une seule caractéristique déborde sur notre jugement des autres caractéristiques. Le terme vient du psychologue Edward Thorndike, qui l'a décrit en 1920 en observant que des officiers notaient leurs soldats de manière trop cohérente d'une qualité à l'autre.",
+      "visual": { "kind": "flow", "steps": [ { "label": "Une qualité visible", "icon": "✨" }, { "label": "Impression générale", "icon": "💭" }, { "label": "Jugement sur tout le reste", "icon": "⚖️" } ] },
+      "a11y": "Une qualité visible crée une impression générale, qui influence ensuite le jugement sur tout le reste.",
+      "alt": [
+        { "style": "simple", "text": "Si quelqu'un est bon dans une chose, on a tendance à croire qu'il est bon en tout. Et l'inverse marche aussi." },
+        { "style": "analogy", "text": "C'est comme une tache de café sur une copie : elle ne change pas les réponses, mais elle peut changer la note." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "example",
+      "title": "Le prof chaleureux",
+      "body": "En 1977, Richard Nisbett et Timothy Wilson montrent à des étudiants la vidéo d'un même enseignant, filmé soit chaleureux, soit froid. Ceux qui ont vu la version chaleureuse jugent aussi son apparence, ses manières et même son accent plus agréables. Et les étudiants n'avaient pas conscience que la chaleur avait influencé leurs jugements.",
+      "visual": { "kind": "checklist", "items": [ { "text": "Prof chaleureux → apparence, manières, accent jugés agréables", "tone": "good" }, { "text": "Même prof, froid → les mêmes traits jugés irritants", "tone": "bad" } ] },
+      "a11y": "Le même enseignant : dans la version chaleureuse, son apparence, ses manières et son accent sont jugés agréables ; dans la version froide, ces mêmes traits sont jugés irritants."
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Lequel de ces cas est un exemple d'effet de halo ?",
+        "options": [
+          "Trouver un film long parce qu'il dure 3 heures",
+          "Penser qu'un sportif célèbre est aussi un bon conseiller en placements",
+          "Préférer le chocolat à la vanille",
+          "Se tromper dans un calcul mental"
+        ],
+        "answer": 1,
+        "explanation": "Le talent sportif n'a rien à voir avec la finance, mais l'image positive du sportif « déborde » sur ce domaine. C'est pour ça que les marques paient des célébrités."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "Aussi en négatif : l'effet de corne",
+      "body": "L'effet fonctionne dans l'autre sens : une faute d'orthographe dans un CV, une poignée de main molle ou un retard peuvent faire juger négativement tout le reste. On parle parfois d'« effet de corne ». En entretien, en classe ou en rendez-vous, une première impression peut colorer tout le reste.",
+      "visual": { "kind": "checklist", "items": [ { "text": "Halo : une qualité fait tout paraître mieux", "tone": "good" }, { "text": "Corne : un défaut fait tout paraître pire", "tone": "bad" } ] },
+      "a11y": "Deux effets : le halo, où une qualité fait tout paraître mieux, et la corne, où un défaut fait tout paraître pire.",
+      "alt": [
+        { "style": "example", "text": "Un correcteur qui a déjà lu deux excellentes copies d'un élève risque de trouver la troisième meilleure qu'elle n'est. Et inversement." }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "concept",
+      "title": "Juger critère par critère",
+      "body": "La méthode des recruteurs rigoureux : définir les critères à l'avance, évaluer chaque critère séparément, et seulement ensuite faire la synthèse. Tu peux faire pareil pour choisir un appart, une formation ou un produit : une ligne par critère, une note par ligne.",
+      "visual": { "kind": "stack", "blocks": [ { "label": "1. Fixer les critères à l'avance" }, { "label": "2. Noter chaque critère séparément" }, { "label": "3. Faire la synthèse à la fin" } ] },
+      "a11y": "Trois étapes : fixer les critères, noter chaque critère séparément, faire la synthèse à la fin."
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "order",
+        "question": "Remets dans l'ordre la méthode pour limiter l'effet de halo.",
+        "items": ["Définir les critères", "Évaluer chaque critère séparément", "Faire la synthèse"],
+        "explanation": "En séparant les critères avant de conclure, on empêche une seule impression de tout colorer."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Une impression sur un trait déborde sur notre jugement des autres traits.",
+        "Ça marche en positif (halo) et en négatif (corne).",
+        "Antidote : juger critère par critère, avec des critères fixés à l'avance."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Pense à quelqu'un que tu admires beaucoup. Sur quel sujet lui fais-tu confiance alors qu'il n'y connaît peut-être rien ?",
+    "byGoal": {
+      "career": "Relis ton CV en cherchant ce qui pourrait créer un « effet de corne » (faute, mise en page confuse) et corrige-le.",
+      "money": "Avant d'acheter un produit recommandé par une célébrité, demande-toi : quelle est sa vraie compétence sur ce produit ?"
+    }
+  },
+  "sources": [
+    { "label": "E. L. Thorndike (1920), « A constant error in psychological ratings », Journal of Applied Psychology, 4(1)" },
+    { "label": "R. E. Nisbett et T. D. Wilson (1977), « The halo effect: Evidence for unconscious alteration of judgments », Journal of Personality and Social Psychology, 35(4)" }
+  ]
+}

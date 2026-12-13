@@ -1,0 +1,90 @@
+{
+  "id": "negociation-2",
+  "pathId": "negociation",
+  "order": 2,
+  "title": "La zone d'accord",
+  "subtitle": "Là où un « oui » est possible (ZOPA)",
+  "minutes": 4,
+  "keywords": ["ZOPA", "zone d'accord", "prix de réserve", "négociation", "vente"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "La console d'occasion",
+      "body": "Tu vends ta console. En secret, tu ne descendras pas sous 200 €. L'acheteur, lui, est prêt à monter jusqu'à 260 €, mais il ne te le dira pas. Entre 200 et 260 €, un accord est possible. Personne ne connaît cette zone en entier… et pourtant, toute la négociation se joue là.",
+      "visual": { "kind": "range", "min": 150, "max": 300, "unit": "€", "ranges": [ { "label": "Vendeur : au moins 200 €", "from": 200, "to": 300, "color": "coral" }, { "label": "Acheteur : jusqu'à 260 €", "from": 150, "to": 260, "color": "blue" } ], "markers": [] },
+      "a11y": "Deux plages de prix : le vendeur accepte à partir de 200 €, l'acheteur paie jusqu'à 260 €. Elles se chevauchent entre 200 et 260 €."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "Le prix de réserve",
+      "body": "Chaque partie a un prix de réserve : le point au-delà duquel elle préfère partir (souvent déterminé par son BATNA). Pour le vendeur, c'est le prix minimum. Pour l'acheteur, c'est le prix maximum. Ces chiffres sont généralement secrets.",
+      "visual": { "kind": "range", "min": 150, "max": 300, "unit": "€", "ranges": [], "markers": [ { "label": "Minimum du vendeur", "value": 200 }, { "label": "Maximum de l'acheteur", "value": 260 } ] },
+      "a11y": "Deux repères : le minimum du vendeur à 200 €, le maximum de l'acheteur à 260 €.",
+      "alt": [
+        { "style": "simple", "text": "Chacun a une limite cachée : le vendeur un prix plancher, l'acheteur un prix plafond." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "La ZOPA",
+      "body": "La ZOPA (« Zone Of Possible Agreement »), c'est l'espace entre les deux prix de réserve, quand ils se chevauchent. S'il y a une ZOPA, un accord est possible, et la négociation décide où il tombera dedans. S'il n'y en a pas (le vendeur veut au moins 300 €, l'acheteur ne paiera pas plus de 250 €), aucun accord sur le prix seul n'est possible.",
+      "visual": { "kind": "range", "min": 150, "max": 300, "unit": "€", "ranges": [ { "label": "ZOPA", "from": 200, "to": 260, "color": "mint" } ], "markers": [ { "label": "Min vendeur", "value": 200 }, { "label": "Max acheteur", "value": 260 } ] },
+      "a11y": "La ZOPA est la zone verte entre 200 et 260 € : tout accord dans cette zone est acceptable pour les deux.",
+      "alt": [
+        { "style": "analogy", "text": "Imagine deux personnes qui marchent l'une vers l'autre sur un pont. La ZOPA, c'est la partie du pont où elles peuvent se rencontrer. Si l'une s'arrête trop tôt, elles ne se croisent jamais." }
+      ]
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Le vendeur veut au moins 500 €. L'acheteur peut payer au maximum 450 €. Quelle est la ZOPA ?",
+        "options": ["Entre 450 et 500 €", "Il n'y en a pas", "Autour de 475 €", "Au-dessus de 500 €"],
+        "answer": 1,
+        "explanation": "Les deux limites ne se chevauchent pas : aucun prix ne convient aux deux. Il faudrait changer autre chose (délai, accessoires, service…) pour créer de la valeur."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "Agrandir la zone",
+      "body": "Quand la ZOPA est petite ou absente, ajoute d'autres dimensions que le prix : une date de livraison, des accessoires, un paiement plus rapide, un service rendu. Ce qui coûte peu à l'un peut valoir beaucoup pour l'autre. C'est ce qui transforme une bataille sur un chiffre en recherche de solution.",
+      "visual": { "kind": "iconGrid", "columns": 4, "items": [ { "icon": "💶", "label": "Prix" }, { "icon": "📅", "label": "Délai" }, { "icon": "🎁", "label": "Bonus" }, { "icon": "⚡", "label": "Paiement rapide" } ] },
+      "a11y": "Quatre leviers de négociation : prix, délai, bonus, paiement rapide."
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "truefalse",
+        "statement": "Quand il y a une ZOPA, l'accord tombe forcément au milieu de la zone.",
+        "answer": false,
+        "explanation": "L'accord peut tomber n'importe où dans la zone. C'est justement la négociation (préparation, première offre, arguments) qui décide où."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Chaque partie a un prix de réserve secret.",
+        "La ZOPA, c'est la zone où les deux limites se chevauchent.",
+        "Pas de ZOPA sur le prix ? Ajoute d'autres dimensions."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Pour ton prochain achat ou ta prochaine vente, fixe ton prix de réserve à l'avance et estime celui de l'autre à partir d'annonces similaires.",
+    "byGoal": {
+      "career": "Avant de négocier un stage ou un salaire, liste 3 éléments en plus du salaire qui comptent pour toi (télétravail, formation, horaires)."
+    }
+  },
+  "sources": [
+    { "label": "Program on Negotiation, Harvard Law School : ZOPA et prix de réserve", "url": "https://www.pon.harvard.edu" },
+    { "label": "H. Raiffa (1982), The Art and Science of Negotiation, Harvard University Press" }
+  ]
+}

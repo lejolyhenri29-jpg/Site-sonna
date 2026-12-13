@@ -1,0 +1,106 @@
+{
+  "id": "biais-4",
+  "pathId": "biais",
+  "order": 4,
+  "title": "L'aversion à la perte",
+  "subtitle": "Perdre fait plus mal que gagner fait plaisir",
+  "minutes": 4,
+  "keywords": ["aversion à la perte", "théorie des perspectives", "effet de dotation", "Kahneman", "marketing"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Pile ou face ?",
+      "body": "Je te propose un pari. Pile, tu gagnes 150 €. Face, tu perds 100 €. Sur le papier, c'est une bonne affaire : en moyenne, tu gagnes 25 € par lancer. Et pourtant, la plupart des gens refusent. Pourquoi ?",
+      "visual": { "kind": "balance", "left": { "label": "Gagner 150 €", "weight": 1.5 }, "right": { "label": "Perdre 100 €", "weight": 2 } },
+      "a11y": "Une balance : la perte de 100 € pèse plus lourd dans notre tête que le gain de 150 €."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "Une perte pèse environ double",
+      "body": "En 1979, Daniel Kahneman et Amos Tversky décrivent l'aversion à la perte : une perte nous affecte plus fortement qu'un gain de même taille. Leurs mesures suggèrent qu'il faut un gain environ deux fois plus grand pour compenser une perte. C'est l'une des idées clés qui a valu à Kahneman le prix Nobel d'économie en 2002.",
+      "visual": { "kind": "bars", "format": "number", "bars": [ { "label": "Plaisir de gagner 100 €", "value": 1, "color": "mint" }, { "label": "Douleur de perdre 100 €", "value": 2.25, "color": "coral" } ] },
+      "a11y": "Deux barres : la douleur de perdre 100 € est environ deux fois plus grande que le plaisir d'en gagner 100.",
+      "alt": [
+        { "style": "simple", "text": "Perdre 10 € t'embête plus que trouver 10 € te fait plaisir. Ton cerveau compte les pertes deux fois." },
+        { "style": "analogy", "text": "C'est comme une balance mal réglée : quand tu poses une perte d'un côté et un gain égal de l'autre, elle penche toujours du côté de la perte." }
+      ]
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Selon l'aversion à la perte, quel pari une personne typique a-t-elle le plus de chances d'accepter ?",
+        "options": [
+          "50 % gagner 100 € / 50 % perdre 100 €",
+          "50 % gagner 120 € / 50 % perdre 100 €",
+          "50 % gagner 250 € / 50 % perdre 100 €",
+          "Aucun : personne ne parie jamais"
+        ],
+        "answer": 2,
+        "explanation": "Comme une perte pèse environ deux fois plus lourd, beaucoup de gens n'acceptent qu'avec un gain potentiel autour de deux fois la perte, ou plus."
+      }
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "L'effet de dotation",
+      "body": "Cousin de l'aversion à la perte : on surestime ce qu'on possède déjà. Dans une expérience célèbre (Kahneman, Knetsch et Thaler, 1990), des étudiants qui avaient reçu une tasse demandaient environ deux fois plus pour la vendre que ce que d'autres étaient prêts à payer pour la même tasse. S'en séparer était vécu comme une perte.",
+      "visual": { "kind": "range", "min": 0, "max": 10, "unit": "$", "ranges": [], "markers": [ { "label": "Prêt à payer", "value": 3 }, { "label": "Prix de vente demandé", "value": 7 } ] },
+      "a11y": "Sur une ligne de prix, le prix qu'on est prêt à payer pour une tasse (environ 3 dollars) est bien plus bas que le prix demandé par ceux qui la possèdent (environ 7 dollars).",
+      "alt": [
+        { "style": "example", "text": "Quand tu revends ta console, tu trouves souvent qu'elle vaut plus que ce que les acheteurs proposent. Ce n'est pas qu'ils sont radins : c'est l'effet de dotation." }
+      ]
+    },
+    {
+      "id": "c4",
+      "type": "example",
+      "title": "Le marketing le sait très bien",
+      "body": "« Plus que 2 en stock. » « Ne perds pas ta série ! » « Essai gratuit » (une fois qu'on a l'accès, le perdre fait mal). Ces formulations jouent sur l'aversion à la perte. Ce n'est pas forcément malhonnête, mais le savoir te permet de décider plus librement.",
+      "visual": { "kind": "iconGrid", "columns": 3, "items": [ { "icon": "⏳", "label": "« Plus que 2 en stock »" }, { "icon": "🔥", "label": "« Ne perds pas ta série »" }, { "icon": "🎁", "label": "« Essai gratuit »" } ] },
+      "a11y": "Trois exemples de marketing jouant sur la peur de perdre : stock limité, série à ne pas perdre, essai gratuit."
+    },
+    {
+      "id": "c5",
+      "type": "concept",
+      "title": "Une nuance importante",
+      "body": "Des chercheurs discutent de l'ampleur de l'effet : il varie selon les personnes, les montants et les situations. Pour de petites sommes du quotidien, il peut être faible. Retiens surtout le réflexe : quand une décision te paraît effrayante, demande-toi si c'est le risque réel ou simplement la peur de perdre qui parle.",
+      "visual": { "kind": "checklist", "items": [ { "text": "Effet très étudié et souvent observé", "tone": "good" }, { "text": "Son ampleur varie selon le contexte", "tone": "neutral" } ] },
+      "a11y": "Deux points : l'effet est très étudié, mais son ampleur varie selon le contexte."
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "truefalse",
+        "statement": "L'effet de dotation pousse à surestimer la valeur de ce qu'on possède déjà.",
+        "answer": true,
+        "explanation": "Oui : céder un objet qu'on possède est vécu comme une perte, donc on en demande plus que ce qu'on paierait pour l'acquérir."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Une perte pèse souvent environ deux fois plus qu'un gain égal.",
+        "On surestime ce qu'on possède (effet de dotation).",
+        "Le marketing utilise la peur de perdre : repère-la pour mieux choisir."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Repère aujourd'hui un message qui joue sur ta peur de perdre (pub, notification, promo). Demande-toi : si ce n'était pas présenté comme une perte, est-ce que ça m'intéresserait ?",
+    "byGoal": {
+      "money": "Mets en vente un objet que tu n'utilises plus et fixe ton prix en regardant les annonces similaires, pas ce que tu « ressens » qu'il vaut."
+    }
+  },
+  "sources": [
+    { "label": "D. Kahneman et A. Tversky (1979), « Prospect Theory: An Analysis of Decision under Risk », Econometrica, 47(2)" },
+    { "label": "A. Tversky et D. Kahneman (1992), « Advances in prospect theory », Journal of Risk and Uncertainty (coefficient d'aversion à la perte estimé à environ 2,25)" },
+    { "label": "D. Kahneman, J. Knetsch et R. Thaler (1990), « Experimental Tests of the Endowment Effect and the Coase Theorem », Journal of Political Economy" },
+    { "label": "D. Gal et D. Rucker (2018), « The Loss of Loss Aversion », Journal of Consumer Psychology (débat sur l'ampleur de l'effet)" }
+  ]
+}

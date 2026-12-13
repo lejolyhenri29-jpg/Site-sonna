@@ -1,0 +1,96 @@
+{
+  "id": "productivite-5",
+  "pathId": "productivite",
+  "order": 5,
+  "title": "Le mythe du multitâche",
+  "subtitle": "Pourquoi faire deux choses à la fois coûte cher",
+  "minutes": 4,
+  "keywords": ["multitâche", "concentration", "attention", "notifications", "travail en profondeur"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "« Je suis doué pour le multitâche »",
+      "body": "Réviser en répondant aux messages, avec une série en fond. On a l'impression d'être efficace sur tous les fronts. En réalité, pour les tâches qui demandent de la réflexion, le cerveau ne fait pas deux choses à la fois : il alterne. Et chaque alternance a un coût.",
+      "visual": { "kind": "iconGrid", "columns": 3, "items": [ { "icon": "📚", "label": "Réviser" }, { "icon": "💬", "label": "Messages" }, { "icon": "📺", "label": "Série" } ] },
+      "a11y": "Trois activités en même temps : réviser, répondre aux messages, regarder une série."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "Le coût du changement de tâche",
+      "body": "En 2001, Joshua Rubinstein, David Meyer et Jeffrey Evans montrent que passer d'une tâche à l'autre fait perdre du temps à chaque bascule : le cerveau doit « recharger » les règles de la nouvelle tâche. Plus les tâches sont complexes, plus le coût est élevé. Sur une journée, ces petites pertes s'additionnent.",
+      "visual": { "kind": "flow", "steps": [ { "label": "Tâche A", "icon": "📚" }, { "label": "Recharger le contexte", "icon": "⏳" }, { "label": "Tâche B", "icon": "💬" }, { "label": "Recharger encore", "icon": "⏳" } ] },
+      "a11y": "Chaque passage d'une tâche à l'autre impose un temps de « rechargement » du contexte.",
+      "alt": [
+        { "style": "simple", "text": "Ton cerveau ne fait pas vraiment deux choses en même temps : il saute de l'une à l'autre, et chaque saut lui fait perdre un peu de temps." },
+        { "style": "analogy", "text": "C'est comme lire deux livres en changeant de livre à chaque paragraphe : à chaque fois, tu dois te rappeler où tu en étais." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "example",
+      "title": "Les « gros multitâcheurs » ne sont pas meilleurs",
+      "body": "En 2009, une équipe de Stanford (Eyal Ophir, Clifford Nass et Anthony Wagner) compare des personnes qui font beaucoup de multitâche avec des médias à celles qui en font peu. Surprise : les gros multitâcheurs étaient moins bons pour ignorer les distractions et même pour changer de tâche. La pratique ne semblait pas les rendre meilleurs.",
+      "visual": { "kind": "checklist", "items": [ { "text": "Filtrer les distractions : moins bons", "tone": "bad" }, { "text": "Changer de tâche : moins bons", "tone": "bad" } ] },
+      "a11y": "Résultat de l'étude : les gros multitâcheurs filtraient moins bien les distractions et changeaient moins bien de tâche."
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "truefalse",
+        "statement": "Pour des tâches qui demandent de la réflexion, le cerveau alterne entre elles plutôt que de les faire vraiment en même temps.",
+        "answer": true,
+        "explanation": "Oui. Marcher en téléphonant, ça va. Mais deux tâches qui demandent de l'attention se font en alternance, avec un coût à chaque bascule."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "Le travail en profondeur",
+      "body": "L'inverse du multitâche : des blocs de concentration sur une seule tâche exigeante, sans interruption. Concrètement : téléphone dans une autre pièce ou en mode concentration, notifications coupées, un seul onglet ouvert, une durée définie. C'est souvent dans ces blocs que se fait le travail qui compte vraiment.",
+      "visual": { "kind": "stack", "blocks": [ { "label": "📵 Téléphone hors de portée" }, { "label": "🔕 Notifications coupées" }, { "label": "🗂️ Un seul onglet, une seule tâche" }, { "label": "⏱️ Une durée définie" } ] },
+      "a11y": "Les conditions du travail en profondeur : téléphone hors de portée, notifications coupées, un seul onglet, une durée définie.",
+      "alt": [
+        { "style": "example", "text": "Essaie 2 blocs de 45 minutes de concentration totale au lieu de 3 heures « en travaillant avec le téléphone à côté ». Compare ce que tu as produit." }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Quelle est la meilleure façon de réviser un chapitre difficile ?",
+        "options": [
+          "Avec une série en fond pour se détendre",
+          "En répondant aux messages entre chaque page",
+          "En bloc de 45 minutes, téléphone dans une autre pièce",
+          "En alternant entre trois matières différentes toutes les 5 minutes"
+        ],
+        "answer": 2,
+        "explanation": "Un bloc de concentration sans interruption évite le coût des bascules et les distractions."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Pour les tâches qui demandent de la réflexion, le multitâche est une alternance coûteuse.",
+        "Faire beaucoup de multitâche ne rend pas meilleur au multitâche.",
+        "Bloque des créneaux de concentration, sans téléphone."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Fais aujourd'hui un bloc de 30 minutes sur une seule tâche importante, téléphone dans une autre pièce. Note ce que tu as accompli.",
+    "byGoal": {
+      "calm": "Désactive les notifications non essentielles de ton téléphone pour une journée et observe ton niveau de stress le soir."
+    }
+  },
+  "sources": [
+    { "label": "J. S. Rubinstein, D. E. Meyer et J. E. Evans (2001), « Executive control of cognitive processes in task switching », Journal of Experimental Psychology: Human Perception and Performance, 27(4)" },
+    { "label": "E. Ophir, C. Nass et A. D. Wagner (2009), « Cognitive control in media multitaskers », PNAS, 106(37)" }
+  ]
+}

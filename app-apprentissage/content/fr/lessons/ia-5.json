@@ -1,0 +1,180 @@
+{
+  "id": "ia-5",
+  "pathId": "ia",
+  "order": 5,
+  "title": "Apprendre avec l'IA, sans se faire avoir",
+  "subtitle": "Prof particulier ou béquille ?",
+  "minutes": 4,
+  "keywords": [
+    "IA",
+    "apprendre",
+    "études",
+    "tuteur",
+    "triche",
+    "effet test"
+  ],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Meilleurs à l'entraînement… pires à l'examen",
+      "body": "Une étude menée dans des lycées turcs, publiée en 2025 dans la revue PNAS, a donné accès à une IA à des élèves pendant leurs exercices de maths. Ceux qui utilisaient une version de type ChatGPT ont fait 48 % de mieux pendant l'entraînement. Mais à l'examen, sans IA, ils ont fait 17 % de moins que les élèves qui ne l'avaient jamais eue.",
+      "visual": {
+        "kind": "bars",
+        "format": "percent",
+        "bars": [
+          {
+            "label": "Entraînement avec IA classique",
+            "value": 48,
+            "color": "teal"
+          },
+          {
+            "label": "Examen sans IA",
+            "value": -17,
+            "color": "coral"
+          }
+        ]
+      },
+      "a11y": "Deux barres : +48 % pendant l'entraînement avec une IA classique, −17 % à l'examen sans IA, par rapport aux élèves sans IA."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "La béquille",
+      "body": "Les chercheurs (Hamsa Bastani et ses collègues) expliquent que beaucoup d'élèves demandaient directement la réponse. L'IA faisait le travail mental à leur place, et ils n'apprenaient pas. C'est exactement l'inverse de l'effet test : on apprend en faisant l'effort de chercher, pas en lisant la solution.",
+      "visual": {
+        "kind": "balance",
+        "left": {
+          "label": "Effort de réflexion",
+          "weight": 1
+        },
+        "right": {
+          "label": "Réponse toute faite",
+          "weight": 3
+        }
+      },
+      "a11y": "Une balance penche vers la réponse toute faite au détriment de l'effort de réflexion.",
+      "alt": [
+        {
+          "style": "simple",
+          "text": "Si l'IA fait l'exercice à ta place, c'est elle qui s'entraîne, pas toi."
+        },
+        {
+          "style": "analogy",
+          "text": "C'est comme aller à la salle de sport et laisser un robot soulever les poids pour toi : la séance a l'air réussie, mais tes muscles n'ont rien fait."
+        }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "La bonne version : l'IA tuteur",
+      "body": "Dans la même étude, une autre version de l'IA était réglée pour jouer le rôle de tuteur : donner des indices, pas les réponses. Les élèves qui l'utilisaient ont fait 127 % de mieux pendant l'entraînement, et à l'examen, ils n'ont pas été pénalisés. Tout dépend donc de la façon dont on l'utilise.",
+      "visual": {
+        "kind": "bars",
+        "format": "percent",
+        "bars": [
+          {
+            "label": "IA « tuteur » à l'entraînement",
+            "value": 127,
+            "color": "teal"
+          },
+          {
+            "label": "À l'examen : pas de différence notable",
+            "value": 0,
+            "color": "muted"
+          }
+        ]
+      },
+      "a11y": "Avec l'IA tuteur : +127 % à l'entraînement et pas de baisse à l'examen, par rapport aux élèves sans IA.",
+      "alt": [
+        {
+          "style": "simple",
+          "text": "Une IA qui te donne des indices au lieu des réponses t'aide vraiment à apprendre."
+        }
+      ]
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "D'après l'étude, quel usage de l'IA aide le plus à apprendre ?",
+        "options": [
+          "Lui demander directement toutes les réponses",
+          "Lui demander des indices et vérifier son raisonnement",
+          "Copier ses réponses sans les lire",
+          "Ne jamais l'utiliser, quoi qu'il arrive"
+        ],
+        "answer": 1,
+        "explanation": "La version « tuteur », qui donnait des indices, aidait pendant l'entraînement sans nuire à l'examen. Demander les réponses toutes faites nuisait à l'apprentissage."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "Transforme ton chatbot en tuteur",
+      "body": "Quelques demandes qui font travailler ton cerveau : « Pose-moi 5 questions sur ce chapitre, une par une, et corrige-moi. » « Donne-moi un indice, pas la solution. » « Explique-moi mon erreur sans me donner la bonne réponse. » « Explique-moi ce concept comme à un enfant de 12 ans, puis vérifie que j'ai compris. »",
+      "visual": {
+        "kind": "stack",
+        "blocks": [
+          {
+            "label": "« Pose-moi des questions »"
+          },
+          {
+            "label": "« Un indice, pas la solution »"
+          },
+          {
+            "label": "« Explique mon erreur »"
+          },
+          {
+            "label": "« Vérifie que j'ai compris »"
+          }
+        ]
+      },
+      "a11y": "Quatre demandes pour faire de l'IA un tuteur : pose-moi des questions, un indice pas la solution, explique mon erreur, vérifie que j'ai compris.",
+      "alt": [
+        {
+          "style": "example",
+          "text": "Tu prépares un examen d'économie : « Voici mes notes sur l'offre et la demande. Interroge-moi avec 5 questions de difficulté croissante, et attends ma réponse avant de passer à la suivante. »"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "truefalse",
+        "statement": "Avoir de meilleures notes aux exercices grâce à l'IA signifie forcément qu'on a mieux appris.",
+        "answer": false,
+        "explanation": "Dans l'étude, les élèves avec l'IA classique étaient meilleurs à l'entraînement mais moins bons à l'examen. Réussir avec de l'aide n'est pas la même chose que savoir faire seul."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "L'IA utilisée comme béquille peut nuire à l'apprentissage.",
+        "L'IA utilisée comme tuteur (indices, questions) aide vraiment.",
+        "Demande-lui de t'interroger, pas de faire le travail à ta place."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Choisis un sujet que tu dois apprendre et demande à un chatbot : « Pose-moi 5 questions sur ce sujet, une par une, et corrige mes réponses. »",
+    "byGoal": {
+      "career": "Demande à une IA de jouer un recruteur exigeant et de te poser 5 questions d'entretien, une par une, avec un retour sur chacune de tes réponses."
+    }
+  },
+  "sources": [
+    {
+      "label": "H. Bastani et al. (2025), « Generative AI without guardrails can harm learning: Evidence from high school mathematics », PNAS, 122(26)",
+      "url": "https://papers.ssrn.com/abstract=4895486"
+    },
+    {
+      "label": "Knowledge at Wharton : Without guardrails, generative AI can harm education",
+      "url": "https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education/"
+    }
+  ]
+}

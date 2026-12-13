@@ -1,0 +1,95 @@
+{
+  "id": "productivite-4",
+  "pathId": "productivite",
+  "order": 4,
+  "title": "La loi de Parkinson",
+  "subtitle": "Le travail s'étire pour remplir le temps disponible",
+  "minutes": 4,
+  "keywords": ["loi de Parkinson", "timeboxing", "délais", "procrastination", "organisation"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Un devoir, deux délais",
+      "body": "Le même devoir de deux pages. Si on te donne une semaine, il te prendra… une semaine. Si on te donne une soirée, tu le finiras en une soirée. Comment le même travail peut-il prendre des durées aussi différentes ?",
+      "visual": { "kind": "bars", "format": "number", "unit": "jours", "bars": [ { "label": "Délai d'une semaine", "value": 7, "color": "coral" }, { "label": "Délai d'une soirée", "value": 1, "color": "blue" } ] },
+      "a11y": "Deux barres : le même devoir prend 7 jours quand on a une semaine, 1 jour quand on a une soirée."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "La loi de Parkinson",
+      "body": "En 1955, l'historien britannique Cyril Northcote Parkinson publie dans The Economist un essai satirique sur l'administration. Sa première phrase est devenue célèbre : « Le travail s'étend de façon à occuper tout le temps disponible pour son accomplissement. » C'est une observation, pas une loi scientifique, mais tout le monde l'a vécue.",
+      "visual": { "kind": "quote", "text": "Le travail s'étend de façon à occuper tout le temps disponible pour son accomplissement.", "author": "C. N. Parkinson", "source": "The Economist, 1955" },
+      "a11y": "Citation de Parkinson : le travail s'étend de façon à occuper tout le temps disponible pour son accomplissement.",
+      "alt": [
+        { "style": "simple", "text": "Plus tu as de temps pour une tâche, plus elle prend de temps. Tu ajoutes des détails, tu hésites, tu remets à plus tard." },
+        { "style": "analogy", "text": "C'est comme un gaz : il remplit tout le récipient, quelle que soit sa taille." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "Pourquoi ça arrive",
+      "body": "Avec beaucoup de temps, on remet à plus tard (« j'ai le temps »), on peaufine des détails sans importance, et on hésite plus longtemps. Une échéance proche, au contraire, oblige à aller à l'essentiel. Attention : une échéance trop courte crée du stress et des erreurs. Le but est de trouver la bonne contrainte.",
+      "visual": { "kind": "checklist", "items": [ { "text": "« J'ai le temps » → je repousse", "tone": "bad" }, { "text": "Je peaufine l'inutile", "tone": "bad" }, { "text": "Délai court et réaliste → l'essentiel", "tone": "good" } ] },
+      "a11y": "Trop de temps pousse à repousser et à peaufiner l'inutile ; un délai court et réaliste pousse à l'essentiel."
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "truefalse",
+        "statement": "La loi de Parkinson est une loi scientifique démontrée par des expériences contrôlées.",
+        "answer": false,
+        "explanation": "C'est une observation formulée avec humour dans un essai de 1955. Elle est très parlante, mais ce n'est pas une loi scientifique au sens strict."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "L'antidote : le timeboxing",
+      "body": "Le timeboxing consiste à donner à chaque tâche une « boîte de temps » fixe dans ton agenda, plus courte que ce que tu prendrais naturellement : « 45 minutes pour le plan de mon devoir. » Quand le minuteur sonne, tu t'arrêtes ou tu décides consciemment de prolonger.",
+      "visual": { "kind": "stack", "blocks": [ { "label": "Choisir une tâche précise" }, { "label": "Lui donner une durée courte et réaliste" }, { "label": "Lancer un minuteur" }, { "label": "À la sonnerie : stop ou prolonger, consciemment" } ] },
+      "a11y": "Quatre étapes du timeboxing : choisir une tâche, lui donner une durée, lancer un minuteur, décider consciemment à la sonnerie.",
+      "alt": [
+        { "style": "example", "text": "Au lieu de « je travaille mon mémoire cet après-midi », écris « 14 h–14 h 50 : rédiger l'introduction ». Une boîte, une tâche, une fin." }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Quelle formulation applique le mieux le timeboxing ?",
+        "options": [
+          "« Je bosse sur mon projet ce week-end »",
+          "« Samedi 10 h–11 h : écrire la partie 1 du projet »",
+          "« Je m'y mets quand j'ai l'inspiration »",
+          "« Je finis tout ce soir, peu importe le temps »"
+        ],
+        "answer": 1,
+        "explanation": "Une tâche précise, un créneau précis, une durée limitée : c'est le principe du timeboxing."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Le travail s'étire pour remplir le temps disponible.",
+        "Un délai court et réaliste aide à aller à l'essentiel.",
+        "Timeboxing : une tâche, une boîte de temps, un minuteur."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Choisis une tâche que tu repousses. Donne-lui une boîte de 25 minutes, lance un minuteur et commence maintenant.",
+    "byGoal": {
+      "career": "Pour ta prochaine réunion ou ton prochain travail de groupe, propose une durée maximale annoncée au début. Observe si vous allez plus vite à l'essentiel."
+    }
+  },
+  "sources": [
+    { "label": "C. N. Parkinson (19 novembre 1955), « Parkinson's Law », The Economist" }
+  ]
+}

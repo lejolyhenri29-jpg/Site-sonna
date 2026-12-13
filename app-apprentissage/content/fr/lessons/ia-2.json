@@ -1,0 +1,95 @@
+{
+  "id": "ia-2",
+  "pathId": "ia",
+  "order": 2,
+  "title": "Les hallucinations",
+  "subtitle": "Quand l'IA invente avec aplomb",
+  "minutes": 4,
+  "keywords": ["hallucination", "IA", "vérification", "sources", "fake", "esprit critique"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Des jugements qui n'ont jamais existé",
+      "body": "En 2023, à New York, des avocats déposent devant un tribunal fédéral un document citant plusieurs décisions de justice. Problème : ces décisions n'existaient pas. Elles avaient été inventées par ChatGPT, avec des noms, des dates et des citations très crédibles. Le juge les a sanctionnés d'une amende de 5 000 dollars.",
+      "visual": { "kind": "bigNumber", "value": 5000, "prefix": "$", "decimals": 0, "label": "d'amende pour des jurisprudences inventées par une IA (affaire Mata c. Avianca, 2023)" },
+      "a11y": "Le montant de 5 000 dollars s'affiche : l'amende infligée aux avocats qui avaient cité des décisions inventées par une IA."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "C'est quoi, une hallucination ?",
+      "body": "On appelle « hallucination » une réponse d'IA qui semble crédible mais qui est fausse ou inventée : un faux chiffre, une source inexistante, un événement qui n'a pas eu lieu. Ça vient de son fonctionnement : le modèle produit une suite plausible, même quand il « ne sait pas ».",
+      "visual": { "kind": "filter", "kept": "Ce qui sonne juste", "rejected": "Ce qui est vérifié" },
+      "a11y": "Un filtre laisse passer ce qui sonne juste, sans vérifier si c'est vrai.",
+      "alt": [
+        { "style": "simple", "text": "L'IA préfère souvent inventer une réponse crédible plutôt que dire « je ne sais pas ». C'est ce qu'on appelle une hallucination." },
+        { "style": "analogy", "text": "C'est comme un élève très éloquent qui n'a pas révisé : il répond avec assurance, des phrases bien tournées… mais certaines infos sont inventées." }
+      ]
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Dans quelle situation le risque d'hallucination est-il le plus élevé ?",
+        "options": [
+          "Reformuler un texte que tu as fourni",
+          "Trouver des idées de cadeaux",
+          "Donner la référence exacte d'un article scientifique peu connu",
+          "Corriger les fautes d'un e-mail"
+        ],
+        "answer": 2,
+        "explanation": "Les références précises (titres, auteurs, dates, numéros de page) sur des sujets peu connus sont un terrain typique d'invention. Pour un texte que tu fournis, l'IA a la matière sous les yeux."
+      }
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "Les zones à risque",
+      "body": "Méfiance particulière pour : les chiffres et statistiques, les citations exactes, les références (livres, articles, lois), les événements récents, les personnes peu connues, les calculs complexes. Plus une info est précise et rare, plus il faut la vérifier.",
+      "visual": { "kind": "iconGrid", "columns": 3, "items": [ { "icon": "🔢", "label": "Chiffres" }, { "icon": "💬", "label": "Citations" }, { "icon": "📚", "label": "Références" }, { "icon": "📰", "label": "Actualité récente" }, { "icon": "👤", "label": "Personnes peu connues" }, { "icon": "🧮", "label": "Calculs complexes" } ] },
+      "a11y": "Six zones à risque : chiffres, citations, références, actualité récente, personnes peu connues, calculs complexes."
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "La méthode de vérification",
+      "body": "1. Demande à l'IA ses sources, puis ouvre-les toi-même : une source qui n'existe pas est un signal d'alarme. 2. Vérifie les faits importants dans une source fiable (site officiel, encyclopédie, article de presse reconnu). 3. Pour tout ce qui a des conséquences (devoir, santé, argent, droit), ne te fie jamais à l'IA seule.",
+      "visual": { "kind": "stack", "blocks": [ { "label": "1. Demander les sources" }, { "label": "2. Les ouvrir et les lire soi-même" }, { "label": "3. Croiser avec une source fiable" } ] },
+      "a11y": "Trois étapes : demander les sources, les ouvrir soi-même, croiser avec une source fiable.",
+      "alt": [
+        { "style": "example", "text": "Pour un devoir, l'IA te donne une statistique. Avant de l'utiliser, retrouve-la sur le site de l'organisme qui l'a publiée (Eurostat, Statbel, Insee…). Si tu ne la trouves pas, ne l'utilise pas." }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "order",
+        "question": "Remets dans l'ordre la méthode pour vérifier une info donnée par une IA.",
+        "items": ["Demander la source", "Ouvrir et lire la source", "Croiser avec une autre source fiable"],
+        "explanation": "On ne se contente jamais de la source citée par l'IA : on vérifie qu'elle existe et qu'elle dit bien ce que l'IA prétend."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Une hallucination = une réponse crédible mais fausse ou inventée.",
+        "Zones à risque : chiffres, citations, références, actualité, calculs.",
+        "Vérifie toujours les sources toi-même pour ce qui compte."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Demande à un chatbot trois sources sur un sujet de ton choix, puis vérifie si chacune existe vraiment et dit bien ce qu'il prétend.",
+    "byGoal": {
+      "career": "Pour ton prochain travail écrit, fais une liste des chiffres et références donnés par l'IA et vérifie chacun avant de rendre."
+    }
+  },
+  "sources": [
+    { "label": "Mata v. Avianca, Inc., tribunal fédéral du district sud de New York, décision de sanction du 22 juin 2023 (amende de 5 000 dollars)" }
+  ]
+}

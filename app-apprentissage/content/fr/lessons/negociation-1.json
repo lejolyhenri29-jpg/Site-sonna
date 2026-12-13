@@ -1,0 +1,97 @@
+{
+  "id": "negociation-1",
+  "pathId": "negociation",
+  "order": 1,
+  "title": "Ton plan B, ton super-pouvoir",
+  "subtitle": "La meilleure alternative à un accord (BATNA)",
+  "minutes": 4,
+  "keywords": ["BATNA", "MESORE", "négociation", "plan B", "Fisher", "Ury", "salaire"],
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Qui a le pouvoir ?",
+      "body": "Deux étudiants négocient le salaire d'un même stage. Le premier n'a aucune autre piste. Le second a déjà une autre offre en poche. Même CV, même entreprise… mais pas du tout la même assurance. Ce qui fait la différence a un nom.",
+      "visual": { "kind": "iconGrid", "columns": 2, "items": [ { "icon": "😟", "label": "Aucune autre option" }, { "icon": "😎", "label": "Une autre offre en poche" } ] },
+      "a11y": "Deux candidats : l'un sans alternative, inquiet ; l'autre avec une autre offre, serein."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "BATNA : la meilleure alternative",
+      "body": "En 1981, Roger Fisher et William Ury, du Harvard Negotiation Project, popularisent le terme BATNA : « Best Alternative To a Negotiated Agreement ». En français, on dit parfois MESORE (meilleure solution de rechange). C'est ce que tu feras si la négociation échoue. Plus ton BATNA est bon, plus tu peux négocier sereinement.",
+      "visual": { "kind": "flow", "steps": [ { "label": "Négociation", "icon": "🤝" }, { "label": "Échec ?", "icon": "❌" }, { "label": "Ton plan B (BATNA)", "icon": "🛟" } ] },
+      "a11y": "Si la négociation échoue, tu te tournes vers ton plan B : ton BATNA.",
+      "alt": [
+        { "style": "simple", "text": "Ton BATNA, c'est ton plan B. Si tu en as un bon, tu n'as pas peur de dire non, et ça te rend plus fort." },
+        { "style": "analogy", "text": "C'est comme un parachute de secours : avec lui, tu sautes beaucoup plus sereinement." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "Ton seuil de rupture",
+      "body": "Ton BATNA te donne ton seuil : le pire accord que tu peux accepter. Tout accord moins bon que ton plan B doit être refusé. Si ton plan B est un autre stage à 800 € par mois, accepter 600 € pour un stage similaire n'a pas de sens.",
+      "visual": { "kind": "range", "min": 400, "max": 1200, "unit": "€", "ranges": [ { "label": "Je refuse", "from": 400, "to": 800, "color": "coral" }, { "label": "J'accepte", "from": 800, "to": 1200, "color": "mint" } ], "markers": [ { "label": "Mon plan B", "value": 800 } ] },
+      "a11y": "Une échelle de 400 à 1 200 € : sous 800 €, la valeur du plan B, on refuse ; au-dessus, on peut accepter.",
+      "alt": [
+        { "style": "example", "text": "Tu vends ton vélo. Un magasin te le reprend 150 € sans discuter. Ce magasin, c'est ton BATNA : n'accepte pas 120 € d'un particulier." }
+      ]
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Tu négocies un loyer. Ton BATNA, c'est…",
+        "options": [
+          "Le loyer que tu espères obtenir",
+          "Le meilleur autre logement disponible si cette négociation échoue",
+          "Le loyer demandé par le propriétaire",
+          "Ton budget maximum idéal"
+        ],
+        "answer": 1,
+        "explanation": "Le BATNA, c'est ce que tu feras concrètement si l'accord n'aboutit pas, ici la meilleure autre option de logement."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "Améliorer son BATNA… avant de négocier",
+      "body": "Le meilleur moment pour renforcer ta position, c'est avant la discussion : postuler ailleurs, comparer les offres, demander plusieurs devis. Et pense aussi au BATNA de l'autre : si ton interlocuteur a peu d'alternatives, ta position est plus forte que tu ne le crois.",
+      "visual": { "kind": "stack", "blocks": [ { "label": "Chercher d'autres options" }, { "label": "Comparer et choisir la meilleure" }, { "label": "Estimer le plan B de l'autre" } ] },
+      "a11y": "Trois actions avant de négocier : chercher d'autres options, choisir la meilleure, estimer le plan B de l'autre."
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "truefalse",
+        "statement": "Il faut toujours annoncer ton BATNA dès le début de la négociation.",
+        "answer": false,
+        "explanation": "Pas forcément : si ton plan B est faible, le révéler t'affaiblit. S'il est fort, le mentionner peut aider, mais au bon moment et sans menacer."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "BATNA = ce que tu feras si la négociation échoue.",
+        "Il fixe ton seuil : refuse tout accord moins bon.",
+        "Améliore ton plan B avant de négocier, et pense à celui de l'autre."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Pense à une négociation à venir (job, stage, achat, coloc). Écris en une phrase ton meilleur plan B. Si tu n'en as pas, trouve-en un cette semaine.",
+    "byGoal": {
+      "career": "Avant ta prochaine candidature, postule en parallèle à au moins deux autres offres : c'est ton BATNA.",
+      "money": "Avant ton prochain achat important, demande au moins deux devis ou compare deux vendeurs."
+    }
+  },
+  "sources": [
+    { "label": "R. Fisher et W. Ury (1981), Getting to Yes, Harvard Negotiation Project : origine du concept de BATNA" },
+    { "label": "Program on Negotiation, Harvard Law School : ressources sur le BATNA", "url": "https://www.pon.harvard.edu" }
+  ]
+}

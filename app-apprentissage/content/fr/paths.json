@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "paths": [
+    {
+      "id": "argent",
+      "title": "L'argent sans prise de tête",
+      "subtitle": "Les bases que personne ne t'a apprises",
+      "description": "Intérêts composés, inflation, budget, diversification, arnaques : comprends comment l'argent fonctionne pour prendre de meilleures décisions.",
+      "color": "mint",
+      "icon": "💶",
+      "goals": ["money", "career"],
+      "lessons": ["argent-1", "argent-2", "argent-3", "argent-4", "argent-5"]
+    },
+    {
+      "id": "biais",
+      "title": "Ton cerveau te ment",
+      "subtitle": "Les biais cognitifs qui piègent tout le monde",
+      "description": "Ton cerveau prend des raccourcis. Ils sont souvent utiles… et parfois très trompeurs. Apprends à les repérer chez toi et chez les autres.",
+      "color": "violet",
+      "icon": "🧠",
+      "goals": ["mind", "money", "curious"],
+      "lessons": ["biais-1", "biais-2", "biais-3", "biais-4", "biais-5"]
+    },
+    {
+      "id": "stoicisme",
+      "title": "Le stoïcisme, le vrai",
+      "subtitle": "Une philosophie antique pour rester solide",
+      "description": "Loin de la caricature « ne ressens rien », le stoïcisme apprend à distinguer ce qui dépend de toi, à agir avec justesse et à garder la tête claire.",
+      "color": "amber",
+      "icon": "🏛️",
+      "goals": ["calm", "mind", "curious"],
+      "lessons": ["stoicisme-1", "stoicisme-2", "stoicisme-3", "stoicisme-4", "stoicisme-5"]
+    },
+    {
+      "id": "negociation",
+      "title": "Négocier et convaincre",
+      "subtitle": "Obtenir plus, sans écraser personne",
+      "description": "Stage, salaire, loyer, achat d'occasion : les outils des négociateurs professionnels, expliqués simplement et utilisables dès demain.",
+      "color": "coral",
+      "icon": "🤝",
+      "goals": ["career", "money"],
+      "lessons": ["negociation-1", "negociation-2", "negociation-3", "negociation-4", "negociation-5"]
+    },
+    {
+      "id": "productivite",
+      "title": "Productivité et habitudes",
+      "subtitle": "Faire mieux, pas forcément plus",
+      "description": "Comment naissent les habitudes, pourquoi on oublie, comment choisir ses priorités : la science du travail efficace, sans culpabilité.",
+      "color": "blue",
+      "icon": "⏱️",
+      "goals": ["career", "calm", "mind"],
+      "lessons": ["productivite-1", "productivite-2", "productivite-3", "productivite-4", "productivite-5"]
+    },
+    {
+      "id": "ia",
+      "title": "L'IA : comprendre et s'en servir",
+      "subtitle": "Ce qui se passe vraiment dans la machine",
+      "description": "Comment une IA comme un chatbot écrit, pourquoi elle se trompe parfois avec aplomb, comment bien lui parler et protéger tes données.",
+      "color": "teal",
+      "icon": "✨",
+      "goals": ["ai", "career", "curious"],
+      "lessons": ["ia-1", "ia-2", "ia-3", "ia-4", "ia-5"]
+    }
+  ]
+}

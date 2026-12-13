@@ -1,0 +1,115 @@
+{
+  "id": "argent-5",
+  "pathId": "argent",
+  "order": 5,
+  "title": "Repérer une arnaque",
+  "subtitle": "Les signaux d'alerte qui ne trompent pas",
+  "minutes": 5,
+  "keywords": ["arnaque", "fraude", "Ponzi", "phishing", "mule financière", "FSMA", "AMF"],
+  "disclaimer": "Contenu éducatif. En cas de doute, contacte ta banque et l'autorité de contrôle de ton pays (FSMA en Belgique, AMF en France).",
+  "cards": [
+    {
+      "id": "c1",
+      "type": "intro",
+      "title": "Ça n'arrive pas qu'aux autres",
+      "body": "Dans un sondage réalisé en France en 2026, 36 % des 18-24 ans disaient avoir déjà été victimes d'une arnaque financière. Les escrocs ciblent les jeunes là où ils sont : réseaux sociaux, messageries, applis de rencontre.",
+      "visual": { "kind": "bigNumber", "value": 36, "suffix": " %", "decimals": 0, "label": "des 18-24 ans interrogés disent avoir été victimes d'une arnaque financière (sondage SPAK, France, 2026)" },
+      "a11y": "Le chiffre 36 % s'affiche : la part des 18-24 ans interrogés qui disent avoir été victimes d'une arnaque financière."
+    },
+    {
+      "id": "c2",
+      "type": "concept",
+      "title": "Drapeau rouge n°1 : gros gain, zéro risque",
+      "body": "Rendement et risque vont ensemble : un placement qui peut rapporter beaucoup peut aussi faire perdre beaucoup. Quelqu'un qui promet un gain élevé ET garanti (« 10 % par mois, sans risque ») ment, ou ne comprend pas ce qu'il vend.",
+      "visual": { "kind": "balance", "left": { "label": "Gain élevé", "weight": 3 }, "right": { "label": "Risque élevé", "weight": 3 } },
+      "a11y": "Une balance équilibrée : un gain élevé va toujours avec un risque élevé.",
+      "alt": [
+        { "style": "simple", "text": "Si c'était vraiment sûr et très rentable, la personne ne viendrait pas te le proposer sur Instagram : elle le ferait elle-même." }
+      ]
+    },
+    {
+      "id": "c3",
+      "type": "concept",
+      "title": "Les autres signaux d'alerte",
+      "body": "Un inconnu te contacte en premier. On te presse (« l'offre expire ce soir »). On te demande de garder le secret. On te demande de payer des « frais » pour récupérer tes gains. La plateforme n'est pas autorisée par l'autorité de ton pays. Un seul de ces signaux suffit pour tout arrêter.",
+      "visual": { "kind": "checklist", "items": [ { "text": "Contact non sollicité", "tone": "bad" }, { "text": "Urgence, pression", "tone": "bad" }, { "text": "« Garde ça pour toi »", "tone": "bad" }, { "text": "Payer pour retirer ses gains", "tone": "bad" }, { "text": "Société non autorisée", "tone": "bad" } ] },
+      "a11y": "Cinq signaux d'alerte : contact non sollicité, urgence, demande de secret, frais pour retirer ses gains, société non autorisée.",
+      "alt": [
+        { "style": "simple", "text": "Pression, secret, promesse trop belle, inconnu qui t'écrit le premier : ce sont les ingrédients de presque toutes les arnaques." }
+      ]
+    },
+    {
+      "id": "q1",
+      "type": "quiz",
+      "quiz": {
+        "kind": "sort",
+        "question": "Signal d'alerte ou situation normale ?",
+        "categories": [ { "id": "alerte", "label": "🚩 Alerte" }, { "id": "ok", "label": "✅ Normal" } ],
+        "items": [
+          { "label": "« Rendement garanti de 8 % par mois »", "category": "alerte" },
+          { "label": "« Les placements peuvent perdre de la valeur »", "category": "ok" },
+          { "label": "« Paie 300 € de frais pour débloquer tes gains »", "category": "alerte" },
+          { "label": "Société inscrite sur le site de l'autorité de contrôle", "category": "ok" },
+          { "label": "« Décide avant minuit, sinon c'est trop tard »", "category": "alerte" }
+        ],
+        "explanation": "Un acteur honnête t'explique les risques et te laisse le temps de réfléchir. Les garanties irréalistes et la pression sont des signes typiques d'escroquerie."
+      }
+    },
+    {
+      "id": "c4",
+      "type": "concept",
+      "title": "La pyramide de Ponzi",
+      "body": "Le principe : payer les « gains » des premiers investisseurs avec l'argent des nouveaux. Tant que de nouvelles personnes arrivent, tout semble fonctionner. Quand elles se font rares, tout s'effondre. Le cas le plus célèbre : Bernard Madoff, arrêté en 2008 et condamné en 2009 à 150 ans de prison.",
+      "visual": { "kind": "flow", "loop": true, "steps": [ { "label": "Nouveaux investisseurs", "icon": "🧑‍🤝‍🧑" }, { "label": "Leur argent paie les anciens", "icon": "💸" }, { "label": "Les anciens racontent leurs « gains »", "icon": "📣" } ] },
+      "a11y": "Un cycle : l'argent des nouveaux investisseurs paie les anciens, qui font la promotion du système, ce qui attire de nouveaux investisseurs.",
+      "alt": [
+        { "style": "analogy", "text": "C'est comme rembourser une dette avec une nouvelle dette, puis une autre… Ça tient tant qu'on trouve un nouveau prêteur. Après, c'est l'effondrement." }
+      ]
+    },
+    {
+      "id": "c5",
+      "type": "example",
+      "title": "La « mule » : le piège qui vise les étudiants",
+      "body": "« Gagne 500 € en prêtant ton compte bancaire quelques jours. » En acceptant, tu fais passer de l'argent volé par ton compte : c'est du blanchiment. Les « mules » risquent des poursuites pénales et la fermeture de leurs comptes. Ne prête jamais ton compte, ta carte ni tes codes.",
+      "visual": { "kind": "flow", "steps": [ { "label": "Argent volé", "icon": "🦹" }, { "label": "Passe par ton compte", "icon": "🏦" }, { "label": "Tu deviens complice", "icon": "⚖️" } ] },
+      "a11y": "L'argent volé transite par le compte de la mule, qui devient complice aux yeux de la loi."
+    },
+    {
+      "id": "q2",
+      "type": "quiz",
+      "quiz": {
+        "kind": "mcq",
+        "question": "Une plateforme d'investissement te contacte sur les réseaux sociaux. Quel est le meilleur premier réflexe ?",
+        "options": [
+          "Investir une petite somme pour tester",
+          "Vérifier si elle figure sur les listes d'avertissement de la FSMA ou de l'AMF",
+          "Demander des captures d'écran de gains à d'autres clients",
+          "Répondre rapidement pour ne pas rater l'offre"
+        ],
+        "answer": 1,
+        "explanation": "Les autorités publient des listes de sociétés frauduleuses ou non autorisées. Les captures d'écran de « gains » se truquent facilement, et un « petit test » est souvent la porte d'entrée de l'arnaque."
+      }
+    },
+    {
+      "id": "r1",
+      "type": "recap",
+      "title": "À retenir",
+      "points": [
+        "Gain élevé + garanti = arnaque.",
+        "Pression, secret, frais pour retirer : stop.",
+        "Vérifie toujours sur le site de la FSMA (Belgique) ou de l'AMF (France).",
+        "Ne prête jamais ton compte bancaire, même pour « rendre service »."
+      ]
+    }
+  ],
+  "useToday": {
+    "text": "Ajoute dans tes favoris la page d'avertissements de l'autorité de contrôle de ton pays (FSMA ou AMF), puis envoie ces 4 signaux d'alerte à un ami ou à un parent.",
+    "byGoal": {}
+  },
+  "sources": [
+    { "label": "Moneyvox, sondage SPAK 2026 sur les arnaques financières chez les jeunes adultes", "url": "https://www.moneyvox.fr/votre-argent/actualites/107992/arnaque-etf-retraite-ia-les-jeunes-adultes-en-demande-education-financiere" },
+    { "label": "FSMA (Belgique) : mises en garde contre les sociétés frauduleuses", "url": "https://www.fsma.be/fr" },
+    { "label": "AMF (France) : listes noires et mises en garde", "url": "https://www.amf-france.org" },
+    { "label": "Affaire Madoff : arrestation en décembre 2008, condamnation à 150 ans de prison en juin 2009" }
+  ]
+}
