@@ -115,7 +115,7 @@ Sources : [RevenueCat, SOSA 2025](https://revenuecat.com/state-of-subscription-a
 2. **Paywall juste après**, avec essai gratuit de 7 jours, frise visuelle de l'essai et rappel J-2. Il reste **fermable** : on n'impose rien.
 3. **Version gratuite** : la leçon du jour, la 1ʳᵉ leçon de chaque parcours, les révisions espacées des leçons déjà faites, la série de jours.
 4. **Premium** : tous les parcours, « Explique-moi autrement » (IA), « Utilise-le aujourd'hui » personnalisé, mode hors ligne.
-5. **Prix à tester** (hypothèse, sous Imprint à 89,99 €/an) : **7,99 €/mois** et **44,99 €/an** (affiché « 3,75 €/mois », annuel mis en avant). Pas de forfait hebdomadaire. Prix étudiant envisageable plus tard.
+5. **Prix à tester** (hypothèse, sous Imprint à 89,99 €/an) : **7,99 €/mois** et **44,99 €/an** (affiché « 3,75 €/mois », annuel mis en avant). Pas de forfait hebdomadaire. Prix étudiant envisageable plus tard. **Mise à jour : 5,99 €/mois et 49,99 €/an (4,17 €/mois), décidé après la recherche.**
 6. On mesure la conversion et les remboursements, puis on ajuste (RevenueCat permet de tester plusieurs paywalls).
 
 ---

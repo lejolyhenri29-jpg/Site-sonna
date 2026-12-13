@@ -60,8 +60,8 @@ export async function initPurchases(): Promise<void> {
 export async function loadPlans(): Promise<Plan[]> {
   if (isDemoMode) {
     return [
-      { id: 'annual', price: '44,99 €', pricePerMonth: '3,75 €', amount: 44.99, hasTrial: true },
-      { id: 'monthly', price: '7,99 €', pricePerMonth: '7,99 €', amount: 7.99, hasTrial: false },
+      { id: 'annual', price: '49,99 €', pricePerMonth: '4,17 €', amount: 49.99, hasTrial: true },
+      { id: 'monthly', price: '5,99 €', pricePerMonth: '5,99 €', amount: 5.99, hasTrial: false },
     ];
   }
   const offerings = await Purchases.getOfferings();

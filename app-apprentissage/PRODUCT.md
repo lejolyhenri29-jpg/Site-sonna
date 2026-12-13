@@ -10,7 +10,7 @@
 |---|---|---|
 | Nom | **Saviz** (nom de travail) | Défini à un seul endroit (`src/config/brand.ts` + `app.config.ts`). À confirmer dans App Store Connect avant la publication. |
 | Parcours | Les 6 de RESEARCH.md : Argent, Biais cognitifs, Stoïcisme, Négociation, Productivité, IA | 5 leçons chacun = 30 leçons au lancement. |
-| Modèle économique | Hybride : mini-leçon offerte → paywall fermable avec essai de 7 jours | 7,99 €/mois, 44,99 €/an (prix à tester). |
+| Modèle économique | Hybride : mini-leçon offerte → paywall fermable avec essai de 7 jours | 5,99 €/mois, 49,99 €/an (soit 4,17 €/mois, -30 % ; prix à tester). |
 | Langues | Français au lancement, structure prête pour EN, DE, ES | Textes d'interface et contenu séparés par langue. |
 | Mascotte | **Sépi**, une petite seiche qui dessine les idées avec son encre et change de couleur selon le sujet | Détaillée dans DESIGN.md (étape 5). |
 
@@ -183,7 +183,7 @@ Pas de classement public au lancement (moins de pression, plus de RGPD simple).
   - l'IA « Explique-moi autrement » ;
   - le rappel « Utilise-le » ;
   - les futurs parcours.
-- **Produits RevenueCat :** `saviz_monthly` (7,99 €), `saviz_annual` (44,99 €, essai gratuit de 7 jours). L'accès Premium s'appelle `premium`.
+- **Produits RevenueCat :** `saviz_monthly` (5,99 €), `saviz_annual` (49,99 €, essai gratuit de 7 jours). L'accès Premium s'appelle `premium`.
 - **Paywall :**
   - **affiché :** après la mini-leçon de l'onboarding, puis au toucher d'une leçon verrouillée ;
   - **toujours présent :** bouton fermer, bouton « Restaurer mes achats », liens vers les conditions et la confidentialité ;
